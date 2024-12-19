@@ -5,9 +5,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages 2.11.0-pre1\n"
+"Project-Id-Version: man-db-manpages 2.12.1-pre1\n"
 "POT-Creation-Date: 2024-08-29 11:53+0100\n"
-"PO-Revision-Date: 2023-02-27 20:00+0100\n"
+"PO-Revision-Date: 2024-12-17 22:45+0100\n"
 "Last-Translator: Мирослав Николић <miroslavnikolic@rocketmail.com>\n"
 "Language-Team: Serbian <(nothing)>\n"
 "Language: sr\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Gtranslator 41.0\n"
+"X-Generator: Poedit 3.5\n"
 
 #. type: TH
 #: ../../man/man1/apropos.man1:12 ../../man/man1/lexgrog.man1:44
@@ -321,15 +321,12 @@ msgstr "B<-C\\ >I<датотека>,\\ B<--config-file=>I<датотека>"
 #: ../../man/man1/apropos.man1:173 ../../man/man1/man.man1:417
 #: ../../man/man1/manpath.man1:78 ../../man/man1/whatis.man1:177
 #: ../../man/man8/catman.man8:68 ../../man/man8/mandb.man8:129
-#, fuzzy
-#| msgid ""
-#| "Use this user configuration file rather than the default of I<~/.manpath>."
 msgid ""
-"Use this user configuration file rather than the default of I<\\(ti/."
-"manpath>."
+"Use this user configuration file rather than the default of I<\\"
+"(ti/.manpath>."
 msgstr ""
-"Користи ову корисничку датотеку подешавања радије него основну „I<~/."
-"manpath>“."
+"Користи ову корисничку датотеку подешавања радије него основну „I<\\"
+"(ti/.manpath>“."
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:176 ../../man/man1/lexgrog.man1:124
@@ -542,11 +539,11 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:80
 msgid ""
-"If its input is badly formatted, B<lexgrog> will print \\(lqparse "
-"failed\\(rq; this may be useful for external programs that need to check man "
-"pages for correctness.  If one of B<lexgrog>'s input files is \\(lq-\\(rq, "
-"it will read from standard input; if any input file is compressed, a "
-"decompressed version will be read automatically."
+"If its input is badly formatted, B<lexgrog> will print \\(lqparse failed\\"
+"(rq; this may be useful for external programs that need to check man pages "
+"for correctness.  If one of B<lexgrog>'s input files is \\(lq-\\(rq, it will "
+"read from standard input; if any input file is compressed, a decompressed "
+"version will be read automatically."
 msgstr ""
 "Ако је његов улаз лоше обликован, B<лексгрог> ће исписати „parse failed“ "
 "(обрада није успела); што може бити корисно спољним програмима који треба да "
@@ -657,10 +654,10 @@ msgid ""
 "has to cope with a number of different forms that have historically been "
 "used, it may sometimes fail to extract the required information."
 msgstr ""
-"B<%мандб%> (који користи исти код као и B<лексгрог>)  обрађује одељак "
-"B<NAME> на врху сваке странице упутства тражећи називе и описе функција које "
-"су документоване у свакој.  Док је обрађивач поприлично толерантан, јер мора "
-"да се бори са бројним различитим облицима који су коришћени кроз историју, "
+"B<%mandb%> (који користи исти код као и B<lexgrog>)  обрађује одељак "
+"B<НАЗИВ> на врху сваке странице упутства тражећи називе и описе могућности "
+"које су документоване у свакој.  Док је обрађивач поприлично толерантан, јер "
+"мора да се бори са бројним различитим облицима који су до тада коришћени, "
 "може понекад и да не успе да извуче затражене податке."
 
 #. type: Plain text
@@ -674,16 +671,13 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:174
-#, fuzzy, no-wrap
-#| msgid ""
-#| "CW<\\&.SH NAME\n"
-#| "foo \\e- program to do something>\n"
+#, no-wrap
 msgid ""
 "\\&.SH NAME\n"
 "foo \\e- program to do something\n"
 msgstr ""
-"CW<\\&.SH НАЗИВ\n"
-"foo \\e- програм који ће да уради нешто>\n"
+"\\&.SH НАЗИВ\n"
+"foo \\e- програм који ће да уради нешто\n"
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:181
@@ -693,7 +687,7 @@ msgid ""
 "nevertheless a good idea to retain the backslash."
 msgstr ""
 "Неки страничари упутства захтевају „\\e-“ да би били тачно као што је "
-"приказано; B<%мандб%>“ је толерантнији, али због сагласности са другим "
+"приказано; B<%mandb%> је толерантнији, али због сагласности са другим "
 "системима ипак је добра идеја задржати контра косу црту."
 
 #. type: Plain text
@@ -715,35 +709,26 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:198
-#, fuzzy, no-wrap
-#| msgid ""
-#| "CW<\\&.SH NAME\n"
-#| "foo, bar \\e- programs to do something\n"
-#| "\\&.br\n"
-#| "baz \\e- program to do nothing>\n"
+#, no-wrap
 msgid ""
 "\\&.SH NAME\n"
 "foo, bar \\e- programs to do something\n"
 "\\&.br\n"
 "baz \\e- program to do nothing\n"
 msgstr ""
-"CW<\\&.SH НАЗИВ\n"
-"foo, bar \\e- програми који ће урадити нешто\n"
+"\\&.SH НАЗИВ\n"
+"foo, bar \\e- програми који ће да уради нешто\n"
 "\\&.br\n"
-"baz \\e- програм који неће ништа да ради>\n"
+"baz \\e- програм који неће ништа да ради\n"
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:203
-#, fuzzy
-#| msgid ""
-#| "(A macro which starts a new paragraph, like CW<.PP>, may be used instead "
-#| "of the break macro CW<.br>.)"
 msgid ""
 "(A macro which starts a new paragraph, like B<.PP>, may be used instead of "
 "the break macro B<.br>.)"
 msgstr ""
-"(Макро који започиње нови пасус, као „CW<.PP>“, може бити коришћен уместо "
-"макроа прекида „CW<.br>“.)"
+"(Макро који започиње нови пасус, као B<.PP>, може бити коришћен уместо "
+"макроа прекида B<.br>.)"
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:209
@@ -756,32 +741,28 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:215
-#, fuzzy, no-wrap
-#| msgid ""
-#| "CW<\\&.Sh NAME\n"
-#| "\\&.Nm foo\n"
-#| "\\&.Nd program to do something>\n"
+#, no-wrap
 msgid ""
 "\\&.Sh NAME\n"
 "\\&.Nm foo\n"
 "\\&.Nd program to do something\n"
 msgstr ""
-"CW<\\&.SH НАЗИВ\n"
+"\\&.SH НАЗИВ\n"
 "\\&.Nm foo\n"
-"\\&.Nd програм који ће нешто да уради>\n"
+"\\&.Nd програм који ће нешто да уради\n"
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:226
 msgid ""
 "There are several common reasons why whatis parsing fails.  Sometimes "
-"authors of manual pages replace \\(oq.SH NAME\\(cq with \\(oq.SH "
-"MYPROGRAM\\(cq, and then B<%mandb%> cannot find the section from which to "
-"extract the information it needs.  Sometimes authors include a NAME section, "
-"but place free-form text there rather than \\(oqname \\e- description\\(cq.  "
-"However, any syntax resembling the above should be accepted."
+"authors of manual pages replace \\(oq.SH NAME\\(cq with \\(oq.SH MYPROGRAM\\"
+"(cq, and then B<%mandb%> cannot find the section from which to extract the "
+"information it needs.  Sometimes authors include a NAME section, but place "
+"free-form text there rather than \\(oqname \\e- description\\(cq.  However, "
+"any syntax resembling the above should be accepted."
 msgstr ""
 "Има неколико општих разлога зашто не успе шта-је обрада.  Понекад аутори "
-"страница упутства замене „.SH НАЗИВ“ са „.SH МОЈПРОГРАМ“, и тада B<%мандб%> "
+"страница упутства замене „.SH НАЗИВ“ са „.SH МОЈПРОГРАМ“, и тада B<%mandb%> "
 "не може да пронађе одељак из ког да извуче податке које требује.  Понекад "
 "аутори укључе одељак НАЗИВ, али ту ставе текст у слободном облику уместо "
 "„name \\e- description“.  Међутим, било која синтакса налик на горњу би "
@@ -882,12 +863,12 @@ msgid ""
 "and to show only the first I<page> found, even if I<page> exists in several "
 "I<sections>."
 msgstr ""
-"B<%ман%> јесте системски страничар упутства.  Сваки аргумент I<странице> дат "
+"B<%man%> јесте системски страничар упутства.  Сваки аргумент I<странице> дат "
 "B<%ман%>у је обично назив програма, помагала или функције.  I<Страница "
 "упутства> придружена сваком од ових аргумената онда бива пронађена и "
-"приказана.  I<одељак>, ако је достављен, ће усмерити B<%ман%>а да тражи само "
-"у том I<одељку> упутства.  Основна радња је претрага у свим доступним "
-"I<одељцима> пратећи унапред одређен редослед (see B<DEFAULTs>), и "
+"приказана.  I<Oдељак>, ако је достављен, усмериće B<%ман%>а да тражи само у "
+"том I<одељку> упутства.  Основна радња је претрага у свим доступним "
+"I<одељцима> пратећи унапред одређен редослед (видите B<DEFAULTs>), и "
 "приказивање само прве пронађене I<странице>, чак и ако I<страница> постоји у "
 "неколико I<одељака>."
 
@@ -965,13 +946,6 @@ msgstr "I<Страница> упутства се састоји од некол
 
 #. type: Plain text
 #: ../../man/man1/man.man1:149
-#, fuzzy
-#| msgid ""
-#| "Conventional section names include B<NAME>, B<SYNOPSIS>, "
-#| "B<CONFIGURATION>, B<DESCRIPTION>, B<OPTIONS>, B<EXIT\\ STATUS>, "
-#| "B<RETURN\\ VALUE>, B<ERRORS>, B<ENVIRONMENT>, B<FILES>, B<VERSIONS>, "
-#| "B<CONFORMING\\ TO>, B<NOTES>, B<BUGS>, B<EXAMPLE>, B<AUTHORS>, and "
-#| "B<SEE\\ ALSO>."
 msgid ""
 "Conventional section names include B<NAME>, B<SYNOPSIS>, B<CONFIGURATION>, "
 "B<DESCRIPTION>, B<OPTIONS>, B<EXIT\\ STATUS>, B<RETURN\\ VALUE>, B<ERRORS>, "
@@ -1236,7 +1210,7 @@ msgid ""
 "as possible to the user.  Changes can be made to the search path, section "
 "order, output processor, and other behaviours and operations detailed below."
 msgstr ""
-"Многе опције су доступне B<%ман%>у како би кориснику дао што више "
+"Многе опције су доступне B<%man%>у како би кориснику дао што више "
 "прилагодљивости.  Измене могу бити начињене у путањи претраге, редоследу "
 "одељака, обрађивачу излаза, и другим понашањима и радњама наведеним испод."
 
@@ -1255,14 +1229,14 @@ msgid ""
 "although they must still have been valid."
 msgstr ""
 "Ако је подешено, разне променљиве окружења се пропитују да би се одредила "
-"радња B<%ман%>а.  Могуће је подесити променљиву „catch-all“ $B<MANOPT> било "
+"радња B<%man%>а.  Могуће је подесити променљиву „catch-all“ $B<MANOPT> било "
 "којој ниски у запису линије наредби са изузетком да сви размаци коришћени "
 "као део аргумента опције морају бити означени као прелом реда (постављањем "
-"контра косе црте испред њих).  B<%ман%> ће обрадити $B<MANOPT> пре обраде "
+"контра косе црте испред њих).  B<%man%> ће обрадити $B<MANOPT> пре обраде "
 "сопствене линије наредби.  Те опције које захтевају аргумент ће бити "
 "преписане истим опцијама нађеним на линији наредби.  За поништавање свих "
 "опција подешених у $B<MANOPT>, B<-D> може бити наведено као почетна опција "
-"линије наредби.  То ће допустити B<%ман%>у да „заборави“ опције наведене у "
+"линије наредби.  То ће допустити B<%man%>у да „заборави“ опције наведене у "
 "$B<MANOPT> иако морају још увек бити важеће."
 
 #. type: Plain text
@@ -1297,8 +1271,8 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man1/man.man1:323
 msgid ""
-"E<lt>I<language>E<gt>[\\|B<_>E<lt>I<territory>E<gt>\\|[\\|B<."
-">E<lt>I<character-set>E<gt>\\|[\\|B<,>E<lt>I<version>E<gt>\\|]\\|]\\|]"
+"E<lt>I<language>E<gt>[\\|B<_>E<lt>I<territory>E<gt>\\|[\\|"
+"B<.>E<lt>I<character-set>E<gt>\\|[\\|B<,>E<lt>I<version>E<gt>\\|]\\|]\\|]"
 msgstr ""
 "E<lt>I<језик>E<gt>[\\|B<_>E<lt>I<област>E<gt>\\|[\\|B<.>E<lt>I<кодни-"
 "распоред>E<gt>\\|[\\|B<,>E<lt>I<издање>E<gt>\\|]\\|]\\|]"
@@ -1456,7 +1430,7 @@ msgid ""
 "their usual effect."
 msgstr ""
 "Ова опција се обично користи као прва опција и поново подешава понашање "
-"B<%ман%>а на његово основно.  Користи се за поништавање оних опција које су "
+"B<%man%>а на његово основно.  Користи се за поништавање оних опција које су "
 "можда подешене у $B<MANOPT>.  Свака опција која долази након B<-D> ће имати "
 "своје уобичајено дејство."
 
@@ -1468,13 +1442,6 @@ msgstr "B<--warnings>[=I<упозорења\\/>]"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:448
-#, fuzzy
-#| msgid ""
-#| "Enable warnings from I<groff>.  This may be used to perform sanity checks "
-#| "on the source text of manual pages.  I<warnings> is a comma-separated "
-#| "list of warning names; if it is not supplied, the default is \"mac\".  "
-#| "See the \\(lqWarnings\\(rq node in B<info groff> for a list of available "
-#| "warning names."
 msgid ""
 "Enable warnings from I<groff>.  This may be used to perform sanity checks on "
 "the source text of manual pages.  I<warnings> is a comma-separated list of "
@@ -1484,10 +1451,10 @@ msgid ""
 "\"break\" category.  See the \\(lqWarnings\\(rq node in B<info groff> for a "
 "list of available warning names."
 msgstr ""
-"Укључује упозорења из I<грофф>-а.  Ово може бити коришћено за обављање "
+"Укључује упозорења из I<groff>-а.  Ово може бити коришћено за обављање "
 "провера исправности над изворним текстом страница упутства.  I<упозорења> је "
 "зарезом раздвојени списак назива упозорења; ако није достављен, подразумева "
-"се „mac“.  Погледајте чвор „Warnings“ у B<info groff>-у за списак достуних "
+"се „mac“.  Погледајте чвор „Warnings“ у B<info groff>-у за списак доступних "
 "назива упозорења."
 
 #. type: SS
@@ -1498,31 +1465,23 @@ msgstr "Главни режими рада"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:457
-#, fuzzy
-#| msgid ""
-#| "Equivalent to B<%whatis%>.  Display a short description from the manual "
-#| "page, if available.  See B<%whatis%>(1)  for details."
 msgid ""
 "Approximately equivalent to B<%whatis%>.  Display a short description from "
 "the manual page, if available.  See B<%whatis%>(1)  for details."
 msgstr ""
-"Исто што и B<%whatis%>.  Приказује кратак опис из странице упутства, ако је "
-"доступан.  Погледајте B<%whatis%>(1)  за појединости."
+"Приближно исто што и B<%whatis%>.  Приказује кратак опис из странице "
+"упутства, ако је доступан.  Погледајте B<%whatis%>(1)  за појединости."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:466
-#, fuzzy
-#| msgid ""
-#| "Equivalent to B<%apropos%>.  Search the short manual page descriptions "
-#| "for keywords and display any matches.  See B<%apropos%>(1)  for details."
 msgid ""
 "Approximately equivalent to B<%apropos%>.  Search the short manual page "
 "descriptions for keywords and display any matches.  See B<%apropos%>(1)  for "
 "details."
 msgstr ""
-"Исто што и B<%apropos%>.  Претражује кратке описе страница упутства за "
-"кључним речима и приказује сва поклапања.  Погледајте B<%apropos%>(1)  за "
-"појединости."
+"Приближно исто што и B<%apropos%>.  Претражује кратке описе страница "
+"упутства за кључним речима и приказује сва поклапања.  Погледајте "
+"B<%apropos%>(1)  за појединости."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:476
@@ -1540,12 +1499,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/man.man1:483
-#, fuzzy
-#| msgid ""
-#| "Note that this searches the I<sources> of the manual pages, not the "
-#| "rendered text, and so may include false positives due to things like "
-#| "comments in source files.  Searching the rendered text would be much "
-#| "slower."
 msgid ""
 "Note that this searches the I<sources> of the manual pages, not the rendered "
 "text, and so may include false positives due to things like comments in "
@@ -1553,24 +1506,16 @@ msgid ""
 "\"\\e-\" in source files.  Searching the rendered text would be much slower."
 msgstr ""
 "Знајте да ово претражује I<изворе> страница упутства, а не исписани текст, "
-"тако да може да обухвати лажне резултате услед напомена у датотекама "
-"извора.  Претраживање исписаног текста би било много спорије."
+"тако да може да обухвати лажне позитиве због ствари као што су напомене у "
+"изворним датотекама, или лажне негативе због ствари као што су цртице "
+"написане као „\\e-“ у изворним датотекама.  Претраживање исписаног текста би "
+"било много спорије."
 
 #.  Compressed nroff source files with a supported compression
 #.  extension will be decompressed by man prior to being displaying via the
 #.  usual filters.
 #. type: Plain text
 #: ../../man/man1/man.man1:495
-#, fuzzy
-#| msgid ""
-#| "Activate \"local\" mode.  Format and display local manual files instead "
-#| "of searching through the system's manual collection.  Each manual page "
-#| "argument will be interpreted as an nroff source file in the correct "
-#| "format.  No cat file is produced.  If '-' is listed as one of the "
-#| "arguments, input will be taken from stdin.  When this option is not used, "
-#| "and man fails to find the page required, before displaying the error "
-#| "message, it attempts to act as if this option was supplied, using the "
-#| "name as a filename and looking for an exact match."
 msgid ""
 "Activate \"local\" mode.  Format and display local manual files instead of "
 "searching through the system's manual collection.  Each manual page argument "
@@ -1579,13 +1524,10 @@ msgid ""
 "taken from stdin."
 msgstr ""
 "Покреће режим „local“.  Обликује и приказује месне датотеке упутства уместо "
-"да тражи кроз збирку упутства система.  Сваки аргумент странице упутства ће "
-"бити протумачен као нрофф изворна датотека у исправном запису.  Не стварају "
-"се кат датотеке.  Ако је „-“ наведено као један од аргумената, улаз ће бити "
-"узет са стандардног улаза.  Када се не користи ова опција, а ман не успе да "
-"пронађе захтевану страницу, пре него ли прикаже поруку грешке, покушаће да "
-"делује као да је достављена та опција, користећи назив као назив датотеке и "
-"тражећи за одговарајућим поклапањем."
+"да тражи кроз збирку упутства система.  Сваки аргумент странице упутства "
+"биће протумачен као „nroff“ изворна датотека у исправном запису.  Не "
+"стварају се кат датотеке.  Ако је „-“ наведено као један од аргумената, улаз "
+"ће бити узет са стандардног улаза."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:501
@@ -1595,6 +1537,10 @@ msgid ""
 "contains a \"/\" character, since that is a good indication that the "
 "argument refers to a path on the file system."
 msgstr ""
+"Ако се ова опција не користи, тада ће B<%man%> такође да се врати назад да "
+"би превео аргументе странице упутства као локалне називе датотека ако "
+"аргумент садржи знак „/“, јер је то добар показатељ да аргумент упућује на "
+"путању на систему датотека."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:509
@@ -1779,11 +1725,11 @@ msgstr ""
 "B<Tcl> странице се углавном све додељују одељку B<l>.  Зато што је то "
 "непогодно, сада је могуће ставити странице у одговарајући одељак, и доделити "
 "им посебно „проширење“, у овом случају, B<exit>(3tcl).  Под нормалним "
-"радњама, B<%ман%> ће приказати B<exit>(3) у поставкама за B<exit>(3tcl).  Да "
-"решите ову ситуацију и да небисте морали да знате у ком одељку се налази "
-"страница коју сте затражили, сада је могуће дати B<%ман%>у ниску I<под-"
+"радњама, B<%man%> ће приказати B<exit>(3) у поставкама за B<exit>(3tcl).  Да "
+"решите ову ситуацију и да не бисте морали да знате у ком одељку се налази "
+"страница коју сте затражили, сада је могуће дати B<%man%>у ниску I<под-"
 "проширења> која назначава ком пакету мора да припада страница.  Употребом "
-"горњег примера, достављањем опције B<-e\\ tcl> B<%ман%>у биће сужена "
+"горњег примера, достављањем опције B<-e\\ tcl> B<%man%>у биће сужена "
 "претрага на странице које имају проширење B<*tcl>."
 
 #. type: Plain text
@@ -1844,8 +1790,8 @@ msgid ""
 "page it finds.  Using this option forces B<%man%> to display all the manual "
 "pages with names that match the search criteria."
 msgstr ""
-"По основи, B<%ман%> ће изаћи након што прикаже страницу упутства која "
-"највише задовољава. Употреба ове опције приморава B<%ман%>а да прикаже све "
+"По основи, B<%man%> ће изаћи након што прикаже страницу упутства која "
+"највише задовољава. Употреба ове опције приморава B<%man%>-а да прикаже све "
 "странице упутства са називима који одговарају мерилу претраге."
 
 #. type: Plain text
@@ -1869,7 +1815,7 @@ msgid ""
 "each that can be accessed using similar syntax as would be used to invoke "
 "the subcommands themselves.  For example:"
 msgstr ""
-"По основи, B<%ман%> ће покушати да протумачи парове назива странице упутства "
+"По основи, B<%man%> ће покушати да протумачи парове назива странице упутства "
 "датих на линији наредби као еквивалент једном називу странице упутства који "
 "садржи цртицу или подвлаку.  Ово подржава општи образац програма који "
 "примењују бројне поднаредбе, допуштајући им да обезбеде странице упутства за "
@@ -1935,7 +1881,7 @@ msgid ""
 "If a recent version of B<less> is used as the pager, B<%man%> will attempt "
 "to set its prompt and some sensible options.  The default prompt looks like"
 msgstr ""
-"Ако се за страничара користи најновије издање програма B<less>, B<%ман%> ће "
+"Ако се за страничара користи најновије издање програма B<less>, B<%man%> ће "
 "покушати да подеси свој упит и неке осетљиве опције.  Основни упит изгледа "
 "као"
 
@@ -2007,7 +1953,7 @@ msgstr ""
 "Сви двоструки наводници, обрнути наводници и контра косе црте у упиту морају "
 "бити окончани на реду претходећом контра косом цртом.  Ниска упита се може "
 "завршити окончаним $ за којим могу да следе даљне опције за „less“.  По "
-"основи B<%ман%> подешава B<-ix8> опције."
+"основи B<%man%> подешава B<-ix8> опције."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:836
@@ -2085,7 +2031,7 @@ msgid ""
 msgstr ""
 "Ако стубац I<латин1> исправно приказује, ваш терминал може бити подешен за "
 "I<латин1> знакове и ова опција није неопходна.  Ако су ступци I<латин1> и "
-"I<аскри> истоветни, ви читате ову страницу користећи ову опцију или B<%ман%> "
+"I<аскри> истоветни, ви читате ову страницу користећи ову опцију или B<%man%> "
 "није обликовао ову страницу користећи опис I<латин1> уређаја.  Ако недостаје "
 "стубац I<латин1> или је оштећен, мораћете да прегледате странице упутства са "
 "овом опцијом."
@@ -2163,8 +2109,8 @@ msgstr ""
 msgid ""
 "If you are writing a manual page and simply want to prevent B<nroff> from "
 "justifying certain paragraphs, do not use this option, but consult the "
-"B<nroff> documentation instead; for instance, you can use the \".na\", \"."
-"nf\", \".fi\", and \".ad\" requests to temporarily disable adjusting and "
+"B<nroff> documentation instead; for instance, you can use the \".na\", "
+"\".nf\", \".fi\", and \".ad\" requests to temporarily disable adjusting and "
 "filling."
 msgstr ""
 "Ако пишете страницу упутства и једноставно не желите да B<нрофф> поравна "
@@ -2201,8 +2147,8 @@ msgid ""
 "Use I<%troff%> to format the manual page to stdout.  This option is not "
 "required in conjunction with B<-H>, B<-T>, or B<-Z>."
 msgstr ""
-"Користи I<%трофф%>а да обликује страницу упутства на стандардном излазу.  "
-"Ова опција се не захтева у свези са B<-H>, B<-T>, или B<-Z>."
+"Користи I<%troff%> да обликује страницу упутства на стандардном излазу.  Ова "
+"опција се не захтева у свези са B<-H>, B<-T>, или B<-Z>."
 
 #. type: TP
 #: ../../man/man1/man.man1:979
@@ -2212,22 +2158,16 @@ msgstr "B<-T>[I<уређај\\/>], B<--troff-device>[=I<уређај\\/>]"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:997
-#, fuzzy
-#| msgid ""
-#| "This option is used to change B<groff> (or possibly B<troff's>)  output "
-#| "to be suitable for a device other than the default.  It implies B<-t>.  "
-#| "Examples (provided with Groff-1.17) include B<dvi>, B<latin1>, B<ps>, "
-#| "B<utf8>, B<X75> and B<X100>."
 msgid ""
 "This option is used to change B<groff> (or possibly B<troff's>)  output to "
 "be suitable for a device other than the default.  It implies B<-t>.  "
 "Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
 "B<utf8>, B<X75> and B<X100>."
 msgstr ""
-"Ова опција се користи за промену излаза B<грофф>а (или по могућству "
-"B<трофф>а) како би био погодан и за друге уређаје осим основног.  "
-"Подразумева B<-t>.  Примери (достављени са Грофф-ом 1.17) обухватају B<дви>, "
-"B<латин1>, B<пс>, B<утф8>, B<Икс75> и B<Икс100>."
+"Ова опција се користи за промену излаза B<groff>-а (или по могућству "
+"B<troff>-а) како би био погодан и за друге уређаје осим основног.  "
+"Подразумева B<-t>.  Примери (достављени са groff-ом 1.23.0) обухватају "
+"B<dvi>, B<latin1>, B<pdf>, B<ps>, B<utf8>, B<X75> и B<X100>."
 
 #. type: TP
 #: ../../man/man1/man.man1:997
@@ -2279,10 +2219,10 @@ msgid ""
 "this option is passed to B<groff> and will suppress the use of a post-"
 "processor.  It implies B<-t>."
 msgstr ""
-"B<грофф> ће покренути B<трофф>а а затим користити одговарајући пост-"
-"обрађивач да би створио излаз погодан за изабрани уређај.  Ако I<%трофф%> "
-"јесте B<грофф>, ова опција се прослеђује B<грофф>у и потиснуће употребу пост-"
-"обрађивача.  Подразумева B<-t>."
+"B<groff> ће покренути B<troff>а а затим користити одговарајући пост-"
+"обрађивач да би створио излаз погодан за изабрани уређај.  Ако I<%troff%> "
+"јесте B<groff>, ова опција се прослеђује B<groff>-у и потиснуће употребу "
+"пост-обрађивача.  Подразумева B<-t>."
 
 #. type: SS
 #: ../../man/man1/man.man1:1043
@@ -2326,6 +2266,8 @@ msgid ""
 "For example, B<MANROFFOPT=-P-i> tells the formatter to use italic text "
 "(which is only supported by some terminals) rather than underlined text."
 msgstr ""
+"На пример, B<MANROFFOPT=-P-i> говори обликовачу да користи искошени текст "
+"(који је подржан на само неким терминалима) уместо подвученог текста."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1107
@@ -2371,8 +2313,8 @@ msgid ""
 "for the B<less> pager, as if it had been passed using the B<-r> option (so "
 "any occurrences of the text B<$MAN_PN> will be expanded in the same way).  "
 "For example, if you want to set the prompt string unconditionally to \\(lqmy "
-"prompt string\\(rq, set $B<MANLESS> to \\(oqB<-Psmy\\ prompt\\ "
-"string>\\(cq.  Using the B<-r> option overrides this environment variable."
+"prompt string\\(rq, set $B<MANLESS> to \\(oqB<-Psmy\\ prompt\\ string>\\"
+"(cq.  Using the B<-r> option overrides this environment variable."
 msgstr ""
 "Ако је постављено $B<MANLESS>, његова вредност се користи као основна ниска "
 "упита за страничара B<less>, као да је прослеђен коришћењем опције B<-r> "
@@ -2406,8 +2348,8 @@ msgid ""
 "they will become obsolete.  N.B.  All spaces that should be interpreted as "
 "part of an option's argument must be escaped."
 msgstr ""
-"Ако је постављено $B<MANOPT>, биће обрађен пре B<%ман%>ове линије наредби и "
-"очекује се да буде у сличном запису.  Како све остале B<%ман%>ом одређене "
+"Ако је постављено $B<MANOPT>, биће обрађен пре B<%man%>-ове линије наредби и "
+"очекује се да буде у сличном запису.  Како све остале B<%man%>-ом одређене "
 "променљиве окружења могу бити изражене као опције линије наредби, и такви су "
 "кандидати за укључивање у $B<MANOPT> очекује се да постану застареле.  Сви "
 "размаци који требају бити протумачени као део аргумента опције морају имати "
@@ -2445,7 +2387,7 @@ msgstr ""
 "спојку), знаци обликовања се одбацују да би се олакшало читање резултата без "
 "нарочитих алата.  Међутим, ако је $B<MAN_KEEP_FORMATTING> постављено на било "
 "коју не-празну вредност, ти знаци обликовања се задржавају.  Ово може бити "
-"корисно омотачима око B<%ман%>а који могу да протумаче знаке обликовања."
+"корисно омотачима око B<%man%>а који могу да протумаче знаке обликовања."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1238
@@ -2505,7 +2447,7 @@ msgid ""
 "B<setlocale>(3)  for precise details."
 msgstr ""
 "Зависно од система и примене, једно или и $B<LANG> и $B<LC_MESSAGES> ће бити "
-"пропитани за текућим језиком поруке.  B<%ман%> ће приказати своје поруке на "
+"пропитани за текућим језиком поруке.  B<%man%> ће приказати своје поруке на "
 "том језику (ако је доступан).  Погледајте B<setlocale>(3) за тачније "
 "појединости."
 
@@ -2513,7 +2455,7 @@ msgstr ""
 #: ../../man/man1/man.man1:1274 ../../man/man1/manpath.man1:114
 #: ../../man/man8/catman.man8:105 ../../man/man8/mandb.man8:189
 msgid "man-db configuration file."
-msgstr "Датотека подешавања ман-дб-а."
+msgstr "„man-db“ датотека подешавања."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1277
@@ -2524,12 +2466,12 @@ msgstr "Општа хијерархија странице упутства."
 #: ../../man/man1/man.man1:1277
 #, no-wrap
 msgid "STANDARDS"
-msgstr ""
+msgstr "СТАНДАРДИ"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1279
 msgid "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
-msgstr ""
+msgstr "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1296
@@ -2551,8 +2493,8 @@ msgstr "ИСТОРИЈАТ"
 msgid ""
 "1990, 1991 \\(en Originally written by John W.\\& Eaton (jwe@che.utexas.edu)."
 msgstr ""
-"1990, 1991 \\(en Први је осмислио и написао Џон В.\\& Итон (jwe@che.utexas."
-"edu)."
+"1990, 1991 \\(en Први је осмислио и написао Џон В.\\& Итон "
+"(jwe@che.utexas.edu)."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1301
@@ -2566,12 +2508,13 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man1/man.man1:1305
 msgid ""
-"30th April 1994 \\(en 23rd February 2000: Wilf.\\& (G.Wilford@ee.surrey.ac."
-"uk)  has been developing and maintaining this package with the help of a few "
-"dedicated people."
+"30th April 1994 \\(en 23rd February 2000: Wilf.\\& "
+"(G.Wilford@ee.surrey.ac.uk)  has been developing and maintaining this "
+"package with the help of a few dedicated people."
 msgstr ""
-"30. април 1994. \\(en 23. фебруар 2000.: Вилф.\\& (G.Wilford@ee.surrey.ac."
-"uk)  је развијао и одржавао овај пакет уз помоћ неколико људи."
+"30. април 1994. \\(en 23. фебруар 2000.: Вилф.\\& "
+"(G.Wilford@ee.surrey.ac.uk)  је развијао и одржавао овај пакет уз помоћ "
+"неколико људи."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1309
@@ -2580,15 +2523,15 @@ msgid ""
 "E<lt>fpolacco@debian.orgE<gt> maintained and enhanced this package for the "
 "Debian project, with the help of all the community."
 msgstr ""
-"30. октобар 1996. \\(en 30. март 2001.: Фабрицио Плако E<lt>fpolacco@debian."
-"orgE<gt> је одржавао и побољшао овај пакет за пројекат Дебијана, уз помоћ "
-"читаве заједнице."
+"30. октобар 1996. \\(en 30. март 2001.: Фабрицио Плако "
+"E<lt>fpolacco@debian.orgE<gt> је одржавао и побољшао овај пакет за пројекат "
+"Дебијана, уз помоћ читаве заједнице."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1312
 msgid ""
-"31st March 2001 \\(en present day: Colin Watson E<lt>cjwatson@debian."
-"orgE<gt> is now developing and maintaining man-db."
+"31st March 2001 \\(en present day: Colin Watson "
+"E<lt>cjwatson@debian.orgE<gt> is now developing and maintaining man-db."
 msgstr ""
 "31. март 2001. \\(en до данас: Колин Вотсон E<lt>cjwatson@debian.orgE<gt> "
 "сада развија и одржава „man-db“."
@@ -2596,7 +2539,7 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man1/man-recode.man1:12
 msgid "%man_recode% - convert manual pages to another encoding"
-msgstr "%manconv% - претвара странице упутства у друго кодирање"
+msgstr "%man_recode% - претвара странице упутства у друго кодирање"
 
 #. type: Plain text
 #: ../../man/man1/man-recode.man1:20
@@ -2710,8 +2653,8 @@ msgid ""
 "an explicit encoding declaration, since they may be in UTF-8 or in a legacy "
 "character set."
 msgstr ""
-"B<%манконв%> претвара страницу упутства из једног кодирања у друго, као "
-"B<иконв>.  Насупрот B<иконв>-у, може у низу да испроба више могућих улазних "
+"B<%manconv%> претвара страницу упутства из једног кодирања у друго, као "
+"B<iconv>.  Насупрот B<иконв>-у, може у низу да испроба више могућих улазних "
 "кодирања.  Ово је корисно за странице упутства инсталиране у директоријумима "
 "без изричите објаве кодирања, како оне могу бити у УТФ-8 или у застарелом "
 "скупу знакова."
@@ -2724,7 +2667,7 @@ msgid ""
 "command line.  Encoding declarations have the following form:"
 msgstr ""
 "Ако је пронађена објава кодирања у првом реду странице упутства, та објава "
-"преписује свако улазно кодирање наведено на линији наредби B<%манконв%>-а.  "
+"преписује свако улазно кодирање наведено на линији наредби B<%manconv%>-а.  "
 "Објаве кодирања имају следећи облик:"
 
 #. type: TP
@@ -2874,7 +2817,7 @@ msgid ""
 "searches the manual page names and displays the manual page descriptions of "
 "any I<name> matched."
 msgstr ""
-"Свака страница упутства има кратак опис који иде уз њу.  B<%шта-је%> "
+"Свака страница упутства има кратак опис који иде уз њу.  B<%whatis%> "
 "претражује називе страница упутства и приказује описе страница упутства за "
 "сваки пронађени I<назив>."
 
@@ -2900,7 +2843,7 @@ msgid ""
 "the relative B<index> database, issue the command:"
 msgstr ""
 "Базе података B<попис>а се користе у току претраге, а освежава их програм "
-"B<%мандб%>.  Зависно од ваше инсталације, ово може бити покретано повременим "
+"B<%mandb%>.  Зависно од ваше инсталације, ово може бити покретано повременим "
 "послом крона, или може бити потребно ручно покретање након инсталације нових "
 "страница упутстава.  Да створите текст старог стила B<шта-је> базе података "
 "из односне базе података B<попис>а, задајте наредбу:"
@@ -2926,7 +2869,7 @@ msgid ""
 msgstr ""
 "Тумачи сваки I<назив> као регуларан израз.  Ако I<назив> одговара неком делу "
 "назива странице, поклапање ће бити учињено.  Ова опција доводи до тога да "
-"B<%шта-је%> буде некако спорији услед природе претрага базе података."
+"B<%whatis%> буде некако спорији услед природе претрага базе података."
 
 #. type: Plain text
 #: ../../man/man1/whatis.man1:100
@@ -2938,7 +2881,7 @@ msgid ""
 msgstr ""
 "Тумачи сваки I<назив> као образац који садржи џокере у стилу конзоле.  Да би "
 "поређење било урађено, проширени I<назив> мора да одговара читавом називу "
-"странице.  Ова опција доводи до тога да B<%шта-је%> буде некако спорији "
+"странице.  Ова опција доводи до тога да B<%whatis%> буде некако спорији "
 "услед природе претрага базе података."
 
 #. type: Plain text
@@ -3410,7 +3353,7 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man5/manpath.man5:240
 msgid "This flag prevents B<%man%>(1)  from creating cat pages automatically."
-msgstr "Ова опција спречава B<%ман%>(1) да самостално створи кат странице."
+msgstr "Ова опција спречава B<%man%>(1) да самостално створи кат странице."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:244
@@ -3475,10 +3418,10 @@ msgid ""
 "decision to support cat pages is that of the local administrator, who must "
 "provide suitable directories to contain them."
 msgstr ""
-"B<%катман%> се користи за стварање освеженог скупа унапред обликованих "
+"B<%catman%> се користи за стварање освеженог скупа унапред обликованих "
 "страница упутства познатих као кат странице.  Кат странице су углавном много "
 "брже за приказивање него изворне странице упутства, али захтевају додатни "
-"складишни простор.  Одлуку о подржавању доноси месни администратор, који "
+"складишни простор.  Одлуку о подржавању доноси локални администратор, који "
 "мора да обезбеди погодне директоријуме који ће их садржати."
 
 #. type: Plain text
@@ -3492,11 +3435,11 @@ msgid ""
 "undefined.  Supplying B<%catman%> with a set of whitespace-delimited section "
 "names will override both of the above."
 msgstr ""
-"Опције доступне B<%катман%>у јесу хијерархије страница упутства и одељци за "
+"Опције доступне B<%catman%>у јесу хијерархије страница упутства и одељци за "
 "предобликовање.  Основне хијерархије су оне наведене као хијерархије система "
-"у датотеци подешавања ман-дба, а основни одељци су или садржаји променљиве "
-"окружења $B<MANSECT> одвојени двотачком или стандни скуп преведен у B<%ман%> "
-"ако није одређено $B<MANSECT>.  Придодавањем B<%катман%>у скупа назива "
+"у датотеци подешавања mandb-а, а основни одељци су или садржаји променљиве "
+"окружења $B<MANSECT> одвојени двотачком или стандни скуп преведен у B<%man%> "
+"ако није одређено $B<MANSECT>.  Придодавањем B<%catman%>у скупа назива "
 "одељака одвојених празнинама ће преписати оба."
 
 #. type: Plain text
@@ -3505,7 +3448,7 @@ msgid ""
 "B<%catman%> makes use of the B<index> database cache associated with each "
 "hierarchy to determine which files need to be formatted."
 msgstr ""
-"B<%катман> користи оставу B<пописа> базе података придружену свакој "
+"B<%catman%> користи оставу B<пописа> базе података придружену свакој "
 "хијерархији да одреди које датотеке треба обликовати."
 
 #. type: Plain text
@@ -3566,9 +3509,9 @@ msgid ""
 "requests, bogus manual page filenames and manual pages from which the "
 "B<whatis> cannot be parsed."
 msgstr ""
-"Приликом стварања или освежавања B<пописа>, B<%мандб%> ће упозорити о лошим "
-"РОФФ .so захтевима, нетачним називима датотека странице упутства из којих "
-"B<шта-је> не може бити обрађен."
+"Приликом стварања или освежавања B<пописа>, B<%mandb%> ће упозорити о лошим "
+"„ROFF .so“ захтевима, нетачним називима датотека странице упутства из којих "
+"B<whatis> не може бити обрађен."
 
 #. type: Plain text
 #: ../../man/man8/mandb.man8:52
@@ -3577,9 +3520,9 @@ msgid ""
 "internal system manual page hierarchy search path, determined from "
 "information found within the man-db configuration file."
 msgstr ""
-"Додавањем B<%мандб%>у изборне путање одвојене двотачком ће преписати путању "
+"Додавањем B<%mandb%>-у изборне путање одвојене двотачком ће преписати путању "
 "претраге хијерархије унутрашњег система странице упутства, одређену из "
-"податка пронађеног у ман-дб датотеци подешавања."
+"податка пронађеног у „man-db“ датотеци подешавања."
 
 #. type: SH
 #: ../../man/man8/mandb.man8:52
@@ -3593,7 +3536,7 @@ msgid ""
 "B<%mandb%> can be compiled with support for any one of the following "
 "database types."
 msgstr ""
-"B<%мандб%> може бити преведен са подршком за сваку од следећих врста база "
+"B<%mandb%> може бити преведен са подршком за сваку од следећих врста база "
 "података."
 
 #. type: tbl table
@@ -3674,7 +3617,7 @@ msgstr ""
 "Оне врсте база података које подржавају неусаглашена освежавања обезбеђују "
 "побољшану брзину уз цену могућег оштећења у случају неустаљеног завршетка.  "
 "У неустаљеном случају у коме је до тога дошло, може бити неопходно поново "
-"покренути B<%мандб%> са опцијом B<-c> зарад поновног стварање базе података "
+"покренути B<%mandb%> са опцијом B<-c> зарад поновног стварање базе података "
 "од саме нуле."
 
 #. type: Plain text
@@ -3709,9 +3652,9 @@ msgid ""
 "implies B<--no-purge.> This may be necessary if a database becomes corrupt "
 "or if a new database storage scheme is introduced in the future."
 msgstr ""
-"По основи, B<%мандб%> ће покушати да освежи сваку претходно створену базу "
+"По основи, B<%mandb%> ће покушати да освежи сваку претходно створену базу "
 "подтаака.  Ако база података не постоји, направиће је.  Ова опција приморава "
-"B<%мандб%> да обрише претходне базе података и да их поново направи од нуле, "
+"B<%mandb%> да обрише претходне базе података и да их поново направи од нуле, "
 "и подразумева B<--no-purge.> Ово може бити неопходно ако база података "
 "постане оштећена или ако је касније уведена нова шема складиштења базе "
 "података."
@@ -3732,7 +3675,7 @@ msgid ""
 "With this option, B<%mandb%> will not alter existing databases."
 msgstr ""
 "Обавља провере исправности над страницама упутства у путањама претраге "
-"хијерархије.  Са овом опцијом, B<%мандб%> неће изменити постојеће базе "
+"хијерархије.  Са овом опцијом, B<%mandb%> неће изменити постојеће базе "
 "података."
 
 #. type: Plain text
@@ -3744,7 +3687,7 @@ msgid ""
 "implies B<-p> and disables B<-c> and B<-s>."
 msgstr ""
 "Освежава само уносе за дати назив датотеке.  Ова опција није за општу "
-"уптребу; коришћена је изнутра B<%ман%>ом када је преведен опцијом "
+"употребу; коришћена је изнутра B<%man%>-ом када је преведен опцијом "
 "B<MAN_DB_UPDATES> и када је пронашао да је страница застарела.  Подразумева "
 "B<-p> а искључује B<-c> и B<-s>."
 
