@@ -1,3 +1,10 @@
+man-db 2.13.1
+=============
+
+Fixes:
+
+ * Tolerate additional spaces in preprocessor strings.
+
 man-db 2.13.0 (29 August 2024)
 ==============================
 

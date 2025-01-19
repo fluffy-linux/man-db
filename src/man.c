@@ -1035,12 +1035,19 @@ static char *get_preprocessors_from_file (decompress *decomp, int prefixes)
 	if (!line)
 		return NULL;
 
-	if (!strncmp (line, PP_COOKIE, 4)) {
-		const char *newline = strchr (line, '\n');
+	if (!strncmp (line, PP_COOKIE, strlen (PP_COOKIE))) {
+		const char *cookie = line + strlen (PP_COOKIE);
+		const char *newline;
+
+		/* Tolerate additional spaces. */
+		while (*cookie == ' ')
+			++cookie;
+
+		newline = strchr (cookie, '\n');
 		if (newline)
-			return xstrndup (line + 4, newline - (line + 4));
+			return xstrndup (cookie, newline - cookie);
 		else
-			return xstrdup (line + 4);
+			return xstrdup (cookie);
 	}
 	return NULL;
 }
