@@ -338,7 +338,7 @@ srlatin_name	(I[Mm][Ee]|N[Aa][Zz][Ii][Vv])
 sv_name		N[Aa][Mm][Nn]
 ta_name		பெய
 tr_name		(A[Dd]|(İ|i)S(İ|i)M)
-uk_name		Н(А|а)(З|з)(В|в)(А|а)
+uk_name		(Н(А|а)(З|з)(В|в)(А|а)|І(М|м)ʼ(Я|я))
 vi_name		T(Ê|ê)[Nn]
 zh_CN_name	名{blank}?(称|字){blank}?.*
 zh_TW_name	(名{blank}?(稱|字)|命令名){blank}?.*
