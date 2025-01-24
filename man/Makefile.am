@@ -39,6 +39,7 @@ DIST_SUBDIRS = \
 	sr \
 	sv \
 	tr \
+	uk \
 	zh_CN
 
 LINGUA = .
