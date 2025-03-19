@@ -404,6 +404,15 @@ AC_TYPE_PID_T
 AC_TYPE_UID_T
 AC_TYPE_SIZE_T
 
+dnl _nl_msg_cat_cntr is required for GNU gettext
+AC_MSG_CHECKING([for _nl_msg_cat_cntr])
+AC_LINK_IFELSE([AC_LANG_PROGRAM(
+	[[#include <libintl.h>
+	extern int _nl_msg_cat_cntr;]],
+	[[++_nl_msg_cat_cntr;]])],
+	AC_MSG_RESULT([yes]); AC_DEFINE([HAVE_NL_MSG_CAT_CNTR], [], [_nl_msg_cat_cntr from GNU Gettext]),
+	AC_MSG_RESULT([no]))
+
 # Check for pipeline library.
 PKG_CHECK_MODULES([libpipeline], [libpipeline >= 1.5.0])
 
