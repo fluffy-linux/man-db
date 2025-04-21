@@ -71,7 +71,7 @@
 #include "manconv_client.h"
 
 #define YY_READ_BUF_SIZE	1024
-#define MAX_NAME		8192
+#define MAX_NAME		16384
 
 /* defines the ordered list of filters detected by lexgrog */
 enum {
