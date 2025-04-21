@@ -5,7 +5,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: man-db-manpages-2.12.1-pre1\n"
-"POT-Creation-Date: 2024-08-29 11:53+0100\n"
+"POT-Creation-Date: 2025-04-21 18:50+0100\n"
 "PO-Revision-Date: 2025-01-23 14:42+0200\n"
 "Last-Translator: Volodymyr Lisivka <vlisivka@gmail.com>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
@@ -330,7 +330,7 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:176 ../../man/man1/lexgrog.man1:124
-#: ../../man/man1/man.man1:1047 ../../man/man1/man-recode.man1:75
+#: ../../man/man1/man.man1:1048 ../../man/man1/man-recode.man1:75
 #: ../../man/man1/manconv.man1:70 ../../man/man1/manpath.man1:81
 #: ../../man/man1/whatis.man1:180 ../../man/man1/zsoelim.man1:67
 #: ../../man/man8/accessdb.man8:36 ../../man/man8/catman.man8:71
@@ -339,7 +339,7 @@ msgstr "Надрукувати повідомлення довідки та ви
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:179 ../../man/man1/lexgrog.man1:127
-#: ../../man/man1/man.man1:1050 ../../man/man1/manpath.man1:84
+#: ../../man/man1/man.man1:1051 ../../man/man1/manpath.man1:84
 #: ../../man/man1/whatis.man1:183 ../../man/man8/accessdb.man8:39
 #: ../../man/man8/catman.man8:74 ../../man/man8/mandb.man8:135
 msgid "Print a short usage message and exit."
@@ -347,7 +347,7 @@ msgstr "Надрукувати коротке повідомлення про в
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:182 ../../man/man1/lexgrog.man1:130
-#: ../../man/man1/man.man1:1053 ../../man/man1/man-recode.man1:78
+#: ../../man/man1/man.man1:1054 ../../man/man1/man-recode.man1:78
 #: ../../man/man1/manconv.man1:73 ../../man/man1/manpath.man1:87
 #: ../../man/man1/whatis.man1:186 ../../man/man1/zsoelim.man1:70
 #: ../../man/man8/accessdb.man8:42 ../../man/man8/catman.man8:77
@@ -356,7 +356,7 @@ msgstr "Показати інформацію про версію."
 
 #. type: SH
 #: ../../man/man1/apropos.man1:182 ../../man/man1/lexgrog.man1:130
-#: ../../man/man1/man.man1:1053 ../../man/man1/whatis.man1:186
+#: ../../man/man1/man.man1:1054 ../../man/man1/whatis.man1:186
 #: ../../man/man8/mandb.man8:138
 #, no-wrap
 msgid "EXIT STATUS"
@@ -364,19 +364,19 @@ msgstr "СТАТУС ВИХОДУ"
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:186 ../../man/man1/lexgrog.man1:134
-#: ../../man/man1/man.man1:1057 ../../man/man1/whatis.man1:190
+#: ../../man/man1/man.man1:1058 ../../man/man1/whatis.man1:190
 #: ../../man/man8/mandb.man8:142
 msgid "Successful program execution."
 msgstr "Успішне виконання програми."
 
 #. type: Plain text
-#: ../../man/man1/apropos.man1:189 ../../man/man1/man.man1:1060
+#: ../../man/man1/apropos.man1:189 ../../man/man1/man.man1:1061
 #: ../../man/man1/whatis.man1:193
 msgid "Usage, syntax or configuration file error."
 msgstr "Помилка використання, синтаксису або файлу конфігурації."
 
 #. type: Plain text
-#: ../../man/man1/apropos.man1:192 ../../man/man1/man.man1:1063
+#: ../../man/man1/apropos.man1:192 ../../man/man1/man.man1:1064
 #: ../../man/man1/whatis.man1:196 ../../man/man8/mandb.man8:148
 msgid "Operational error."
 msgstr "Операційна помилка."
@@ -387,7 +387,7 @@ msgid "Nothing was found that matched the criteria specified."
 msgstr "Нічого не знайдено, що б відповідало зазначеним критеріям."
 
 #. type: SH
-#: ../../man/man1/apropos.man1:195 ../../man/man1/man.man1:1069
+#: ../../man/man1/apropos.man1:195 ../../man/man1/man.man1:1070
 #: ../../man/man1/manpath.man1:87 ../../man/man1/whatis.man1:199
 #: ../../man/man8/catman.man8:77
 #, no-wrap
@@ -395,7 +395,7 @@ msgid "ENVIRONMENT"
 msgstr "СЕРЕДОВИЩЕ"
 
 #. type: Plain text
-#: ../../man/man1/apropos.man1:204 ../../man/man1/man.man1:1185
+#: ../../man/man1/apropos.man1:204 ../../man/man1/man.man1:1186
 #: ../../man/man1/manpath.man1:110 ../../man/man1/whatis.man1:208
 msgid ""
 "If $B<SYSTEM> is set, it will have the same effect as if it had been "
@@ -415,7 +415,7 @@ msgstr ""
 "пошуку ієрархії сторінок довідки, розділений двокрапками."
 
 #. type: Plain text
-#: ../../man/man1/apropos.man1:217 ../../man/man1/man.man1:1083
+#: ../../man/man1/apropos.man1:217 ../../man/man1/man.man1:1084
 #: ../../man/man1/manpath.man1:102 ../../man/man1/whatis.man1:221
 #: ../../man/man8/catman.man8:101
 msgid ""
@@ -451,7 +451,7 @@ msgstr ""
 "вираз (B<-r>). Сьогодні це є стандартною поведінкою."
 
 #. type: SH
-#: ../../man/man1/apropos.man1:238 ../../man/man1/man.man1:1270
+#: ../../man/man1/apropos.man1:238 ../../man/man1/man.man1:1271
 #: ../../man/man1/manpath.man1:110 ../../man/man1/whatis.man1:233
 #: ../../man/man8/catman.man8:101 ../../man/man8/mandb.man8:185
 #, no-wrap
@@ -477,7 +477,7 @@ msgstr "Традиційна текстова база даних B<whatis>."
 
 #. type: SH
 #: ../../man/man1/apropos.man1:255 ../../man/man1/lexgrog.man1:226
-#: ../../man/man1/man.man1:1279 ../../man/man1/man-recode.man1:78
+#: ../../man/man1/man.man1:1280 ../../man/man1/man-recode.man1:78
 #: ../../man/man1/manconv.man1:73 ../../man/man1/manpath.man1:114
 #: ../../man/man1/whatis.man1:250 ../../man/man1/zsoelim.man1:70
 #: ../../man/man8/catman.man8:116 ../../man/man8/mandb.man8:207
@@ -497,7 +497,7 @@ msgstr "АВТОР"
 
 #. type: SH
 #: ../../man/man1/apropos.man1:265 ../../man/man1/lexgrog.man1:249
-#: ../../man/man1/man.man1:1312 ../../man/man1/man-recode.man1:82
+#: ../../man/man1/man.man1:1313 ../../man/man1/man-recode.man1:82
 #: ../../man/man1/manconv.man1:81 ../../man/man1/manpath.man1:124
 #: ../../man/man1/whatis.man1:260 ../../man/man1/zsoelim.man1:81
 #: ../../man/man5/manpath.man5:240 ../../man/man8/accessdb.man8:48
@@ -1093,8 +1093,9 @@ msgstr ""
 
 #. type: TP
 #: ../../man/man1/man.man1:202
-#, no-wrap
-msgid "B<%man% '>I<man>(I<7>)'"
+#, fuzzy, no-wrap
+#| msgid "B<%man% '>I<man>(I<7>)'"
+msgid "B<%man% '>I<man>(I<7>)B<'>"
 msgstr "B<%man% '>I<man>(I<7>)'"
 
 #. type: Plain text
@@ -1865,7 +1866,7 @@ msgstr ""
 "Вона не використовується разом з B<-f> або B<-k>."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:772 ../../man/man1/man.man1:1142
+#: ../../man/man1/man.man1:772 ../../man/man1/man.man1:1143
 msgid ""
 "The value may be a simple command name or a command with arguments, and may "
 "use shell quoting (backslashes, single quotes, or double quotes).  It may "
@@ -1998,43 +1999,43 @@ msgstr ""
 "B<GNU> B<nroff>."
 
 #. type: tbl table
-#: ../../man/man1/man.man1:870
+#: ../../man/man1/man.man1:871
 #, no-wrap
 msgid "Description"
 msgstr "Опис"
 
 #. type: tbl table
-#: ../../man/man1/man.man1:870
+#: ../../man/man1/man.man1:871
 #, no-wrap
 msgid "Octal"
 msgstr "Вісімкове"
 
 #. type: tbl table
-#: ../../man/man1/man.man1:872
+#: ../../man/man1/man.man1:873
 #, no-wrap
 msgid "continuation hyphen"
 msgstr "продовжувальне тире"
 
 #. type: tbl table
-#: ../../man/man1/man.man1:873
+#: ../../man/man1/man.man1:874
 #, no-wrap
 msgid "bullet (middle dot)"
 msgstr "точка (середня точка)"
 
 #. type: tbl table
-#: ../../man/man1/man.man1:874
+#: ../../man/man1/man.man1:875
 #, no-wrap
 msgid "acute accent"
 msgstr "гострий акцент"
 
 #. type: tbl table
-#: ../../man/man1/man.man1:875
+#: ../../man/man1/man.man1:876
 #, no-wrap
 msgid "multiplication sign"
 msgstr "знак множення"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:896
+#: ../../man/man1/man.man1:897
 msgid ""
 "If the I<latin1> column displays correctly, your terminal may be set up for "
 "I<latin1> characters and this option is not necessary.  If the I<latin1> and "
@@ -2051,7 +2052,7 @@ msgstr ""
 "потрібно переглядати сторінки довідника з цією опцією."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:907
+#: ../../man/man1/man.man1:908
 msgid ""
 "This option is ignored when using options B<-t>, B<-H>, B<-T>, or B<-Z> and "
 "may be useless for B<nroff> other than B<GNU's>."
@@ -2060,13 +2061,13 @@ msgstr ""
 "може бути непридатною для інших B<nroff>, крім B<GNU>."
 
 #. type: TP
-#: ../../man/man1/man.man1:907
+#: ../../man/man1/man.man1:908
 #, no-wrap
 msgid "B<-E\\ >I<encoding>,\\ B<--encoding>=I<encoding>"
 msgstr "B<-E\\ >I<кодування>,\\ B<--encoding>=I<кодування>"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:918
+#: ../../man/man1/man.man1:919
 msgid ""
 "Generate output for a character encoding other than the default.  For "
 "backward compatibility, I<encoding> may be an B<nroff> device such as "
@@ -2079,7 +2080,7 @@ msgstr ""
 "справжнім кодуванням символів, таким як B<UTF-8>."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:927
+#: ../../man/man1/man.man1:928
 msgid ""
 "Normally, B<nroff> will automatically hyphenate text at line breaks even in "
 "words that do not contain hyphens, if it is necessary to do so to lay out "
@@ -2093,7 +2094,7 @@ msgstr ""
 "тому слова будуть переноситися тільки коли вони вже містять дефіси."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:936
+#: ../../man/man1/man.man1:937
 msgid ""
 "If you are writing a manual page and simply want to prevent B<nroff> from "
 "hyphenating a word at an inappropriate point, do not use this option, but "
@@ -2108,7 +2109,7 @@ msgstr ""
 "«\\e%» на початку слова, щоб запобігти його переносу."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:943
+#: ../../man/man1/man.man1:944
 msgid ""
 "Normally, B<nroff> will automatically justify text to both margins.  This "
 "option disables full justification, leaving justified only to the left "
@@ -2119,7 +2120,7 @@ msgstr ""
 "іноді називається «вирівнюванням вліво»."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:950
+#: ../../man/man1/man.man1:951
 msgid ""
 "If you are writing a manual page and simply want to prevent B<nroff> from "
 "justifying certain paragraphs, do not use this option, but consult the "
@@ -2134,13 +2135,13 @@ msgstr ""
 "заповнення."
 
 #. type: TP
-#: ../../man/man1/man.man1:950
+#: ../../man/man1/man.man1:951
 #, no-wrap
 msgid "B<-p\\ >I<string>,\\ B<--preprocessor=>I<string>"
 msgstr "B<-p\\ >I<рядок>,\\ B<--preprocessor=>I<рядок>"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:969
+#: ../../man/man1/man.man1:970
 msgid ""
 "Specify the sequence of preprocessors to run before B<nroff> or B<troff>/"
 "B<groff>.  Not all installations will have a full set of preprocessors.  "
@@ -2157,7 +2158,7 @@ msgstr ""
 "$B<MANROFFSEQ>. B<%zsoelim%> завжди запускається як перший препроцесор."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:979
+#: ../../man/man1/man.man1:980
 msgid ""
 "Use I<%troff%> to format the manual page to stdout.  This option is not "
 "required in conjunction with B<-H>, B<-T>, or B<-Z>."
@@ -2166,13 +2167,13 @@ msgstr ""
 "stdout. Ця опція не потрібна разом з B<-H>, B<-T> або B<-Z>."
 
 #. type: TP
-#: ../../man/man1/man.man1:979
+#: ../../man/man1/man.man1:980
 #, no-wrap
 msgid "B<-T>[I<device\\/>], B<--troff-device>[=I<device\\/>]"
 msgstr "B<-T>[I<пристрій\\/>], B<--troff-device>[=I<пристрій\\/>]"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:997
+#: ../../man/man1/man.man1:998
 msgid ""
 "This option is used to change B<groff> (or possibly B<troff's>)  output to "
 "be suitable for a device other than the default.  It implies B<-t>.  "
@@ -2185,13 +2186,13 @@ msgstr ""
 "B<pdf>, B<ps>, B<utf8>, B<X75> та B<X100>."
 
 #. type: TP
-#: ../../man/man1/man.man1:997
+#: ../../man/man1/man.man1:998
 #, no-wrap
 msgid "B<-H>[I<browser\\/>], B<--html>[=I<browser\\/>]"
 msgstr "B<-H>[I<переглядач\\/>], B<--html>[=I<переглядач\\/>]"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1013
+#: ../../man/man1/man.man1:1014
 msgid ""
 "This option will cause B<groff> to produce HTML output, and will display "
 "that output in a web browser.  The choice of browser is determined by the "
@@ -2208,13 +2209,13 @@ msgstr ""
 "працюватиме тільки з B<GNU> B<troff>."
 
 #. type: TP
-#: ../../man/man1/man.man1:1013
+#: ../../man/man1/man.man1:1014
 #, no-wrap
 msgid "B<-X>[I<dpi\\/>], B<--gxditview>[=I<dpi\\/>]"
 msgstr "B<-X>[I<dpi\\/>], B<--gxditview>[=I<dpi\\/>]"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1027
+#: ../../man/man1/man.man1:1028
 msgid ""
 "This option displays the output of B<groff> in a graphical window using the "
 "B<gxditview> program.  The I<dpi> (dots per inch) may be 75, 75-12, 100, or "
@@ -2229,7 +2230,7 @@ msgstr ""
 "з відповідним пристроєм X75, X75-12, X100 або X100-12."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1043
+#: ../../man/man1/man.man1:1044
 msgid ""
 "B<groff> will run B<troff> and then use an appropriate post-processor to "
 "produce output suitable for the chosen device.  If I<%troff%> is B<groff>, "
@@ -2242,18 +2243,18 @@ msgstr ""
 "пост-процесора. Він підтверджує B<-t>."
 
 #. type: SS
-#: ../../man/man1/man.man1:1043
+#: ../../man/man1/man.man1:1044
 #, no-wrap
 msgid "Getting help"
 msgstr "Отримання допомоги"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1066
+#: ../../man/man1/man.man1:1067
 msgid "A child process returned a non-zero exit status."
 msgstr "Дочірній процес повернув статус виходу, відмінний від нуля."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1069
+#: ../../man/man1/man.man1:1070
 msgid ""
 "At least one of the pages/files/keywords didn't exist or wasn't matched."
 msgstr ""
@@ -2261,7 +2262,7 @@ msgstr ""
 "знайдена."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1076
+#: ../../man/man1/man.man1:1077
 msgid ""
 "If $B<MANPATH> is set, its value is used as the path to search for manual "
 "pages."
@@ -2270,7 +2271,7 @@ msgstr ""
 "для пошуку сторінок довідки."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1095
+#: ../../man/man1/man.man1:1096
 msgid ""
 "Every time B<man> invokes the formatter (B<nroff>, B<troff>, or B<groff>), "
 "it adds the contents of $B<MANROFFOPT> to the formatter's command line."
@@ -2280,7 +2281,7 @@ msgstr ""
 "форматувальника."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1100
+#: ../../man/man1/man.man1:1101
 msgid ""
 "For example, B<MANROFFOPT=-P-i> tells the formatter to use italic text "
 "(which is only supported by some terminals) rather than underlined text."
@@ -2290,7 +2291,7 @@ msgstr ""
 "підкресленого."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1107
+#: ../../man/man1/man.man1:1108
 msgid ""
 "If $B<MANROFFSEQ> is set, its value is used to determine the set of "
 "preprocessors to pass each manual page through.  The default preprocessor "
@@ -2301,7 +2302,7 @@ msgstr ""
 "Список препроцесорів за замовчуванням залежить від системи."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1119 ../../man/man8/catman.man8:88
+#: ../../man/man1/man.man1:1120 ../../man/man8/catman.man8:88
 msgid ""
 "If $B<MANSECT> is set, its value is a colon-delimited list of sections and "
 "it is used to determine which manual sections to search and in what order.  "
@@ -2314,7 +2315,7 @@ msgstr ""
 "перевизначено директивою B<SECTION> у файлі I<%manpath_config_file%>."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1136
+#: ../../man/man1/man.man1:1137
 msgid ""
 "If $B<MANPAGER> or $B<PAGER> is set ($B<MANPAGER> is used in preference), "
 "its value is used as the name of the program used to display the manual "
@@ -2328,7 +2329,7 @@ msgstr ""
 "B<%cat%>."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1161
+#: ../../man/man1/man.man1:1162
 msgid ""
 "If $B<MANLESS> is set, its value will be used as the default prompt string "
 "for the B<less> pager, as if it had been passed using the B<-r> option (so "
@@ -2347,7 +2348,7 @@ msgstr ""
 "середовища."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1177
+#: ../../man/man1/man.man1:1178
 msgid ""
 "If $B<BROWSER> is set, its value is a colon-delimited list of commands, each "
 "of which in turn is used to try to start a web browser for B<man> B<--"
@@ -2362,7 +2363,7 @@ msgstr ""
 "замінюється на одинарний знак відсотка (%), а I<%c> - на двокрапку (:)."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1200
+#: ../../man/man1/man.man1:1201
 msgid ""
 "If $B<MANOPT> is set, it will be parsed prior to B<%man%'s> command line and "
 "is expected to be in a similar format.  As all of the other B<%man%> "
@@ -2380,7 +2381,7 @@ msgstr ""
 "екрановані."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1214
+#: ../../man/man1/man.man1:1215
 msgid ""
 "If $B<MANWIDTH> is set, its value is used as the line length for which "
 "manual pages should be formatted.  If it is not set, manual pages will be "
@@ -2400,7 +2401,7 @@ msgstr ""
 "знаходиться між 66 і 80 символами."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1225
+#: ../../man/man1/man.man1:1226
 msgid ""
 "Normally, when output is not being directed to a terminal (such as to a file "
 "or a pipe), formatting characters are discarded to make it easier to read "
@@ -2417,7 +2418,7 @@ msgstr ""
 "інтерпретувати символи форматування."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1238
+#: ../../man/man1/man.man1:1239
 msgid ""
 "Normally, when output is being directed to a terminal (usually to a pager), "
 "any error output from the command used to produce formatted versions of "
@@ -2439,7 +2440,7 @@ msgstr ""
 "непорожнє значення, вивід помилок буде показуватися звичайним чином."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1250
+#: ../../man/man1/man.man1:1251
 msgid ""
 "On Linux, B<%man%> normally confines subprocesses that handle untrusted data "
 "using a B<seccomp>(2)  sandbox.  This makes it safer to run complex parsing "
@@ -2455,7 +2456,7 @@ msgstr ""
 "вимкнути пісочницю."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1258
+#: ../../man/man1/man.man1:1259
 msgid ""
 "If the $B<PIPELINE_DEBUG> environment variable is set to \"1\", then "
 "B<%man%> will print debugging messages to standard error describing each "
@@ -2466,7 +2467,7 @@ msgstr ""
 "описуючи кожен підпроцес, який він запускає."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1270
+#: ../../man/man1/man.man1:1271
 msgid ""
 "Depending on system and implementation, either or both of $B<LANG> and "
 "$B<LC_MESSAGES> will be interrogated for the current message locale.  "
@@ -2478,29 +2479,29 @@ msgstr ""
 "повідомлення в цій мові (якщо доступна). Див. B<setlocale>(3)."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1274 ../../man/man1/manpath.man1:114
+#: ../../man/man1/man.man1:1275 ../../man/man1/manpath.man1:114
 #: ../../man/man8/catman.man8:105 ../../man/man8/mandb.man8:189
 msgid "man-db configuration file."
 msgstr "конфігураційний файл man-db."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1277
+#: ../../man/man1/man.man1:1278
 msgid "A global manual page hierarchy."
 msgstr "Глобальна ієрархія сторінок довідки."
 
 #. type: SH
-#: ../../man/man1/man.man1:1277
+#: ../../man/man1/man.man1:1278
 #, no-wrap
 msgid "STANDARDS"
 msgstr "СТАНДАРТИ"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1279
+#: ../../man/man1/man.man1:1280
 msgid "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
 msgstr "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1296
+#: ../../man/man1/man.man1:1297
 msgid ""
 "Documentation for some packages may be available in other formats, such as "
 "B<info>(1)  or HTML."
@@ -2509,13 +2510,13 @@ msgstr ""
 "як B<info>(1) або HTML."
 
 #. type: SH
-#: ../../man/man1/man.man1:1296
+#: ../../man/man1/man.man1:1297
 #, no-wrap
 msgid "HISTORY"
 msgstr "ІСТОРІЯ"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1298
+#: ../../man/man1/man.man1:1299
 msgid ""
 "1990, 1991 \\(en Originally written by John W.\\& Eaton (jwe@che.utexas.edu)."
 msgstr ""
@@ -2523,7 +2524,7 @@ msgstr ""
 "(jwe@che.utexas.edu)."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1301
+#: ../../man/man1/man.man1:1302
 msgid ""
 "Dec 23 1992: Rik Faith (faith@cs.unc.edu) applied bug fixes supplied by "
 "Willem Kasdorp (wkasdo@nikhefk.nikef.nl)."
@@ -2532,7 +2533,7 @@ msgstr ""
 "помилок, надані Willem Kasdorp (wkasdo@nikhefk.nikef.nl)."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1305
+#: ../../man/man1/man.man1:1306
 msgid ""
 "30th April 1994 \\(en 23rd February 2000: Wilf.\\& "
 "(G.Wilford@ee.surrey.ac.uk)  has been developing and maintaining this "
@@ -2543,7 +2544,7 @@ msgstr ""
 "декількох присвячених цьому людей."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1309
+#: ../../man/man1/man.man1:1310
 msgid ""
 "30th October 1996 \\(en 30th March 2001: Fabrizio Polacco "
 "E<lt>fpolacco@debian.orgE<gt> maintained and enhanced this package for the "
@@ -2554,7 +2555,7 @@ msgstr ""
 "Debian, з допомогою всієї спільноти."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1312
+#: ../../man/man1/man.man1:1313
 msgid ""
 "31st March 2001 \\(en present day: Colin Watson "
 "E<lt>cjwatson@debian.orgE<gt> is now developing and maintaining man-db."
@@ -3067,6 +3068,19 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:73
+#, fuzzy
+#| msgid ""
+#| "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
+#| "variable is set, then that should consist of a sequence of operating "
+#| "system names separated by commas or colons.  This acts as a template, "
+#| "expanding the search path once more to allow access to other operating "
+#| "systems' manual pages: for each system name, man-db looks for that name "
+#| "as a subdirectory of each entry in the search path, and adds it to the "
+#| "final search path if it exists.  A system name of B<man> inserts the "
+#| "normal search path without subdirectories.  For example, if the search "
+#| "path would otherwise have been I</usr/share/man:/usr/local/man>, and "
+#| "$B<SYSTEM> is set to I<newOS:man>, then the final search path will be I</"
+#| "usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/local/man>."
 msgid ""
 "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
 "variable is set, then that should consist of a sequence of operating system "
@@ -3077,8 +3091,8 @@ msgid ""
 "exists.  A system name of B<man> inserts the normal search path without "
 "subdirectories.  For example, if the search path would otherwise have been "
 "I</usr/share/man:/usr/local/man>, and $B<SYSTEM> is set to I<newOS:man>, "
-"then the final search path will be I</usr/share/man/newOS:/usr/share/man:/"
-"usr/local/man/newOS:/usr/local/man>."
+"then the final search path will be I</usr/share/man/newOS:\\:/usr/share/man:"
+"\\:/usr/local/man/newOS:\\:/usr/local/man>."
 msgstr ""
 "Нарешті, якщо використовується опція B<--systems> або встановлена змінна "
 "середовища $B<SYSTEM>, то це повинно складатися з послідовності імен "
@@ -3310,12 +3324,19 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:209
+#, fuzzy
+#| msgid ""
+#| "If a particular extension is not in this list (say, 1mh) it will be "
+#| "displayed with the rest of the section it belongs to.  The effect of this "
+#| "is that you only need to explicitly list extensions if you want to force "
+#| "a particular order.  Sections with extensions should usually be adjacent "
+#| "to their main section (e.g. \"1 1mh 8 ...\")."
 msgid ""
 "If a particular extension is not in this list (say, 1mh) it will be "
 "displayed with the rest of the section it belongs to.  The effect of this is "
 "that you only need to explicitly list extensions if you want to force a "
 "particular order.  Sections with extensions should usually be adjacent to "
-"their main section (e.g. \"1 1mh 8 ...\")."
+"their main section (e.g.\\& \"1 1mh 8 ...\")."
 msgstr ""
 "Якщо певне розширення не знаходиться у цьому списку (наприклад, 1mh), воно "
 "буде показано разом з іншою секцією, до якої воно належить. Наслідком є те, "

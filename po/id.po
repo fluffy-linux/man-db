@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: man-db 2.10.0-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2024-08-29 11:53+0100\n"
+"POT-Creation-Date: 2025-04-21 18:50+0100\n"
 "PO-Revision-Date: 2022-04-27 19:52+0700\n"
 "Last-Translator: Andika Triwidada <andika@gmail.com>\n"
 "Language-Team: Indonesian <translation-team-id@lists.sourceforge.net>\n"
@@ -204,7 +204,7 @@ msgstr "peringatan: %s: whatis parse untuk %s(%s) gagal"
 msgid "can't search directory %s"
 msgstr "tidak dapat mencari direktori %s"
 
-#: src/check_mandirs.c:378 src/man.c:1755
+#: src/check_mandirs.c:378 src/man.c:1762
 #, c-format
 msgid "can't chown %s"
 msgstr "tidak dapat chown %s"
@@ -214,7 +214,7 @@ msgstr "tidak dapat chown %s"
 msgid "warning: cannot create catdir %s"
 msgstr "peringatan: tidak dapat membuat catdir %s"
 
-#: src/check_mandirs.c:461 src/man.c:1768 src/mandb.c:232
+#: src/check_mandirs.c:461 src/man.c:1775 src/mandb.c:232
 #, c-format
 msgid "can't chmod %s"
 msgstr "tidak dapat chmod %s"
@@ -282,7 +282,7 @@ msgid "warning: whatis for %s exceeds %d byte, truncating."
 msgid_plural "warning: whatis for %s exceeds %d bytes, truncating."
 msgstr[0] "peringatan: whatis untuk %s melebihi %d bytes, dipotong."
 
-#: src/lexgrog.l:886 src/man.c:2356 src/man.c:2438 src/man.c:2534
+#: src/lexgrog.l:886 src/man.c:2363 src/man.c:2445 src/man.c:2541
 #: src/man-recode.c:180 src/man-recode.c:205 src/manconv_main.c:162
 #: src/straycats.c:209 src/ult_src.c:158 src/zsoelim.l:532
 #, c-format
@@ -548,54 +548,54 @@ msgstr "Tidak ada masukan buku panduan untuk %s dalam bagian%s\n"
 msgid "See '%s' for help when manual pages are not available.\n"
 msgstr "Lihat '%s' untuk bantuan ketika halaman manual tidak tersedia.\n"
 
-#: src/man.c:1390
+#: src/man.c:1397
 #, c-format
 msgid "ignoring unknown preprocessor `%c'"
 msgstr "mengabaikan preprosesor tidak dikenal `%c'"
 
-#: src/man.c:1780 src/man-recode.c:246 src/mandb.c:223
+#: src/man.c:1787 src/man-recode.c:246 src/mandb.c:223
 #, c-format
 msgid "can't rename %s to %s"
 msgstr "tidak dapat mengubah nama %s ke %s"
 
-#: src/man.c:1797
+#: src/man.c:1804
 #, c-format
 msgid "can't set times on %s"
 msgstr "tidak dapat menset waktu di %s"
 
-#: src/man.c:1806 src/man.c:1843
+#: src/man.c:1813 src/man.c:1850
 #, c-format
 msgid "can't unlink %s"
 msgstr "tidak dapat unlink %s"
 
-#: src/man.c:1872
+#: src/man.c:1879
 #, c-format
 msgid "can't create temporary cat for %s"
 msgstr "tidak dapat membuat cat sementara untuk %s"
 
-#: src/man.c:1987
+#: src/man.c:1994
 #, c-format
 msgid "can't create temporary directory"
 msgstr "tidak dapat membuat direktori sementara"
 
-#: src/man.c:1998 src/man-recode.c:212
+#: src/man.c:2005 src/man-recode.c:212
 #, c-format
 msgid "can't open temporary file %s"
 msgstr "tidak dapat membuka berkas sementara %s"
 
-#: src/man.c:2028 src/man.c:2059
+#: src/man.c:2035 src/man.c:2066
 #, c-format
 msgid "can't remove directory %s"
 msgstr "tidak dapat menghapus direktori %s"
 
-#: src/man.c:2189
+#: src/man.c:2196
 #, c-format
 msgid "--Man-- next: %s [ view (return) | skip (Ctrl-D) | quit (Ctrl-C) ]\n"
 msgstr ""
 "--Man-- selanjutnya: %s [ lihat (return) | lewat (Ctrl-D) | berhenti (Ctrl-"
 "C) ]\n"
 
-#: src/man.c:2481
+#: src/man.c:2488
 #, c-format
 msgid ""
 "\n"
@@ -604,27 +604,27 @@ msgstr ""
 "\n"
 "tidak dapat menulis ke %s dalam mode catman"
 
-#: src/man.c:2560
+#: src/man.c:2567
 #, c-format
 msgid "Can't convert %s to cat name"
 msgstr "Tidak dapat mengubah %s ke nama cat"
 
-#: src/man.c:3331
+#: src/man.c:3338
 #, c-format
 msgid "%s: relying on whatis refs is deprecated\n"
 msgstr "%s: bergantung ke referensi whatis sudah ditinggalkan\n"
 
-#: src/man.c:3474 src/man.c:4334
+#: src/man.c:3481 src/man.c:4341
 #, c-format
 msgid "mandb command failed with exit status %d"
 msgstr "perintah mandb gagal dengan status keluar %d"
 
-#: src/man.c:3673
+#: src/man.c:3680
 #, c-format
 msgid "internal error: candidate type %d out of range"
 msgstr "internal error: tipe kandidat %d diluar dari jangkauan"
 
-#: src/man.c:4277
+#: src/man.c:4284
 msgid " Manual page "
 msgstr " Halaman buku panduan "
 

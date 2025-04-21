@@ -22,7 +22,7 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: man-db-manpages 2.8.0-pre2\n"
-"POT-Creation-Date: 2024-08-29 11:53+0100\n"
+"POT-Creation-Date: 2025-04-21 18:50+0100\n"
 "PO-Revision-Date: 2018-01-26 07:50+0200\n"
 "Last-Translator: Joe Hansen <joedalton2@yahoo.dk>\n"
 "Language-Team: Danish <dansk@dansk-gruppen.dk>\n"
@@ -346,13 +346,13 @@ msgstr "B<-C\\ >I<fil>,\\ B<--config-file=>I<fil>"
 #| msgid ""
 #| "Use this user configuration file rather than the default of I<~/.manpath>."
 msgid ""
-"Use this user configuration file rather than the default of I<\\(ti/."
-"manpath>."
+"Use this user configuration file rather than the default of I<\\"
+"(ti/.manpath>."
 msgstr "Brug denne brugerkonfigurationsfil frem for standarden I<~/.manpath>."
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:176 ../../man/man1/lexgrog.man1:124
-#: ../../man/man1/man.man1:1047 ../../man/man1/man-recode.man1:75
+#: ../../man/man1/man.man1:1048 ../../man/man1/man-recode.man1:75
 #: ../../man/man1/manconv.man1:70 ../../man/man1/manpath.man1:81
 #: ../../man/man1/whatis.man1:180 ../../man/man1/zsoelim.man1:67
 #: ../../man/man8/accessdb.man8:36 ../../man/man8/catman.man8:71
@@ -361,7 +361,7 @@ msgstr "Vis en hjælpebesked og afslut."
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:179 ../../man/man1/lexgrog.man1:127
-#: ../../man/man1/man.man1:1050 ../../man/man1/manpath.man1:84
+#: ../../man/man1/man.man1:1051 ../../man/man1/manpath.man1:84
 #: ../../man/man1/whatis.man1:183 ../../man/man8/accessdb.man8:39
 #: ../../man/man8/catman.man8:74 ../../man/man8/mandb.man8:135
 msgid "Print a short usage message and exit."
@@ -369,7 +369,7 @@ msgstr "Vis en kort hjælpebesked og afslut."
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:182 ../../man/man1/lexgrog.man1:130
-#: ../../man/man1/man.man1:1053 ../../man/man1/man-recode.man1:78
+#: ../../man/man1/man.man1:1054 ../../man/man1/man-recode.man1:78
 #: ../../man/man1/manconv.man1:73 ../../man/man1/manpath.man1:87
 #: ../../man/man1/whatis.man1:186 ../../man/man1/zsoelim.man1:70
 #: ../../man/man8/accessdb.man8:42 ../../man/man8/catman.man8:77
@@ -378,7 +378,7 @@ msgstr "Vis versionsinformation."
 
 #. type: SH
 #: ../../man/man1/apropos.man1:182 ../../man/man1/lexgrog.man1:130
-#: ../../man/man1/man.man1:1053 ../../man/man1/whatis.man1:186
+#: ../../man/man1/man.man1:1054 ../../man/man1/whatis.man1:186
 #: ../../man/man8/mandb.man8:138
 #, no-wrap
 msgid "EXIT STATUS"
@@ -386,19 +386,19 @@ msgstr "AFSLUT-STATUS"
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:186 ../../man/man1/lexgrog.man1:134
-#: ../../man/man1/man.man1:1057 ../../man/man1/whatis.man1:190
+#: ../../man/man1/man.man1:1058 ../../man/man1/whatis.man1:190
 #: ../../man/man8/mandb.man8:142
 msgid "Successful program execution."
 msgstr "Programkørsel endt uden fejl."
 
 #. type: Plain text
-#: ../../man/man1/apropos.man1:189 ../../man/man1/man.man1:1060
+#: ../../man/man1/apropos.man1:189 ../../man/man1/man.man1:1061
 #: ../../man/man1/whatis.man1:193
 msgid "Usage, syntax or configuration file error."
 msgstr "Brugs-, syntaks- eller konfigurationsfilfejl."
 
 #. type: Plain text
-#: ../../man/man1/apropos.man1:192 ../../man/man1/man.man1:1063
+#: ../../man/man1/apropos.man1:192 ../../man/man1/man.man1:1064
 #: ../../man/man1/whatis.man1:196 ../../man/man8/mandb.man8:148
 msgid "Operational error."
 msgstr "Operationel fejl."
@@ -409,7 +409,7 @@ msgid "Nothing was found that matched the criteria specified."
 msgstr "Intet blev fundet som matchede de angivne kriterier."
 
 #. type: SH
-#: ../../man/man1/apropos.man1:195 ../../man/man1/man.man1:1069
+#: ../../man/man1/apropos.man1:195 ../../man/man1/man.man1:1070
 #: ../../man/man1/manpath.man1:87 ../../man/man1/whatis.man1:199
 #: ../../man/man8/catman.man8:77
 #, no-wrap
@@ -417,7 +417,7 @@ msgid "ENVIRONMENT"
 msgstr "MILJØ"
 
 #. type: Plain text
-#: ../../man/man1/apropos.man1:204 ../../man/man1/man.man1:1185
+#: ../../man/man1/apropos.man1:204 ../../man/man1/man.man1:1186
 #: ../../man/man1/manpath.man1:110 ../../man/man1/whatis.man1:208
 msgid ""
 "If $B<SYSTEM> is set, it will have the same effect as if it had been "
@@ -437,7 +437,7 @@ msgstr ""
 "manualsides hierarkisøgesti at anvende."
 
 #. type: Plain text
-#: ../../man/man1/apropos.man1:217 ../../man/man1/man.man1:1083
+#: ../../man/man1/apropos.man1:217 ../../man/man1/man.man1:1084
 #: ../../man/man1/manpath.man1:102 ../../man/man1/whatis.man1:221
 #: ../../man/man8/catman.man8:101
 msgid ""
@@ -476,7 +476,7 @@ msgstr ""
 "Nutildags er dette alligevel standardopførslen."
 
 #. type: SH
-#: ../../man/man1/apropos.man1:238 ../../man/man1/man.man1:1270
+#: ../../man/man1/apropos.man1:238 ../../man/man1/man.man1:1271
 #: ../../man/man1/manpath.man1:110 ../../man/man1/whatis.man1:233
 #: ../../man/man8/catman.man8:101 ../../man/man8/mandb.man8:185
 #, no-wrap
@@ -502,7 +502,7 @@ msgstr "En traditionel B<whatis>-tekstdatabase."
 
 #. type: SH
 #: ../../man/man1/apropos.man1:255 ../../man/man1/lexgrog.man1:226
-#: ../../man/man1/man.man1:1279 ../../man/man1/man-recode.man1:78
+#: ../../man/man1/man.man1:1280 ../../man/man1/man-recode.man1:78
 #: ../../man/man1/manconv.man1:73 ../../man/man1/manpath.man1:114
 #: ../../man/man1/whatis.man1:250 ../../man/man1/zsoelim.man1:70
 #: ../../man/man8/catman.man8:116 ../../man/man8/mandb.man8:207
@@ -522,7 +522,7 @@ msgstr "FORFATTER"
 
 #. type: SH
 #: ../../man/man1/apropos.man1:265 ../../man/man1/lexgrog.man1:249
-#: ../../man/man1/man.man1:1312 ../../man/man1/man-recode.man1:82
+#: ../../man/man1/man.man1:1313 ../../man/man1/man-recode.man1:82
 #: ../../man/man1/manconv.man1:81 ../../man/man1/manpath.man1:124
 #: ../../man/man1/whatis.man1:260 ../../man/man1/zsoelim.man1:81
 #: ../../man/man5/manpath.man5:240 ../../man/man8/accessdb.man8:48
@@ -565,18 +565,17 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:80
 msgid ""
-"If its input is badly formatted, B<lexgrog> will print \\(lqparse "
-"failed\\(rq; this may be useful for external programs that need to check man "
-"pages for correctness.  If one of B<lexgrog>'s input files is \\(lq-\\(rq, "
-"it will read from standard input; if any input file is compressed, a "
-"decompressed version will be read automatically."
+"If its input is badly formatted, B<lexgrog> will print \\(lqparse failed\\"
+"(rq; this may be useful for external programs that need to check man pages "
+"for correctness.  If one of B<lexgrog>'s input files is \\(lq-\\(rq, it will "
+"read from standard input; if any input file is compressed, a decompressed "
+"version will be read automatically."
 msgstr ""
-"Hvis inddata er dårligt formateret vil B<lexgrog> vise \\(lqparse "
-"failed\\(rq; dette kan være nyttigt for eksterne programmer, som skal "
-"kontrollere manualsider for korrekthed. Hvis en af B<lexgrog>'s inddatafiler "
-"er \\(lq-\\(rq, så vil det læse fra standardinddata; hvis nogle af "
-"inddatafilerne er komprimeret, så vil en udpakket version blive læst "
-"automatisk."
+"Hvis inddata er dårligt formateret vil B<lexgrog> vise \\(lqparse failed\\"
+"(rq; dette kan være nyttigt for eksterne programmer, som skal kontrollere "
+"manualsider for korrekthed. Hvis en af B<lexgrog>'s inddatafiler er \\(lq-\\"
+"(rq, så vil det læse fra standardinddata; hvis nogle af inddatafilerne er "
+"komprimeret, så vil en udpakket version blive læst automatisk."
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:92
@@ -807,19 +806,19 @@ msgstr ""
 #: ../../man/man1/lexgrog.man1:226
 msgid ""
 "There are several common reasons why whatis parsing fails.  Sometimes "
-"authors of manual pages replace \\(oq.SH NAME\\(cq with \\(oq.SH "
-"MYPROGRAM\\(cq, and then B<%mandb%> cannot find the section from which to "
-"extract the information it needs.  Sometimes authors include a NAME section, "
-"but place free-form text there rather than \\(oqname \\e- description\\(cq.  "
-"However, any syntax resembling the above should be accepted."
+"authors of manual pages replace \\(oq.SH NAME\\(cq with \\(oq.SH MYPROGRAM\\"
+"(cq, and then B<%mandb%> cannot find the section from which to extract the "
+"information it needs.  Sometimes authors include a NAME section, but place "
+"free-form text there rather than \\(oqname \\e- description\\(cq.  However, "
+"any syntax resembling the above should be accepted."
 msgstr ""
 "Der er flere gængse årsager til at whatis-fortolkning mislykkes. Nogle gange "
 "erstatter forfattere af manualsider \\(oq.SH NAME\\(cq med \\(oq.SH "
 "MYPROGRAM\\(cq, og så kan B<%mandb%> ikke finde afsnittet hvorfra "
 "informationen, den har brug for, skal udtrækkes. Undertiden inkluderer "
-"forfatteren et NAVNE-afsnit, men placerer fri-form tekst der frem for "
-"\\(oqname \\e- beskrivelse\\(cq. Dog bør enhver syntaks der ligner "
-"ovenstående blive accepteret."
+"forfatteren et NAVNE-afsnit, men placerer fri-form tekst der frem for \\"
+"(oqname \\e- beskrivelse\\(cq. Dog bør enhver syntaks der ligner ovenstående "
+"blive accepteret."
 
 #. type: SH
 #: ../../man/man1/lexgrog.man1:231
@@ -1172,7 +1171,7 @@ msgstr "Vis manualsiden for makropakken I<man> fra afsnit I<7>."
 #: ../../man/man1/man.man1:202
 #, fuzzy, no-wrap
 #| msgid "B<%man% >I<man>.I<7>"
-msgid "B<%man% '>I<man>(I<7>)'"
+msgid "B<%man% '>I<man>(I<7>)B<'>"
 msgstr "B<%man% >I<man>.I<7>"
 
 #. type: Plain text
@@ -1358,11 +1357,11 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man1/man.man1:323
 msgid ""
-"E<lt>I<language>E<gt>[\\|B<_>E<lt>I<territory>E<gt>\\|[\\|B<."
-">E<lt>I<character-set>E<gt>\\|[\\|B<,>E<lt>I<version>E<gt>\\|]\\|]\\|]"
+"E<lt>I<language>E<gt>[\\|B<_>E<lt>I<territory>E<gt>\\|[\\|"
+"B<.>E<lt>I<character-set>E<gt>\\|[\\|B<,>E<lt>I<version>E<gt>\\|]\\|]\\|]"
 msgstr ""
-"E<lt>I<language>E<gt>[\\|B<_>E<lt>I<territory>E<gt>\\|[\\|B<."
-">E<lt>I<tegnsæt>E<gt>\\|[\\|B<,>E<lt>I<version>E<gt>\\|]\\|]\\|]"
+"E<lt>I<language>E<gt>[\\|B<_>E<lt>I<territory>E<gt>\\|[\\|"
+"B<.>E<lt>I<tegnsæt>E<gt>\\|[\\|B<,>E<lt>I<version>E<gt>\\|]\\|]\\|]"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:328
@@ -1879,7 +1878,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:772 ../../man/man1/man.man1:1142
+#: ../../man/man1/man.man1:772 ../../man/man1/man.man1:1143
 msgid ""
 "The value may be a simple command name or a command with arguments, and may "
 "use shell quoting (backslashes, single quotes, or double quotes).  It may "
@@ -1983,43 +1982,43 @@ msgid ""
 msgstr ""
 
 #. type: tbl table
-#: ../../man/man1/man.man1:870
+#: ../../man/man1/man.man1:871
 #, no-wrap
 msgid "Description"
 msgstr "Beskrivelse"
 
 #. type: tbl table
-#: ../../man/man1/man.man1:870
+#: ../../man/man1/man.man1:871
 #, no-wrap
 msgid "Octal"
 msgstr "Oktal"
 
 #. type: tbl table
-#: ../../man/man1/man.man1:872
+#: ../../man/man1/man.man1:873
 #, no-wrap
 msgid "continuation hyphen"
 msgstr ""
 
 #. type: tbl table
-#: ../../man/man1/man.man1:873
+#: ../../man/man1/man.man1:874
 #, no-wrap
 msgid "bullet (middle dot)"
 msgstr ""
 
 #. type: tbl table
-#: ../../man/man1/man.man1:874
+#: ../../man/man1/man.man1:875
 #, no-wrap
 msgid "acute accent"
 msgstr ""
 
 #. type: tbl table
-#: ../../man/man1/man.man1:875
+#: ../../man/man1/man.man1:876
 #, no-wrap
 msgid "multiplication sign"
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:896
+#: ../../man/man1/man.man1:897
 msgid ""
 "If the I<latin1> column displays correctly, your terminal may be set up for "
 "I<latin1> characters and this option is not necessary.  If the I<latin1> and "
@@ -2030,20 +2029,20 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:907
+#: ../../man/man1/man.man1:908
 msgid ""
 "This option is ignored when using options B<-t>, B<-H>, B<-T>, or B<-Z> and "
 "may be useless for B<nroff> other than B<GNU's>."
 msgstr ""
 
 #. type: TP
-#: ../../man/man1/man.man1:907
+#: ../../man/man1/man.man1:908
 #, no-wrap
 msgid "B<-E\\ >I<encoding>,\\ B<--encoding>=I<encoding>"
 msgstr "B<-E\\ >I<kodning>,\\ B<--encoding>=I<kodning>"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:918
+#: ../../man/man1/man.man1:919
 msgid ""
 "Generate output for a character encoding other than the default.  For "
 "backward compatibility, I<encoding> may be an B<nroff> device such as "
@@ -2052,7 +2051,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:927
+#: ../../man/man1/man.man1:928
 msgid ""
 "Normally, B<nroff> will automatically hyphenate text at line breaks even in "
 "words that do not contain hyphens, if it is necessary to do so to lay out "
@@ -2062,7 +2061,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:936
+#: ../../man/man1/man.man1:937
 msgid ""
 "If you are writing a manual page and simply want to prevent B<nroff> from "
 "hyphenating a word at an inappropriate point, do not use this option, but "
@@ -2072,7 +2071,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:943
+#: ../../man/man1/man.man1:944
 msgid ""
 "Normally, B<nroff> will automatically justify text to both margins.  This "
 "option disables full justification, leaving justified only to the left "
@@ -2080,23 +2079,23 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:950
+#: ../../man/man1/man.man1:951
 msgid ""
 "If you are writing a manual page and simply want to prevent B<nroff> from "
 "justifying certain paragraphs, do not use this option, but consult the "
-"B<nroff> documentation instead; for instance, you can use the \".na\", \"."
-"nf\", \".fi\", and \".ad\" requests to temporarily disable adjusting and "
+"B<nroff> documentation instead; for instance, you can use the \".na\", "
+"\".nf\", \".fi\", and \".ad\" requests to temporarily disable adjusting and "
 "filling."
 msgstr ""
 
 #. type: TP
-#: ../../man/man1/man.man1:950
+#: ../../man/man1/man.man1:951
 #, no-wrap
 msgid "B<-p\\ >I<string>,\\ B<--preprocessor=>I<string>"
 msgstr "B<-p\\ >I<streng>,\\ B<--preprocessor=>I<streng>"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:969
+#: ../../man/man1/man.man1:970
 msgid ""
 "Specify the sequence of preprocessors to run before B<nroff> or B<troff>/"
 "B<groff>.  Not all installations will have a full set of preprocessors.  "
@@ -2107,7 +2106,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:979
+#: ../../man/man1/man.man1:980
 msgid ""
 "Use I<%troff%> to format the manual page to stdout.  This option is not "
 "required in conjunction with B<-H>, B<-T>, or B<-Z>."
@@ -2116,13 +2115,13 @@ msgstr ""
 "ikke krævet sammen med B<-H>, B<-T> eller B<-Z>."
 
 #. type: TP
-#: ../../man/man1/man.man1:979
+#: ../../man/man1/man.man1:980
 #, no-wrap
 msgid "B<-T>[I<device\\/>], B<--troff-device>[=I<device\\/>]"
 msgstr "B<-T>[I<enhed\\/>], B<--troff-device>[=I<enhed\\/>]"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:997
+#: ../../man/man1/man.man1:998
 #, fuzzy
 #| msgid ""
 #| "This option is used to change B<groff> (or possibly B<troff's>)  output "
@@ -2141,13 +2140,13 @@ msgstr ""
 "B<latin1>, B<ps>, B<utf8>, B<X75> og B<X100>."
 
 #. type: TP
-#: ../../man/man1/man.man1:997
+#: ../../man/man1/man.man1:998
 #, no-wrap
 msgid "B<-H>[I<browser\\/>], B<--html>[=I<browser\\/>]"
 msgstr "B<-H>[I<browser\\/>], B<--html>[=I<browser\\/>]"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1013
+#: ../../man/man1/man.man1:1014
 msgid ""
 "This option will cause B<groff> to produce HTML output, and will display "
 "that output in a web browser.  The choice of browser is determined by the "
@@ -2158,13 +2157,13 @@ msgid ""
 msgstr ""
 
 #. type: TP
-#: ../../man/man1/man.man1:1013
+#: ../../man/man1/man.man1:1014
 #, no-wrap
 msgid "B<-X>[I<dpi\\/>], B<--gxditview>[=I<dpi\\/>]"
 msgstr "B<-X>[I<dpi\\/>], B<--gxditview>[=I<dpi\\/>]"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1027
+#: ../../man/man1/man.man1:1028
 msgid ""
 "This option displays the output of B<groff> in a graphical window using the "
 "B<gxditview> program.  The I<dpi> (dots per inch) may be 75, 75-12, 100, or "
@@ -2174,7 +2173,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1043
+#: ../../man/man1/man.man1:1044
 msgid ""
 "B<groff> will run B<troff> and then use an appropriate post-processor to "
 "produce output suitable for the chosen device.  If I<%troff%> is B<groff>, "
@@ -2187,18 +2186,18 @@ msgstr ""
 "af en efterbrænder. B<-t> er underforstået."
 
 #. type: SS
-#: ../../man/man1/man.man1:1043
+#: ../../man/man1/man.man1:1044
 #, no-wrap
 msgid "Getting help"
 msgstr "Få hjælp"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1066
+#: ../../man/man1/man.man1:1067
 msgid "A child process returned a non-zero exit status."
 msgstr "En underproces returnerede en afslutningsstatus forskellig fra nul."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1069
+#: ../../man/man1/man.man1:1070
 msgid ""
 "At least one of the pages/files/keywords didn't exist or wasn't matched."
 msgstr ""
@@ -2206,28 +2205,28 @@ msgstr ""
 "matchet."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1076
+#: ../../man/man1/man.man1:1077
 msgid ""
 "If $B<MANPATH> is set, its value is used as the path to search for manual "
 "pages."
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1095
+#: ../../man/man1/man.man1:1096
 msgid ""
 "Every time B<man> invokes the formatter (B<nroff>, B<troff>, or B<groff>), "
 "it adds the contents of $B<MANROFFOPT> to the formatter's command line."
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1100
+#: ../../man/man1/man.man1:1101
 msgid ""
 "For example, B<MANROFFOPT=-P-i> tells the formatter to use italic text "
 "(which is only supported by some terminals) rather than underlined text."
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1107
+#: ../../man/man1/man.man1:1108
 msgid ""
 "If $B<MANROFFSEQ> is set, its value is used to determine the set of "
 "preprocessors to pass each manual page through.  The default preprocessor "
@@ -2235,7 +2234,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1119 ../../man/man8/catman.man8:88
+#: ../../man/man1/man.man1:1120 ../../man/man8/catman.man8:88
 msgid ""
 "If $B<MANSECT> is set, its value is a colon-delimited list of sections and "
 "it is used to determine which manual sections to search and in what order.  "
@@ -2244,7 +2243,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1136
+#: ../../man/man1/man.man1:1137
 msgid ""
 "If $B<MANPAGER> or $B<PAGER> is set ($B<MANPAGER> is used in preference), "
 "its value is used as the name of the program used to display the manual "
@@ -2253,18 +2252,18 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1161
+#: ../../man/man1/man.man1:1162
 msgid ""
 "If $B<MANLESS> is set, its value will be used as the default prompt string "
 "for the B<less> pager, as if it had been passed using the B<-r> option (so "
 "any occurrences of the text B<$MAN_PN> will be expanded in the same way).  "
 "For example, if you want to set the prompt string unconditionally to \\(lqmy "
-"prompt string\\(rq, set $B<MANLESS> to \\(oqB<-Psmy\\ prompt\\ "
-"string>\\(cq.  Using the B<-r> option overrides this environment variable."
+"prompt string\\(rq, set $B<MANLESS> to \\(oqB<-Psmy\\ prompt\\ string>\\"
+"(cq.  Using the B<-r> option overrides this environment variable."
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1177
+#: ../../man/man1/man.man1:1178
 msgid ""
 "If $B<BROWSER> is set, its value is a colon-delimited list of commands, each "
 "of which in turn is used to try to start a web browser for B<man> B<--"
@@ -2274,7 +2273,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1200
+#: ../../man/man1/man.man1:1201
 msgid ""
 "If $B<MANOPT> is set, it will be parsed prior to B<%man%'s> command line and "
 "is expected to be in a similar format.  As all of the other B<%man%> "
@@ -2285,7 +2284,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1214
+#: ../../man/man1/man.man1:1215
 msgid ""
 "If $B<MANWIDTH> is set, its value is used as the line length for which "
 "manual pages should be formatted.  If it is not set, manual pages will be "
@@ -2297,7 +2296,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1225
+#: ../../man/man1/man.man1:1226
 msgid ""
 "Normally, when output is not being directed to a terminal (such as to a file "
 "or a pipe), formatting characters are discarded to make it easier to read "
@@ -2308,7 +2307,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1238
+#: ../../man/man1/man.man1:1239
 msgid ""
 "Normally, when output is being directed to a terminal (usually to a pager), "
 "any error output from the command used to produce formatted versions of "
@@ -2321,7 +2320,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1250
+#: ../../man/man1/man.man1:1251
 msgid ""
 "On Linux, B<%man%> normally confines subprocesses that handle untrusted data "
 "using a B<seccomp>(2)  sandbox.  This makes it safer to run complex parsing "
@@ -2331,7 +2330,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1258
+#: ../../man/man1/man.man1:1259
 msgid ""
 "If the $B<PIPELINE_DEBUG> environment variable is set to \"1\", then "
 "B<%man%> will print debugging messages to standard error describing each "
@@ -2339,7 +2338,7 @@ msgid ""
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1270
+#: ../../man/man1/man.man1:1271
 msgid ""
 "Depending on system and implementation, either or both of $B<LANG> and "
 "$B<LC_MESSAGES> will be interrogated for the current message locale.  "
@@ -2352,49 +2351,49 @@ msgstr ""
 "for mere udførlige detaljer."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1274 ../../man/man1/manpath.man1:114
+#: ../../man/man1/man.man1:1275 ../../man/man1/manpath.man1:114
 #: ../../man/man8/catman.man8:105 ../../man/man8/mandb.man8:189
 msgid "man-db configuration file."
 msgstr "konfigurationsfil for man-db."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1277
+#: ../../man/man1/man.man1:1278
 msgid "A global manual page hierarchy."
 msgstr "Et globalt manualsidehierarki."
 
 #. type: SH
-#: ../../man/man1/man.man1:1277
+#: ../../man/man1/man.man1:1278
 #, no-wrap
 msgid "STANDARDS"
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1279
+#: ../../man/man1/man.man1:1280
 msgid "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
 msgstr ""
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1296
+#: ../../man/man1/man.man1:1297
 msgid ""
 "Documentation for some packages may be available in other formats, such as "
 "B<info>(1)  or HTML."
 msgstr ""
 
 #. type: SH
-#: ../../man/man1/man.man1:1296
+#: ../../man/man1/man.man1:1297
 #, no-wrap
 msgid "HISTORY"
 msgstr "HISTORIK"
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1298
+#: ../../man/man1/man.man1:1299
 msgid ""
 "1990, 1991 \\(en Originally written by John W.\\& Eaton (jwe@che.utexas.edu)."
 msgstr ""
 "1990, 1991 \\(en oprindelig skrevet af John W.\\& Eaton (jwe@che.utexas.edu)."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1301
+#: ../../man/man1/man.man1:1302
 msgid ""
 "Dec 23 1992: Rik Faith (faith@cs.unc.edu) applied bug fixes supplied by "
 "Willem Kasdorp (wkasdo@nikhefk.nikef.nl)."
@@ -2403,37 +2402,37 @@ msgstr ""
 "Kasdorp (wkasdo@nikhefk.nikef.nl)."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1305
+#: ../../man/man1/man.man1:1306
 #, fuzzy
 #| msgid ""
-#| "30th April 1994 \\(en 23rd February 2000: Wilf. (G.Wilford@ee.surrey.ac."
-#| "uk)  has been developing and maintaining this package with the help of a "
-#| "few dedicated people."
+#| "30th April 1994 \\(en 23rd February 2000: Wilf. "
+#| "(G.Wilford@ee.surrey.ac.uk)  has been developing and maintaining this "
+#| "package with the help of a few dedicated people."
 msgid ""
-"30th April 1994 \\(en 23rd February 2000: Wilf.\\& (G.Wilford@ee.surrey.ac."
-"uk)  has been developing and maintaining this package with the help of a few "
-"dedicated people."
+"30th April 1994 \\(en 23rd February 2000: Wilf.\\& "
+"(G.Wilford@ee.surrey.ac.uk)  has been developing and maintaining this "
+"package with the help of a few dedicated people."
 msgstr ""
 "30. april 1994 \\(en 23. februar 2000: Wilf. (G.Wilford@ee.surrey.ac.uk) har "
 "udviklet og vedligeholdt denne pakke med hjælp fra nogle få dedikerede "
 "personer."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1309
+#: ../../man/man1/man.man1:1310
 msgid ""
 "30th October 1996 \\(en 30th March 2001: Fabrizio Polacco "
 "E<lt>fpolacco@debian.orgE<gt> maintained and enhanced this package for the "
 "Debian project, with the help of all the community."
 msgstr ""
-"30. oktober 1996 \\(en 30. marts 2001: Fabrizio Polacco E<lt>fpolacco@debian."
-"orgE<gt> vedligeholdte og forberedte denne pakke for Debianprojektet med "
-"hjælp fra hele fællesskabet."
+"30. oktober 1996 \\(en 30. marts 2001: Fabrizio Polacco "
+"E<lt>fpolacco@debian.orgE<gt> vedligeholdte og forberedte denne pakke for "
+"Debianprojektet med hjælp fra hele fællesskabet."
 
 #. type: Plain text
-#: ../../man/man1/man.man1:1312
+#: ../../man/man1/man.man1:1313
 msgid ""
-"31st March 2001 \\(en present day: Colin Watson E<lt>cjwatson@debian."
-"orgE<gt> is now developing and maintaining man-db."
+"31st March 2001 \\(en present day: Colin Watson "
+"E<lt>cjwatson@debian.orgE<gt> is now developing and maintaining man-db."
 msgstr ""
 "31. marts 2001 \\(en til i dag: Colin Watson E<lt>cjwatson@debian.orgE<gt> "
 "udvikler og vedligeholder nu man-db."
@@ -2908,8 +2907,8 @@ msgid ""
 "exists.  A system name of B<man> inserts the normal search path without "
 "subdirectories.  For example, if the search path would otherwise have been "
 "I</usr/share/man:/usr/local/man>, and $B<SYSTEM> is set to I<newOS:man>, "
-"then the final search path will be I</usr/share/man/newOS:/usr/share/man:/"
-"usr/local/man/newOS:/usr/local/man>."
+"then the final search path will be I</usr/share/man/newOS:\\:/usr/share/man:"
+"\\:/usr/local/man/newOS:\\:/usr/local/man>."
 msgstr ""
 
 #. type: Plain text
@@ -3088,7 +3087,7 @@ msgid ""
 "displayed with the rest of the section it belongs to.  The effect of this is "
 "that you only need to explicitly list extensions if you want to force a "
 "particular order.  Sections with extensions should usually be adjacent to "
-"their main section (e.g. \"1 1mh 8 ...\")."
+"their main section (e.g.\\& \"1 1mh 8 ...\")."
 msgstr ""
 
 #. type: Plain text
@@ -3185,8 +3184,8 @@ msgid ""
 "database library in use."
 msgstr ""
 "B<accessdb> vil vise data indeholdt i en man-db-database i en et læsbart "
-"format. Som standard vil den dumpe dataene fra B</var/cache/man/index."
-"E<lt>db-typeE<gt>,> hvor E<lt>db-typeE<gt> er afhængig af det anvendte "
+"format. Som standard vil den dumpe dataene fra B</var/cache/man/"
+"index.E<lt>db-typeE<gt>,> hvor E<lt>db-typeE<gt> er afhængig af det anvendte "
 "databasebibliotek."
 
 #. type: Plain text
@@ -3612,8 +3611,8 @@ msgstr ""
 #~ "I<kodning>\\|] [\\|B<--no-hyphenation>\\|] [\\|B<--no-justification>\\|] "
 #~ "[\\|B<-p> I<streng>\\|] [\\|B<-t>\\|] [\\|B<-T>\\|[\\|I<enhed>\\|]\\|] "
 #~ "[\\|B<-H>\\|[\\|I<browser>\\|]\\|] [\\|B<-X>\\|[\\|I<dpi>\\|]\\|] [\\|B<-"
-#~ "Z>\\|] [\\|[\\|I<afsnit>\\|] I<side>[.\\|I<afsnit>\\|]\\ \\|.\\|.\\|."
-#~ "\\|]\\ .\\|.\\|.\\&"
+#~ "Z>\\|] [\\|[\\|I<afsnit>\\|] I<side>[.\\|I<afsnit>\\|]\\ \\|.\\|.\\|.\\|]"
+#~ "\\ .\\|.\\|.\\&"
 
 #~ msgid ""
 #~ "B<%man%> B<-K> [\\|B<-w>\\||\\|B<-W>\\|] [\\|B<-S> I<list>\\|] [\\|B<-"

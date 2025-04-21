@@ -8,7 +8,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: man-db 2.12.0-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2024-08-29 11:53+0100\n"
+"POT-Creation-Date: 2025-04-21 18:50+0100\n"
 "PO-Revision-Date: 2024-06-06 17:06-0600\n"
 "Last-Translator: Cristian Othón Martínez Vera <cfuga@cfuga.mx>\n"
 "Language-Team: Spanish <es@tp.org.es>\n"
@@ -204,7 +204,7 @@ msgstr "aviso: %s: falló la exploración de whatis para %s(%s)"
 msgid "can't search directory %s"
 msgstr "no se puede buscar en el directorio %s"
 
-#: src/check_mandirs.c:378 src/man.c:1755
+#: src/check_mandirs.c:378 src/man.c:1762
 #, c-format
 msgid "can't chown %s"
 msgstr "no se puede cambiar propietario con chown %s"
@@ -214,7 +214,7 @@ msgstr "no se puede cambiar propietario con chown %s"
 msgid "warning: cannot create catdir %s"
 msgstr "aviso: no se puede crear directorio para «cat» %s"
 
-#: src/check_mandirs.c:461 src/man.c:1768 src/mandb.c:232
+#: src/check_mandirs.c:461 src/man.c:1775 src/mandb.c:232
 #, c-format
 msgid "can't chmod %s"
 msgstr "no se puede ejecutar el chmod %s"
@@ -283,7 +283,7 @@ msgid_plural "warning: whatis for %s exceeds %d bytes, truncating."
 msgstr[0] "aviso: whatis para %s excede de %d byte, truncando."
 msgstr[1] "aviso: whatis para %s excede de %d bytes, truncando."
 
-#: src/lexgrog.l:886 src/man.c:2356 src/man.c:2438 src/man.c:2534
+#: src/lexgrog.l:886 src/man.c:2363 src/man.c:2445 src/man.c:2541
 #: src/man-recode.c:180 src/man-recode.c:205 src/manconv_main.c:162
 #: src/straycats.c:209 src/ult_src.c:158 src/zsoelim.l:532
 #, c-format
@@ -549,53 +549,53 @@ msgstr ""
 "Vea «%s» para obtener ayuda cuando las páginas del manual no estén "
 "disponibles.\n"
 
-#: src/man.c:1390
+#: src/man.c:1397
 #, c-format
 msgid "ignoring unknown preprocessor `%c'"
 msgstr "se ignora el preprocesador desconocido «%c»"
 
-#: src/man.c:1780 src/man-recode.c:246 src/mandb.c:223
+#: src/man.c:1787 src/man-recode.c:246 src/mandb.c:223
 #, c-format
 msgid "can't rename %s to %s"
 msgstr "no se puede renombrar %s a %s"
 
-#: src/man.c:1797
+#: src/man.c:1804
 #, c-format
 msgid "can't set times on %s"
 msgstr "no se puede establecer la hora en %s"
 
-#: src/man.c:1806 src/man.c:1843
+#: src/man.c:1813 src/man.c:1850
 #, c-format
 msgid "can't unlink %s"
 msgstr "no se puede desenlazar %s"
 
-#: src/man.c:1872
+#: src/man.c:1879
 #, c-format
 msgid "can't create temporary cat for %s"
 msgstr "no se puede crear cat temporal para %s"
 
-#: src/man.c:1987
+#: src/man.c:1994
 #, c-format
 msgid "can't create temporary directory"
 msgstr "no se puede crear directorio temporal"
 
-#: src/man.c:1998 src/man-recode.c:212
+#: src/man.c:2005 src/man-recode.c:212
 #, c-format
 msgid "can't open temporary file %s"
 msgstr "no se puede abrir el fichero temporal %s"
 
-#: src/man.c:2028 src/man.c:2059
+#: src/man.c:2035 src/man.c:2066
 #, c-format
 msgid "can't remove directory %s"
 msgstr "no se puede eliminar el directorio %s"
 
-#: src/man.c:2189
+#: src/man.c:2196
 #, c-format
 msgid "--Man-- next: %s [ view (return) | skip (Ctrl-D) | quit (Ctrl-C) ]\n"
 msgstr ""
 "--Man-- siguiente: %s [ ver (return) | saltar (Ctrl-D) | salir (Ctrl-C) ]\n"
 
-#: src/man.c:2481
+#: src/man.c:2488
 #, c-format
 msgid ""
 "\n"
@@ -604,27 +604,27 @@ msgstr ""
 "\n"
 "no se puede escribir en %s en modo catman"
 
-#: src/man.c:2560
+#: src/man.c:2567
 #, c-format
 msgid "Can't convert %s to cat name"
 msgstr "No se puede convertir %s a un nombre de tipo cat"
 
-#: src/man.c:3331
+#: src/man.c:3338
 #, c-format
 msgid "%s: relying on whatis refs is deprecated\n"
 msgstr "%s: depender de las referencias de whatis está en desuso\n"
 
-#: src/man.c:3474 src/man.c:4334
+#: src/man.c:3481 src/man.c:4341
 #, c-format
 msgid "mandb command failed with exit status %d"
 msgstr "falló la orden mandb con estado de salida %d"
 
-#: src/man.c:3673
+#: src/man.c:3680
 #, c-format
 msgid "internal error: candidate type %d out of range"
 msgstr "error interno: tipo candidato %d fuera de rango"
 
-#: src/man.c:4277
+#: src/man.c:4284
 msgid " Manual page "
 msgstr " Página de manual "
 
