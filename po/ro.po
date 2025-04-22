@@ -1,10 +1,11 @@
-# Mesajele în limba română pentru pachetul man-db
-# Copyright © 2003, 2020, 2022, 2023 Colin Watson (msgids)
+# Romanian translation for man-db.
+# Mesajele în limba română pentru pachetul man-db.
+# Copyright © 2003, 2020, 2022, 2023, 2025 Colin Watson (msgids)
 # This file is distributed under the same license as the man-db package.
 #
 # Eugen Hoanca <eugenh@urban-grafx.ro>, 2003.
 # Florentina Mușat <florentina.musat.28@gmail.com>, 2020.
-# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022 - 2023.
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022 - 2023, 2025.
 #
 # Cronologia traducerii fișierului „man-db”:
 # Traducerea inițială, făcută de EH, pentru versiunea man-db 2.4.2-pre1, oct-2003.
@@ -12,14 +13,15 @@
 # Actualizare a traducerii pentru versiunea 2.10.0-pre1, făcută de R-GC, feb-2022.
 # Actualizare a traducerii pentru versiunea 2.11.0-pre1, făcută de R-GC, oct-2022.
 # Actualizare a traducerii pentru versiunea 2.12.0-pre1, făcută de R-GC, aug-2023.
+# Actualizare a traducerii pentru versiunea 2.13.1-pre1, făcută de R-GC, apr-2025.
 # Actualizare a traducerii pentru versiunea Y, făcută de X, Z(luna-anul).
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db 2.12.0-pre1\n"
+"Project-Id-Version: man-db 2.13.1-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2025-04-21 18:50+0100\n"
-"PO-Revision-Date: 2023-08-06 18:05+0200\n"
+"POT-Creation-Date: 2025-04-21 18:12+0000\n"
+"PO-Revision-Date: 2025-04-22 17:43+0200\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
 "Language: ro\n"
@@ -29,7 +31,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.5\n"
 
 #: lib/filenames.c:50 src/straycats.c:129 src/straycats.c:149
 #, c-format
@@ -44,7 +46,7 @@ msgstr "nu se poate determina directorul curent"
 #: lib/security.c:80
 #, c-format
 msgid "can't set effective uid"
-msgstr "nu se poate stabili uid-ul efectiv"
+msgstr "nu se poate defini uid-ul efectiv"
 
 #: lib/security.c:120
 #, c-format
@@ -145,11 +147,11 @@ msgstr "[SECȚIUNE...]"
 
 #: src/catman.c:106 src/man.c:306 src/whatis.c:141
 msgid "PATH"
-msgstr "CALE"
+msgstr "RUTĂ"
 
 #: src/catman.c:107 src/man.c:307 src/whatis.c:142
 msgid "set search path for manual pages to PATH"
-msgstr "stabilește calea de căutare pentru paginile de manual la CALE"
+msgstr "stabilește ruta de căutare pentru paginile de manual la RUTĂ"
 
 #: src/catman.c:108 src/man.c:275 src/mandb.c:124 src/manpath.c:68
 #: src/whatis.c:145
@@ -233,7 +235,7 @@ msgstr "avertisment: %s: analiza whatis pentru %s(%s) a eșuat"
 #: src/straycats.c:91 src/straycats.c:296 src/ult_src.c:99
 #, c-format
 msgid "can't search directory %s"
-msgstr "nu se poate căuta directorul %s"
+msgstr "nu se poate căuta în directorul %s"
 
 #: src/check_mandirs.c:378 src/man.c:1762
 #, c-format
@@ -264,7 +266,7 @@ msgstr "nu se poate crea memoria tampon a indexului %s"
 #, c-format
 msgid "Updating index cache for path `%s/%s'. Wait..."
 msgstr ""
-"Se actualizează memoria tampon a indexului pentru calea „%s/%s”. Așteptați..."
+"Se actualizează memoria tampon a indexului pentru ruta „%s/%s”. Așteptați..."
 
 #: src/check_mandirs.c:608 src/check_mandirs.c:665
 msgid "done.\n"
@@ -282,7 +284,7 @@ msgstr "avertisment: nu s-a putut stoca intrarea pentru %s(%s)"
 
 #: src/globbing_test.c:58
 msgid "PATH SECTION NAME"
-msgstr "CALE SECȚIUNE NUME"
+msgstr "RUTĂ SECȚIUNE NUME"
 
 #: src/globbing_test.c:62 src/man.c:311
 msgid "EXTENSION"
@@ -308,7 +310,7 @@ msgstr "interpretează numele paginii ca o expresie regulată"
 
 #: src/globbing_test.c:68
 msgid "the page name contains wildcards"
-msgstr "numele paginii conține metacaractere"
+msgstr "numele paginii conține metacaractere (caractere joker)"
 
 #: src/lexgrog.l:724
 #, c-format
@@ -332,7 +334,7 @@ msgstr "FIȘIER..."
 
 #: src/lexgrog_test.c:76
 msgid "The defaults are --man and --whatis."
-msgstr "Opțiunile implicite sunt --man și --whatis."
+msgstr "Opțiunile implicite sunt „--man” și „--whatis”."
 
 #: src/lexgrog_test.c:80
 msgid "parse as man page"
@@ -349,7 +351,7 @@ msgstr "analizează ca pagină cat"
 
 #: src/lexgrog_test.c:82
 msgid "show whatis information"
-msgstr "arată informațiile whatis"
+msgstr "afișează informațiile whatis"
 
 #: src/lexgrog_test.c:84
 msgid "show guessed series of preprocessing filters"
@@ -407,11 +409,11 @@ msgstr "caută după text în toate paginile"
 
 #: src/man.c:288
 msgid "print physical location of man page(s)"
-msgstr "tipărește locația fizică a paginii(lor) de manual"
+msgstr "imprimă locația fizică a paginii(lor) de manual"
 
 #: src/man.c:292
 msgid "print physical location of cat file(s)"
-msgstr "tipărește locația fizică a fișierului/fișierelor cat"
+msgstr "imprimă locația fizică a fișierului/fișierelor cat"
 
 #: src/man.c:295
 msgid "interpret PAGE argument(s) as local filename(s)"
@@ -431,7 +433,7 @@ msgstr "Găsirea paginilor de manual:"
 
 #: src/man.c:302 src/whatis.c:143
 msgid "LOCALE"
-msgstr "LOCALIZAREA"
+msgstr "CODUL_DE_LIMBĂ"
 
 #: src/man.c:303
 msgid "define the locale for this particular man search"
@@ -473,8 +475,8 @@ msgstr "arată toate expresiile care se potrivesc cu metacaracterul"
 #: src/man.c:320
 msgid "make --regex and --wildcard match page names only, not descriptions"
 msgstr ""
-"face ca --regex și --wildcard să se potrivească doar cu numele paginilor, nu "
-"și cu descrierile"
+"face ca „--regex” și „--wildcard” să se potrivească doar cu numele "
+"paginilor, nu și cu descrierile"
 
 #: src/man.c:323
 msgid "find all matching manual pages"
@@ -594,7 +596,7 @@ msgstr "Nu există intrare în manual pentru %s\n"
 #: src/man.c:634
 #, c-format
 msgid "(Alternatively, what manual page do you want from section %s?)\n"
-msgstr "(Alternativ, ce pagină de manual doriți de la secțiunea %s?)\n"
+msgstr "(Alternativ, ce pagină de manual doriți din secțiunea %s?)\n"
 
 #: src/man.c:638
 msgid "What manual page do you want?\n"
@@ -602,7 +604,7 @@ msgstr "Ce pagină de manual doriți?\n"
 
 #: src/man.c:639
 msgid "For example, try 'man man'.\n"
-msgstr "De exemplu, încercați „man man”.\n"
+msgstr "De exemplu, încercați«man man».\n"
 
 #: src/man.c:769
 #, c-format
@@ -613,7 +615,7 @@ msgstr "Nu există intrare de manual pentru %s în secțiunea %s\n"
 #, c-format
 msgid "See '%s' for help when manual pages are not available.\n"
 msgstr ""
-"Consultați „%s” pentru ajutor în caz că paginile de manual nu sunt "
+"Consultați «%s» pentru ajutor în caz că paginile de manual nu sunt "
 "disponibile.\n"
 
 #: src/man.c:1397
@@ -629,17 +631,17 @@ msgstr "nu se poate redenumi %s în %s"
 #: src/man.c:1804
 #, c-format
 msgid "can't set times on %s"
-msgstr "nu se poate stabili ora pe %s"
+msgstr "nu se poate defini ora pe %s"
 
 #: src/man.c:1813 src/man.c:1850
 #, c-format
 msgid "can't unlink %s"
-msgstr "nu se poate desface legătura(unlink) %s"
+msgstr "nu se poate șterge %s"
 
 #: src/man.c:1879
 #, c-format
 msgid "can't create temporary cat for %s"
-msgstr "nu se poate crea un cat temporar pentru %s"
+msgstr "nu se poate crea un fișier-cat temporar pentru %s"
 
 #: src/man.c:1994
 #, c-format
@@ -654,13 +656,13 @@ msgstr "nu se poate deschide fișierul temporar %s"
 #: src/man.c:2035 src/man.c:2066
 #, c-format
 msgid "can't remove directory %s"
-msgstr "nu se poate șterge directorul %s"
+msgstr "nu se poate elimina directorul %s"
 
 #: src/man.c:2196
 #, c-format
 msgid "--Man-- next: %s [ view (return) | skip (Ctrl-D) | quit (Ctrl-C) ]\n"
 msgstr ""
-"--Man-- următor: %s [ vizualizare (return) | omitere (Ctrl-D) | ieşire (Ctrl-"
+"--Man-- următor: %s [ vizualizare (return) | omitere (Ctrl-D) | ieșire (Ctrl-"
 "C) ]\n"
 
 #: src/man.c:2488
@@ -680,7 +682,7 @@ msgstr "Nu se poate converti %s în nume cat"
 #: src/man.c:3338
 #, c-format
 msgid "%s: relying on whatis refs is deprecated\n"
-msgstr "%s: încrederea în referințele whatis este învechită\n"
+msgstr "%s: încrederea în referințele whatis este depreciată\n"
 
 #: src/man.c:3481 src/man.c:4341
 #, c-format
@@ -718,7 +720,8 @@ msgstr "sufix de adăugat la numele fișierului de ieșire"
 
 #: src/man-recode.c:115
 msgid "overwrite input files in place"
-msgstr "suprascrie fișierele de intrare în loc"
+msgstr ""
+"suprascrie fișierele de intrare direct (fără a utiliza cache/fișier temporar)"
 
 #: src/man-recode.c:117 src/manconv_main.c:101 src/manpath.c:67
 msgid "produce fewer warnings"
@@ -732,17 +735,17 @@ msgstr "trebuie să specificați o codificare de ieșire"
 #: src/man-recode.c:155
 #, c-format
 msgid "must use either --suffix or --in-place"
-msgstr "trebuie să utilizați ori --suffix ori --in-place"
+msgstr "trebuie să utilizați ori „--suffix” ori „--in-place”"
 
 #: src/man-recode.c:159
 #, c-format
 msgid "--suffix and --in-place are mutually exclusive"
-msgstr "--suffix și --in-place se exclud reciproc"
+msgstr "opțiunile „--suffix” și „--in-place” se exclud reciproc"
 
 #: src/man-recode.c:252 src/mandb.c:216
 #, c-format
 msgid "can't remove %s"
-msgstr "nu se poate șterge %s"
+msgstr "nu se poate elimina %s"
 
 #: src/manconv.c:239
 #, c-format
@@ -767,7 +770,7 @@ msgstr "codificări posibile ale textului original"
 
 #: src/mandb.c:109
 msgid "[MANPATH]"
-msgstr "[CALEMAN]"
+msgstr "[RUTĂ_MAN]"
 
 #: src/mandb.c:113
 msgid "work quietly, except for 'bogus' warning"
@@ -775,11 +778,11 @@ msgstr "lucrează silențios, cu excepția avertismentului „fals”(bogus)"
 
 #: src/mandb.c:115
 msgid "don't look for or add stray cats to the dbs"
-msgstr "nu căutați sau adăugați cat-uri rătăcite la bazele de date"
+msgstr "nu caută sau adaugă cat-uri rătăcite la bazele de date"
 
 #: src/mandb.c:117
 msgid "don't purge obsolete entries from the dbs"
-msgstr "nu înlăturați intrările învechite de la bazele de date"
+msgstr "nu înlătură intrările învechite din bazele de date"
 
 #: src/mandb.c:118
 msgid "produce user databases only"
@@ -787,7 +790,7 @@ msgstr "produce baze de date numai pentru utilizator"
 
 #: src/mandb.c:120
 msgid "create dbs from scratch, rather than updating"
-msgstr "creează baze de date de la zero, mai degrabă decât să actualizeze"
+msgstr "creează baze de date de la zero, în loc să le actualizeze"
 
 #: src/mandb.c:121
 msgid "check manual pages for correctness"
@@ -834,8 +837,8 @@ msgstr ""
 #, c-format
 msgid "warning: no MANDB_MAP directives in %s, using your manpath"
 msgstr ""
-"avertisment: nu există directive MANDB_MAP în %s, se utilizează calea "
-"voastră de man"
+"avertisment: nu există directive MANDB_MAP în %s, se utilizează ruta dvs. de "
+"man"
 
 #: src/mandb.c:988
 #, c-format
@@ -877,8 +880,7 @@ msgstr "Nu s-au creat baze de date."
 #: src/manp.c:325
 #, c-format
 msgid "can't make sense of the manpath configuration file %s"
-msgstr ""
-"nu se poate înțelege fișierul de configurație pentru calea de manual %s"
+msgstr "nu se poate înțelege fișierul de configurație pentru ruta de manual %s"
 
 #: src/manp.c:331
 #, c-format
@@ -893,7 +895,7 @@ msgstr "avertisment: %s nu este un director"
 #: src/manp.c:666
 #, c-format
 msgid "warning: $PATH not set"
-msgstr "avertisment: variabila $PATH nu este stabilită"
+msgstr "avertisment: variabila $PATH nu este definită"
 
 #: src/manp.c:673
 #, c-format
@@ -903,22 +905,24 @@ msgstr "avertisment: variabila $PATH este goală"
 #: src/manp.c:701
 #, c-format
 msgid "warning: $MANPATH set, prepending %s"
-msgstr "avertisment: variabila $MANPATH a fost stabilită, înainte de %s"
+msgstr ""
+"avertisment: variabila $MANPATH este definită, se adaugă %s înaintea "
+"definiției"
 
 #: src/manp.c:712
 #, c-format
 msgid "warning: $MANPATH set, appending %s"
-msgstr "avertisment: variabila $MANPATH a fost stabilită, se adaugă %s"
+msgstr "avertisment: variabila $MANPATH este definită, se adaugă %s"
 
 #: src/manp.c:724
 #, c-format
 msgid "warning: $MANPATH set, inserting %s"
-msgstr "avertisment: variabila $MANPATH a fost stabilită, se inserează %s"
+msgstr "avertisment: variabila $MANPATH este definită, se inserează %s"
 
 #: src/manp.c:738
 #, c-format
 msgid "warning: $MANPATH set, ignoring %s"
-msgstr "avertisment: variabila $MANPATH a fost stabilită, se ignoră %s"
+msgstr "avertisment: variabila $MANPATH este definită, se ignoră %s"
 
 #: src/manp.c:801
 #, c-format
@@ -928,7 +932,7 @@ msgstr "nu se poate analiza lista de directoare „%s”"
 #: src/manp.c:857
 #, c-format
 msgid "can't open the manpath configuration file %s"
-msgstr "nu se poate deschide fișierul de configurare al căii de manual %s"
+msgstr "nu se poate deschide fișierul de configurare al rutei de manual %s"
 
 #: src/manp.c:893
 #, c-format
@@ -942,17 +946,17 @@ msgstr "avertisment: %s nu începe cu %s"
 
 #: src/manpath.c:64
 msgid "show relative catpaths"
-msgstr "afișează căile cat relative"
+msgstr "afișează rutele cat relative"
 
 #: src/manpath.c:65
 msgid "show the entire global manpath"
-msgstr "afișează calea globală completă către manual"
+msgstr "afișează ruta globală completă către manual"
 
 #: src/manpath.c:128
 #, c-format
 msgid "warning: no global manpaths set in config file %s"
 msgstr ""
-"avertisment: nu există căi de manual globale stabilite în fișierul de "
+"avertisment: nu există rute de manual globale stabilite în fișierul de "
 "configurare %s"
 
 #: src/straycats.c:301
@@ -977,11 +981,11 @@ msgstr "%s este auto-referinţă(self-referencing)"
 
 #: src/whatis.c:122
 msgid "KEYWORD..."
-msgstr "CUVÂNTCHEIE..."
+msgstr "CUVÂNT_CHEIE..."
 
 #: src/whatis.c:124
 msgid "The --regex option is enabled by default."
-msgstr "Opțiunea --regex este activată implicit."
+msgstr "Opțiunea „--regex” este activată implicit."
 
 #: src/whatis.c:128
 msgid "print verbose warning messages"
@@ -997,7 +1001,7 @@ msgstr "caută fiecare cuvânt cheie pentru potrivirea exactă"
 
 #: src/whatis.c:132
 msgid "the keyword(s) contain wildcards"
-msgstr "cuvântul(ele) cheie conține metacaractere"
+msgstr "cuvântul(ele) cheie conține metacaractere(caractere joker)"
 
 #: src/whatis.c:134
 msgid "require all keywords to match"
