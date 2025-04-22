@@ -5,9 +5,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages 2.12.1-pre1\n"
+"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
 "POT-Creation-Date: 2025-04-21 18:50+0100\n"
-"PO-Revision-Date: 2025-03-29 07:32+0000\n"
+"PO-Revision-Date: 2025-04-22 10:58+0100\n"
 "Last-Translator: Pedro Albuquerque <pmra@protonmail.com>\n"
 "Language-Team: Portuguese <translation-team-pt@lists.sourceforge.net>\n"
 "Language: pt\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.6\n"
 
 #. type: TH
 #: ../../man/man1/apropos.man1:12 ../../man/man1/lexgrog.man1:44
@@ -1098,10 +1098,9 @@ msgstr ""
 
 #. type: TP
 #: ../../man/man1/man.man1:202
-#, fuzzy, no-wrap
-#| msgid "B<%man% '>I<man>(I<7>)'"
+#, no-wrap
 msgid "B<%man% '>I<man>(I<7>)B<'>"
-msgstr "B<%man% '>I<man>(I<7>)'"
+msgstr "B<%man% '>I<man>(I<7>)B<'>"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:214
@@ -3077,19 +3076,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:73
-#, fuzzy
-#| msgid ""
-#| "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
-#| "variable is set, then that should consist of a sequence of operating "
-#| "system names separated by commas or colons.  This acts as a template, "
-#| "expanding the search path once more to allow access to other operating "
-#| "systems' manual pages: for each system name, man-db looks for that name "
-#| "as a subdirectory of each entry in the search path, and adds it to the "
-#| "final search path if it exists.  A system name of B<man> inserts the "
-#| "normal search path without subdirectories.  For example, if the search "
-#| "path would otherwise have been I</usr/share/man:/usr/local/man>, and "
-#| "$B<SYSTEM> is set to I<newOS:man>, then the final search path will be I</"
-#| "usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/local/man>."
 msgid ""
 "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
 "variable is set, then that should consist of a sequence of operating system "
@@ -3113,8 +3099,8 @@ msgstr ""
 "sistema de B<man> insere o caminho de procura normal sem sub-pastas. Por "
 "exemplo, se o caminho de procura tivesse sido I</usr/share/man:/usr/local/"
 "man>, e $B<SYSTEM> estiver definida como I<newOS:man>, o caminho de procura "
-"final será I</usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/"
-"local/man>."
+"final será I</usr/share/man/newOS:\\:/usr/share/man:\\:/usr/local/man/newOS:"
+"\\:/usr/local/man>."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:83
@@ -3338,13 +3324,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:209
-#, fuzzy
-#| msgid ""
-#| "If a particular extension is not in this list (say, 1mh) it will be "
-#| "displayed with the rest of the section it belongs to.  The effect of this "
-#| "is that you only need to explicitly list extensions if you want to force "
-#| "a particular order.  Sections with extensions should usually be adjacent "
-#| "to their main section (e.g. \"1 1mh 8 ...\")."
 msgid ""
 "If a particular extension is not in this list (say, 1mh) it will be "
 "displayed with the rest of the section it belongs to.  The effect of this is "
@@ -3352,11 +3331,11 @@ msgid ""
 "particular order.  Sections with extensions should usually be adjacent to "
 "their main section (e.g.\\& \"1 1mh 8 ...\")."
 msgstr ""
-"Se uma extensão em particularnão estiver na lista (digamos, 1mh), será "
+"Se uma extensão em particular não estiver na lista (digamos, 1mh), será "
 "mostrada com o resto da secção a que pertence. O efeito disto é que só "
 "precisa de listar explicitamente extensões se pretender forçar uma "
 "determinada ordem. Secções com extensões devem habitualmente ser adjacentes "
-"à sua secção principal (e.g. \"1 1mh 8 ...\")."
+"à sua secção principal (e.g.\\& \"1 1mh 8 ...\")."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:212
