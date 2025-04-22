@@ -2,23 +2,23 @@
 # Copyright (C) 2008 Colin Watson (msgids)
 # This file is distributed under the same license as the man-db package.
 # Arif E. Nugroho <arif_endro@yahoo.com>, 2008-2014.
-# Andika Triwidada <andika@gmail.com>, 2022.
+# Andika Triwidada <andika@gmail.com>, 2022, 2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db 2.10.0-pre1\n"
+"Project-Id-Version: man-db 2.13.1-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2025-04-21 18:50+0100\n"
-"PO-Revision-Date: 2022-04-27 19:52+0700\n"
+"POT-Creation-Date: 2025-04-21 18:12+0000\n"
+"PO-Revision-Date: 2025-04-22 18:34+0700\n"
 "Last-Translator: Andika Triwidada <andika@gmail.com>\n"
 "Language-Team: Indonesian <translation-team-id@lists.sourceforge.net>\n"
 "Language: id\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=ISO-8859-1\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
-"X-Generator: Poedit 3.0\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Poedit 3.5\n"
 
 #: lib/filenames.c:50 src/straycats.c:129 src/straycats.c:149
 #, c-format
@@ -28,12 +28,12 @@ msgstr "peringatan: %s: mengabaikan nama berkas palsu"
 #: lib/pathsearch.c:82 lib/pathsearch.c:132 src/manp.c:1165
 #, c-format
 msgid "can't determine current directory"
-msgstr "tidak dapat menentukan direktori sekarang"
+msgstr "tak bisa menentukan direktori kini"
 
 #: lib/security.c:80
 #, c-format
 msgid "can't set effective uid"
-msgstr "tidak dapat menset uid efektif"
+msgstr "tak bisa menata uid efektif"
 
 #: lib/security.c:120
 #, c-format
@@ -43,7 +43,7 @@ msgstr "setuid pengguna man \"%s\" tidak ada"
 #: lib/xregcomp.c:50
 #, c-format
 msgid "fatal: regex `%s': %s"
-msgstr "fatal: regex `%s': %s"
+msgstr "fatal: regex '%s': %s"
 
 #: libdb/db_delete.c:108
 #, c-format
@@ -53,23 +53,23 @@ msgstr "multi kunci %s tidak ada"
 #: libdb/db_lookup.c:81
 #, c-format
 msgid "can't lock index cache %s"
-msgstr "tidak dapat mengunci persediaan indeks %s"
+msgstr "tak bisa mengunci singgahan indeks %s"
 
 #: libdb/db_lookup.c:88
 #, c-format
 msgid "index cache %s corrupt"
-msgstr "persediaan indeks %s tidak lengkap"
+msgstr "singgahan indeks %s rusak"
 
 #: libdb/db_lookup.c:94
 #, c-format
 msgid "cannot replace key %s"
-msgstr "tidak dapat menggantikan kunci %s"
+msgstr "tak bisa menggantikan kunci %s"
 
 #: libdb/db_lookup.c:170 libdb/db_lookup.c:181
 #, c-format
 msgid "only %d field in content"
 msgid_plural "only %d fields in content"
-msgstr[0] "hanya bagian %d ada dalam isi"
+msgstr[0] "hanya %d bidang dalam isi"
 
 #: libdb/db_lookup.c:353
 #, c-format
@@ -79,7 +79,7 @@ msgstr "pengambilan buruk di multi kunci %s"
 #: libdb/db_lookup.c:432 src/whatis.c:709
 #, c-format
 msgid "Database %s corrupted; rebuild with mandb --create"
-msgstr "Basis data %s terkorupsi; membuat kembali dengan mandb --create"
+msgstr "Basis data %s terkorupsi; membangun ulang dengan mandb --create"
 
 #: libdb/db_ver.c:56
 #, c-format
@@ -89,16 +89,16 @@ msgstr "peringatan: %s tidak memiliki pengidentifikasi versi\n"
 #: libdb/db_ver.c:60
 #, c-format
 msgid "warning: %s is version %s, expecting %s\n"
-msgstr "peringatan: %s  memiliki versi %s, diduga %s\n"
+msgstr "peringatan: %s adalah versi %s, mengharapkan %s\n"
 
 #: libdb/db_ver.c:82
 #, c-format
 msgid "fatal: unable to insert version identifier into %s"
-msgstr "fatal: tidak dapat memasukan pengidentifikasi versi kedalam %s"
+msgstr "fatal: tidak bisa menyisipkan pengidentifikasi versi ke dalam %s"
 
 #: src/accessdb.c:62
 msgid "[MAN DATABASE]"
-msgstr "[BASIS DATA MAN]"
+msgstr "[MAN BASIS_DATA]"
 
 #: src/accessdb.c:63
 #, c-format
@@ -110,12 +110,12 @@ msgstr "Basis data man baku ke %s%s."
 #: src/manconv_main.c:100 src/mandb.c:112 src/manpath.c:66 src/whatis.c:127
 #: src/zsoelim_main.c:72
 msgid "emit debugging messages"
-msgstr "keluarkan pesan penelusuran"
+msgstr "keluarkan pesan pengawakutuan"
 
 #: src/accessdb.c:138
 #, c-format
 msgid "can't open %s for reading"
-msgstr "tidak dapat membuka %s untuk pembacaan"
+msgstr "tak bisa membuka %s untuk pembacaan"
 
 #: src/catman.c:102
 msgid "[SECTION...]"
@@ -123,11 +123,11 @@ msgstr "[BAGIAN...]"
 
 #: src/catman.c:106 src/man.c:306 src/whatis.c:141
 msgid "PATH"
-msgstr "JALUR"
+msgstr "PATH"
 
 #: src/catman.c:107 src/man.c:307 src/whatis.c:142
 msgid "set search path for manual pages to PATH"
-msgstr "tentukan jalur pencarian untuk halaman buku panduan ke JALUR"
+msgstr "menata path pencarian untuk halaman buku panduan ke PATH"
 
 #: src/catman.c:108 src/man.c:275 src/mandb.c:124 src/manpath.c:68
 #: src/whatis.c:145
@@ -156,12 +156,12 @@ msgid ""
 "Updating cat files for section %s of man hierarchy %s\n"
 msgstr ""
 "\n"
-"Memperbarui berkas cat untuk bagian %s dari struktur man %s\n"
+"Memperbarui berkas cat untuk bagian %s dari hirarki %s\n"
 
 #: src/catman.c:350
 #, c-format
 msgid "cannot write within %s"
-msgstr "tidak dapat menulis didalam %s"
+msgstr "tidak dapat menulis di dalam %s"
 
 #: src/catman.c:417
 #, c-format
@@ -176,17 +176,17 @@ msgstr "tidak dapat memperbarui %s"
 #: src/check_mandirs.c:109
 #, c-format
 msgid "warning: %s/man%s/%s.%s*: competing extensions"
-msgstr "peringatan: %s/man%s/%s.%s*: ekstensi berkompetisi"
+msgstr "peringatan: %s/man%s/%s.%s*: ekstensi bersaing"
 
 #: src/check_mandirs.c:136
 #, c-format
 msgid "can't update index cache %s"
-msgstr "tidak dapat mengupdate persediaan indeks %s"
+msgstr "tak bisa memperbarui singgahan indeks %s"
 
 #: src/check_mandirs.c:229
 #, c-format
 msgid "warning: %s: bad symlink or ROFF `.so' request"
-msgstr "peringatan: %s: symlink buruk atau ROFF `.so' diminta"
+msgstr "peringatan: %s: symlink atau permintaan '.so' ROFF yang buruk"
 
 #: src/check_mandirs.c:296
 #, c-format
@@ -196,18 +196,18 @@ msgstr "peringatan: %s: mengabaikan berkas kosong"
 #: src/check_mandirs.c:300 src/straycats.c:267
 #, c-format
 msgid "warning: %s: whatis parse for %s(%s) failed"
-msgstr "peringatan: %s: whatis parse untuk %s(%s) gagal"
+msgstr "peringatan: %s: penguraian whatis untuk %s(%s) gagal"
 
 #: src/check_mandirs.c:329 src/check_mandirs.c:505 src/mandb.c:952
 #: src/straycats.c:91 src/straycats.c:296 src/ult_src.c:99
 #, c-format
 msgid "can't search directory %s"
-msgstr "tidak dapat mencari direktori %s"
+msgstr "tak bisa mencari direktori %s"
 
 #: src/check_mandirs.c:378 src/man.c:1762
 #, c-format
 msgid "can't chown %s"
-msgstr "tidak dapat chown %s"
+msgstr "tak bisa chown %s"
 
 #: src/check_mandirs.c:398 src/check_mandirs.c:423
 #, c-format
@@ -217,22 +217,22 @@ msgstr "peringatan: tidak dapat membuat catdir %s"
 #: src/check_mandirs.c:461 src/man.c:1775 src/mandb.c:232
 #, c-format
 msgid "can't chmod %s"
-msgstr "tidak dapat chmod %s"
+msgstr "tak bisa chmod %s"
 
 #: src/check_mandirs.c:510
 #, c-format
 msgid "can't change to directory %s"
-msgstr "tidak  dapat mengubah direktori %s"
+msgstr "tak bisa berpindah ke direktori %s"
 
 #: src/check_mandirs.c:558
 #, c-format
 msgid "can't create index cache %s"
-msgstr "tidak dapat membuat persediaan indeks %s"
+msgstr "tak bisa membuat singgahan indeks %s"
 
 #: src/check_mandirs.c:581
 #, c-format
 msgid "Updating index cache for path `%s/%s'. Wait..."
-msgstr "Memperbarui persediaan indeks untuk jalur `%s/%s'. Mohon tunggu..."
+msgstr "Memperbarui singgahan indeks untuk path '%s/%s'. Tunggu..."
 
 #: src/check_mandirs.c:608 src/check_mandirs.c:665
 msgid "done.\n"
@@ -246,11 +246,11 @@ msgstr "Menghapus masukan basis data lama dalam %s...\n"
 #: src/descriptions_store.c:62
 #, c-format
 msgid "warning: failed to store entry for %s(%s)"
-msgstr "peringatan: gagal untuk menyimpan masukan untuk %s(%s)"
+msgstr "peringatan: gagal untuk menyimpan entri bagi %s(%s)"
 
 #: src/globbing_test.c:58
 msgid "PATH SECTION NAME"
-msgstr "NAMA JALUR BAGIAN"
+msgstr "PATH BAGIAN NAMA"
 
 #: src/globbing_test.c:62 src/man.c:311
 msgid "EXTENSION"
@@ -262,11 +262,11 @@ msgstr "batasi pencarian ke tipe ekstensi EKSTENSI"
 
 #: src/globbing_test.c:65 src/man.c:314
 msgid "look for pages case-insensitively (default)"
-msgstr "cari untuk halaman dengan tidak membedakan besar huruf (baku)"
+msgstr "cari halaman tanpa membedakan besar kecil huruf (baku)"
 
 #: src/globbing_test.c:66 src/man.c:315
 msgid "look for pages case-sensitively"
-msgstr "cari untuk halaman dengan membedakan besar huruf"
+msgstr "cari halaman dengan membedakan besar kecil huruf"
 
 #: src/globbing_test.c:67
 msgid "interpret page name as a regex"
@@ -274,20 +274,20 @@ msgstr "intepretasikan nama halaman sebagai sebuah regex"
 
 #: src/globbing_test.c:68
 msgid "the page name contains wildcards"
-msgstr "nama halaman berisi huruf bebas"
+msgstr "nama halaman berisi wildcard"
 
 #: src/lexgrog.l:724
 #, c-format
 msgid "warning: whatis for %s exceeds %d byte, truncating."
 msgid_plural "warning: whatis for %s exceeds %d bytes, truncating."
-msgstr[0] "peringatan: whatis untuk %s melebihi %d bytes, dipotong."
+msgstr[0] "peringatan: whatis untuk %s melebihi %d byte, memotong."
 
 #: src/lexgrog.l:886 src/man.c:2363 src/man.c:2445 src/man.c:2541
 #: src/man-recode.c:180 src/man-recode.c:205 src/manconv_main.c:162
 #: src/straycats.c:209 src/ult_src.c:158 src/zsoelim.l:532
 #, c-format
 msgid "can't open %s"
-msgstr "tidak dapat membuka %s"
+msgstr "tak bisa membuka %s"
 
 #: src/lexgrog_test.c:75 src/zsoelim_main.c:69
 msgid "FILE..."
@@ -299,11 +299,11 @@ msgstr "Baku adalah --man dan --whatis."
 
 #: src/lexgrog_test.c:80
 msgid "parse as man page"
-msgstr "parse sebagai halaman man"
+msgstr "uraikan sebagai halaman man"
 
 #: src/lexgrog_test.c:81
 msgid "parse as cat page"
-msgstr "parse sebagai halaman cat"
+msgstr "uraikan sebagai halaman cat"
 
 #: src/lexgrog_test.c:82
 msgid "show whatis information"
@@ -311,7 +311,7 @@ msgstr "tampilkan informasi whatis"
 
 #: src/lexgrog_test.c:84
 msgid "show guessed series of preprocessing filters"
-msgstr "tampilkan urutan terkaan dari preproses penyaring"
+msgstr "tampilkan urutan terkaan dari penyaring praproses"
 
 #: src/lexgrog_test.c:85 src/man.c:298 src/man.c:336
 msgid "ENCODING"
@@ -324,7 +324,7 @@ msgstr "gunakan pengkodean keluaran yang dipilih"
 #: src/lexgrog_test.c:129 src/man.c:573 src/man.c:581
 #, c-format
 msgid "%s: incompatible options"
-msgstr "%s: pilihan tidak kompatibel"
+msgstr "%s: opsi-opsi tidak kompatibel"
 
 #: src/man.c:173 src/man-recode.c:237
 #, c-format
@@ -337,7 +337,7 @@ msgstr "[BAGIAN] HALAMAN..."
 
 #: src/man.c:279
 msgid "reset all options to their default values"
-msgstr "reset semua pilihan ke nilai bakunya"
+msgstr "tata ulang semua pilihan ke nilai bakunya"
 
 #: src/man.c:280
 msgid "WARNINGS"
@@ -345,7 +345,7 @@ msgstr "PERINGATAN"
 
 #: src/man.c:282
 msgid "enable warnings from groff"
-msgstr "aktifkan peringatan dari groff"
+msgstr "fungsikan peringatan dari groff"
 
 #: src/man.c:284
 msgid "Main modes of operation:"
@@ -365,20 +365,20 @@ msgstr "cari teks dalam seluruh halaman"
 
 #: src/man.c:288
 msgid "print physical location of man page(s)"
-msgstr "tampilkan lokasi aktual dari halaman man"
+msgstr "cetak lokasi fisik dari halaman man"
 
 #: src/man.c:292
 msgid "print physical location of cat file(s)"
-msgstr "tampilkan lokasi aktual dari halaman cat"
+msgstr "cetak lokasi fisik dari halaman cat"
 
 #: src/man.c:295
 msgid "interpret PAGE argument(s) as local filename(s)"
-msgstr "interpretasikan HALAMAN argumen sebagai nama berkas lokal"
+msgstr "interpretasikan argumen HALAMAN sebagai nama berkas lokal"
 
 #: src/man.c:297
 msgid "used by catman to reformat out of date cat pages"
 msgstr ""
-"digunakan oleh catman untuk mereformat keluaran dari halaman tanggal cat"
+"digunakan oleh catman untuk memformat ulang halaman cat yang kedaluwarsa"
 
 #: src/man.c:299
 msgid "output source page encoded in ENCODING"
@@ -410,7 +410,7 @@ msgstr "DAFTAR"
 
 #: src/man.c:309
 msgid "use colon separated section list"
-msgstr "gunakan daftar bagian dipisahkan oleh kolon"
+msgstr "gunakan daftar bagian dipisahkan oleh titik dua"
 
 #: src/man.c:316
 msgid "show all pages matching regex"
@@ -418,12 +418,13 @@ msgstr "tampilkan seluruh halaman yang cocok dengan regex"
 
 #: src/man.c:318
 msgid "show all pages matching wildcard"
-msgstr "tampilkan seluruh halaman yang cocok dengan huruf bebas"
+msgstr "tampilkan seluruh halaman yang cocok dengan wildcard"
 
 #: src/man.c:320
 msgid "make --regex and --wildcard match page names only, not descriptions"
 msgstr ""
-"buat pencocokan nama halaman --regex dan --wildcard saja, bukan deskripsi"
+"buat --regex dan --wildcard hanya cocok dengan nama halaman saja, bukan "
+"deskripsi"
 
 #: src/man.c:323
 msgid "find all matching manual pages"
@@ -431,15 +432,15 @@ msgstr "cari seluruh halaman buku panduan yang cocok"
 
 #: src/man.c:324
 msgid "force a cache consistency check"
-msgstr "paksa sebuah pemeriksaan konsistensi persediaan"
+msgstr "paksa sebuah pemeriksaan konsistensi singgahan"
 
 #: src/man.c:326
 msgid "don't try subpages, e.g. 'man foo bar' => 'man foo-bar'"
-msgstr "jangan coba halaman dalam, contoh 'man foo bar' => 'man foo-bar'"
+msgstr "jangan coba sub halaman, mis. 'man foo bar' => 'man foo-bar'"
 
 #: src/man.c:329
 msgid "Controlling formatted output:"
-msgstr "Mengontrol keluaran terformat:"
+msgstr "Mengendalikan keluaran terformat:"
 
 #: src/man.c:330
 msgid "PAGER"
@@ -455,7 +456,7 @@ msgstr "STRING"
 
 #: src/man.c:333
 msgid "provide the `less' pager with a prompt"
-msgstr "sediakan pager `less' dengan sebuah prompt"
+msgstr "sediakan pager 'less' dengan sebuah prompt"
 
 #: src/man.c:335
 msgid "display ASCII translation of certain latin1 chars"
@@ -463,11 +464,11 @@ msgstr "tampilkan terjemahan ASCII dari beberapa karakter latin1"
 
 #: src/man.c:339
 msgid "turn off hyphenation"
-msgstr "non-aktifkan hyphenasi"
+msgstr "matikan penyambungan kata memakai tanda hubung"
 
 #: src/man.c:342
 msgid "turn off justification"
-msgstr "non-aktifkan hyphenasi"
+msgstr "matikan perataan"
 
 #: src/man.c:345
 msgid ""
@@ -495,12 +496,12 @@ msgstr "gunakan %s dengan perangkat yang dipilih"
 
 #: src/man.c:352
 msgid "BROWSER"
-msgstr "BROWSER"
+msgstr "PERAMBAN"
 
 #: src/man.c:354
 #, c-format
 msgid "use %s or BROWSER to display HTML output"
-msgstr "gunakan %s atau BROWSER untuk menampilkan keluaran HTML"
+msgstr "gunakan %s atau PERAMBAN untuk menampilkan keluaran HTML"
 
 #: src/man.c:355
 msgid "RESOLUTION"
@@ -521,18 +522,18 @@ msgstr "gunakan groff dan paksa itu untuk menghasilkan ditroff"
 #: src/man.c:631 src/man.c:772
 #, c-format
 msgid "No manual entry for %s\n"
-msgstr "Tidak ada masukan buku panduan untuk %s\n"
+msgstr "Tidak ada entri buku panduan untuk %s\n"
 
 #: src/man.c:634
 #, c-format
 msgid "(Alternatively, what manual page do you want from section %s?)\n"
 msgstr ""
-"(Secara alternatif, halaman buku panduan mana yang anda inginkan dari bagian "
+"(Secara alternatif, halaman buku panduan mana yang Anda inginkan dari bagian "
 "%s?)\n"
 
 #: src/man.c:638
 msgid "What manual page do you want?\n"
-msgstr "Halaman buku panduan mana yang anda inginkan?\n"
+msgstr "Halaman buku panduan mana yang Anda inginkan?\n"
 
 #: src/man.c:639
 msgid "For example, try 'man man'.\n"
@@ -541,7 +542,7 @@ msgstr "Misalnya, coba 'man man'.\n"
 #: src/man.c:769
 #, c-format
 msgid "No manual entry for %s in section %s\n"
-msgstr "Tidak ada masukan buku panduan untuk %s dalam bagian%s\n"
+msgstr "Tidak ada entri buku panduan untuk %s dalam bagian %s\n"
 
 #: src/man.c:778
 #, c-format
@@ -551,48 +552,48 @@ msgstr "Lihat '%s' untuk bantuan ketika halaman manual tidak tersedia.\n"
 #: src/man.c:1397
 #, c-format
 msgid "ignoring unknown preprocessor `%c'"
-msgstr "mengabaikan preprosesor tidak dikenal `%c'"
+msgstr "mengabaikan preprosesor tidak dikenal '%c'"
 
 #: src/man.c:1787 src/man-recode.c:246 src/mandb.c:223
 #, c-format
 msgid "can't rename %s to %s"
-msgstr "tidak dapat mengubah nama %s ke %s"
+msgstr "tak bisa mengubah nama %s menjadi %s"
 
 #: src/man.c:1804
 #, c-format
 msgid "can't set times on %s"
-msgstr "tidak dapat menset waktu di %s"
+msgstr "tak bisa menata waktu pada %s"
 
 #: src/man.c:1813 src/man.c:1850
 #, c-format
 msgid "can't unlink %s"
-msgstr "tidak dapat unlink %s"
+msgstr "tak bisa unlink %s"
 
 #: src/man.c:1879
 #, c-format
 msgid "can't create temporary cat for %s"
-msgstr "tidak dapat membuat cat sementara untuk %s"
+msgstr "tak bisa membuat cat sementara untuk %s"
 
 #: src/man.c:1994
 #, c-format
 msgid "can't create temporary directory"
-msgstr "tidak dapat membuat direktori sementara"
+msgstr "tak bisa membuat direktori sementara"
 
 #: src/man.c:2005 src/man-recode.c:212
 #, c-format
 msgid "can't open temporary file %s"
-msgstr "tidak dapat membuka berkas sementara %s"
+msgstr "tak bisa membuka berkas sementara %s"
 
 #: src/man.c:2035 src/man.c:2066
 #, c-format
 msgid "can't remove directory %s"
-msgstr "tidak dapat menghapus direktori %s"
+msgstr "tak bisa menghapus direktori %s"
 
 #: src/man.c:2196
 #, c-format
 msgid "--Man-- next: %s [ view (return) | skip (Ctrl-D) | quit (Ctrl-C) ]\n"
 msgstr ""
-"--Man-- selanjutnya: %s [ lihat (return) | lewat (Ctrl-D) | berhenti (Ctrl-"
+"--Man-- selanjutnya: %s [ lihat (return) | lewat (Ctrl-D) | keluar (Ctrl-"
 "C) ]\n"
 
 #: src/man.c:2488
@@ -607,12 +608,12 @@ msgstr ""
 #: src/man.c:2567
 #, c-format
 msgid "Can't convert %s to cat name"
-msgstr "Tidak dapat mengubah %s ke nama cat"
+msgstr "Tak bisa mengonversi %s ke nama cat"
 
 #: src/man.c:3338
 #, c-format
 msgid "%s: relying on whatis refs is deprecated\n"
-msgstr "%s: bergantung ke referensi whatis sudah ditinggalkan\n"
+msgstr "%s: mengandalkan ke referensi whatis sudah usang\n"
 
 #: src/man.c:3481 src/man.c:4341
 #, c-format
@@ -622,7 +623,7 @@ msgstr "perintah mandb gagal dengan status keluar %d"
 #: src/man.c:3680
 #, c-format
 msgid "internal error: candidate type %d out of range"
-msgstr "internal error: tipe kandidat %d diluar dari jangkauan"
+msgstr "galat internal: tipe kandidat %d di luar dari jangkauan"
 
 #: src/man.c:4284
 msgid " Manual page "
@@ -669,17 +670,17 @@ msgstr "harus menggunakan --suffix atau --in-place"
 #: src/man-recode.c:159
 #, c-format
 msgid "--suffix and --in-place are mutually exclusive"
-msgstr "--sufiks dan --in-place saling eksklusif"
+msgstr "--suffix dan --in-place saling eksklusif"
 
 #: src/man-recode.c:252 src/mandb.c:216
 #, c-format
 msgid "can't remove %s"
-msgstr "tidak dapat menghapus %s"
+msgstr "tak bisa menghapus %s"
 
 #: src/manconv.c:239
 #, c-format
 msgid "can't write to standard output"
-msgstr "tidak dapat menulis ke standar keluaran"
+msgstr "tak bisa menulis ke keluaran standar"
 
 #: src/manconv.c:467
 msgid "iconv: incomplete character at end of buffer"
@@ -687,7 +688,7 @@ msgstr "iconv: karakter tidak lengkap di akhir dari penyangga"
 
 #: src/manconv_main.c:94
 msgid "[-f CODE[:...]] -t CODE [FILENAME]"
-msgstr "-f KODE[:...] -t KODE [NAMA BERKAS]"
+msgstr "-f KODE[:...] -t KODE [NAMABERKAS]"
 
 #: src/manconv_main.c:97
 msgid "CODE[:...]"
@@ -699,7 +700,7 @@ msgstr "pengkodean yang memungkinkan dari teks asli"
 
 #: src/mandb.c:109
 msgid "[MANPATH]"
-msgstr "[JALUR MAN]"
+msgstr "[PATH_MAN]"
 
 #: src/mandb.c:113
 msgid "work quietly, except for 'bogus' warning"
@@ -707,11 +708,11 @@ msgstr "bekerja secara senyap, kecuali untuk peringatan 'palsu'"
 
 #: src/mandb.c:115
 msgid "don't look for or add stray cats to the dbs"
-msgstr "jangan mencari atau menambahkan cats menyimpang ke basis data"
+msgstr "jangan mencari atau menambahkan cat tercecer ke basis data"
 
 #: src/mandb.c:117
 msgid "don't purge obsolete entries from the dbs"
-msgstr "jangan menghapus masukan yang sudah ditinggalkan dari basis data"
+msgstr "jangan menghapus entri usang dari basis data"
 
 #: src/mandb.c:118
 msgid "produce user databases only"
@@ -727,31 +728,31 @@ msgstr "memeriksa halaman buku panduan untuk kebenarannya"
 
 #: src/mandb.c:122
 msgid "FILENAME"
-msgstr "NAMA BERKAS"
+msgstr "NAMA_BERKAS"
 
 #: src/mandb.c:123
 msgid "update just the entry for this filename"
-msgstr "perbarui hanya masukan untuk nama berkas ini"
+msgstr "perbarui hanya entri untuk nama berkas ini"
 
 #: src/mandb.c:280
 #, c-format
 msgid "can't write to %s"
-msgstr "tidak dapat menulis ke %s"
+msgstr "tak bisa menulis ke %s"
 
 #: src/mandb.c:285
 #, c-format
 msgid "can't read from %s"
-msgstr "tidak dapat membaca dari %s"
+msgstr "tak bisa membaca dari %s"
 
 #: src/mandb.c:614
 #, c-format
 msgid "Processing manual pages under %s...\n"
-msgstr "Memproses halaman buku panduan dibawah %s...\n"
+msgstr "Memroses halaman buku panduan di bawah %s...\n"
 
 #: src/mandb.c:733 src/mandb.c:761
 #, c-format
 msgid "Removing obsolete cat directory %s...\n"
-msgstr "Memeriksa untuk cats menyimpang dibawah %s...\n"
+msgstr "Menghapus direktori cat usang %s...\n"
 
 #: src/mandb.c:896
 #, c-format
@@ -759,20 +760,20 @@ msgid ""
 "Only the '%s' user can create or update system-wide databases; acting as if "
 "the --user-db option was used.\n"
 msgstr ""
+"Hanya pengguna '%s' dapat membuat atau memperbarui basis data seluruh "
+"sistem; beraksi seolah opsi --user-db dipakai.\n"
 
 #: src/mandb.c:919
 #, c-format
 msgid "warning: no MANDB_MAP directives in %s, using your manpath"
 msgstr ""
-"peringatan: tidak ada direktif MANDB_MAP dalam %s, menggunakan jalur man anda"
+"peringatan: tidak ada direktif MANDB_MAP dalam %s, menggunakan manpath Anda"
 
 #: src/mandb.c:988
 #, c-format
 msgid "%d man subdirectory contained newer manual pages.\n"
 msgid_plural "%d man subdirectories contained newer manual pages.\n"
-msgstr[0] ""
-"%d man subdirektori berisi halaman buku panduan lebih baru. halaman buku "
-"panduan telah ditambahkan.\n"
+msgstr[0] "%d sub direktori man berisi halaman buku panduan yang lebih baru.\n"
 
 #: src/mandb.c:994
 #, c-format
@@ -784,13 +785,13 @@ msgstr[0] "%d halaman buku panduan ditambahkan.\n"
 #, c-format
 msgid "%d stray cat was added.\n"
 msgid_plural "%d stray cats were added.\n"
-msgstr[0] "%d cat lepas telah ditambahkan.\n"
+msgstr[0] "%d cat tercecer telah ditambahkan.\n"
 
 #: src/mandb.c:1003
 #, c-format
 msgid "%d old database entry was purged.\n"
 msgid_plural "%d old database entries were purged.\n"
-msgstr[0] "%d masukan basis data lama telah dihapus.\n"
+msgstr[0] "%d entri basis data lama telah dihapus.\n"
 
 #: src/mandb.c:1022
 #, c-format
@@ -800,7 +801,7 @@ msgstr "Tidak ada basis data yang dibuat."
 #: src/manp.c:325
 #, c-format
 msgid "can't make sense of the manpath configuration file %s"
-msgstr "tidak dapat menerima berkas konfigurasi manpath %s"
+msgstr "tak bisa memahami berkas konfigurasi manpath %s"
 
 #: src/manp.c:331
 #, c-format
@@ -815,7 +816,7 @@ msgstr "peringatan: %s bukan sebuah direktori"
 #: src/manp.c:666
 #, c-format
 msgid "warning: $PATH not set"
-msgstr "peringatan: $PATH belum diset"
+msgstr "peringatan: $PATH tidak ditata"
 
 #: src/manp.c:673
 #, c-format
@@ -825,32 +826,32 @@ msgstr "peringatan: $PATH kosong"
 #: src/manp.c:701
 #, c-format
 msgid "warning: $MANPATH set, prepending %s"
-msgstr "peringatan: $MANPATH set, mengawali %s"
+msgstr "peringatan: $MANPATH ditata, menambah awalan %s"
 
 #: src/manp.c:712
 #, c-format
 msgid "warning: $MANPATH set, appending %s"
-msgstr "peringatan: $MANPATH set, menambahkan %s"
+msgstr "peringatan: $MANPATH ditata, mengimbuhi %s"
 
 #: src/manp.c:724
 #, c-format
 msgid "warning: $MANPATH set, inserting %s"
-msgstr "peringatan: $MANPATH set, memasukan %s"
+msgstr "peringatan: $MANPATH ditata, menyisipkan %s"
 
 #: src/manp.c:738
 #, c-format
 msgid "warning: $MANPATH set, ignoring %s"
-msgstr "peringatan: $MANPATH set, mengabaikan %s"
+msgstr "peringatan: $MANPATH ditata, mengabaikan %s"
 
 #: src/manp.c:801
 #, c-format
 msgid "can't parse directory list `%s'"
-msgstr "tidak dapat mengambil daftar direktori `%s'"
+msgstr "tak bisa mengurai daftar direktori '%s'"
 
 #: src/manp.c:857
 #, c-format
 msgid "can't open the manpath configuration file %s"
-msgstr "tidak dapat membuka berkas konfigurasi manpath %s"
+msgstr "tak bisa membuka berkas konfigurasi manpath %s"
 
 #: src/manp.c:893
 #, c-format
@@ -860,52 +861,53 @@ msgstr "peringatan: direktori wajib %s tidak ada"
 #: src/manp.c:1351
 #, c-format
 msgid "warning: %s does not begin with %s"
-msgstr "peringatan: %s tidak dimulai dengan  %s"
+msgstr "peringatan: %s tidak dimulai dengan %s"
 
 #: src/manpath.c:64
 msgid "show relative catpaths"
-msgstr "tampilkan relative catpaths"
+msgstr "tampilkan catpath relatif"
 
 #: src/manpath.c:65
 msgid "show the entire global manpath"
-msgstr "tampilkan seluruh global manpath"
+msgstr "tampilkan seluruh manpath global"
 
 #: src/manpath.c:128
 #, c-format
 msgid "warning: no global manpaths set in config file %s"
-msgstr "peringatan: tidak ada global manpath diset dalam berkas konfigurasi %s"
+msgstr ""
+"peringatan: tidak ada manpath global yang ditata dalam berkas konfigurasi %s"
 
 #: src/straycats.c:301
 #, c-format
 msgid "Checking for stray cats under %s...\n"
-msgstr "Memeriksa untuk cats menyimpang dibawah %s...\n"
+msgstr "Memeriksa cat tercecer di bawah %s...\n"
 
 #: src/ult_src.c:74
 #, c-format
 msgid "warning: %s is a dangling symlink"
-msgstr "peringatan: %s adalah sebuah sambungan simbolik yang rusak"
+msgstr "peringatan: %s adalah sebuah symlink yang menggantung"
 
 #: src/ult_src.c:77 src/ult_src.c:272 src/ult_src.c:372
 #, c-format
 msgid "can't resolve %s"
-msgstr "tidak dapat meresolf %s"
+msgstr "tak bisa mengurai %s"
 
 #: src/ult_src.c:430
 #, c-format
 msgid "%s is self referencing"
-msgstr "%s adalah mereferensikan dirinya sendiri"
+msgstr "%s mengacu ke dirinya sendiri"
 
 #: src/whatis.c:122
 msgid "KEYWORD..."
-msgstr "KATA KUNCI..."
+msgstr "KATA_KUNCI..."
 
 #: src/whatis.c:124
 msgid "The --regex option is enabled by default."
-msgstr "Pilihan --regex aktif secara baku."
+msgstr "Opsi --regex difungsikan secara baku."
 
 #: src/whatis.c:128
 msgid "print verbose warning messages"
-msgstr "tampikan pesan peringatan bertele-tele"
+msgstr "cetak pesan peringatan rinci"
 
 #: src/whatis.c:129
 msgid "interpret each keyword as a regex"
@@ -913,23 +915,23 @@ msgstr "intepretasikan setiap kata kunci sebagai sebuah regex"
 
 #: src/whatis.c:131
 msgid "search each keyword for exact match"
-msgstr "cari setiap kata kunci untuk pencocokan yang tepat"
+msgstr "cari setiap kata kunci untuk pencocokan eksak"
 
 #: src/whatis.c:132
 msgid "the keyword(s) contain wildcards"
-msgstr "kata kunci berisi huruf bebas"
+msgstr "kata kunci berisi wildcard"
 
 #: src/whatis.c:134
 msgid "require all keywords to match"
-msgstr "membutuhkan semua kata kunci untuk mencocokan"
+msgstr "membutuhkan semua kata kunci agar cocok"
 
 #: src/whatis.c:135
 msgid "do not trim output to terminal width"
-msgstr "jangan trim keluaran ke lebar terminal"
+msgstr "jangan pangkas keluaran ke lebar terminal"
 
 #: src/whatis.c:137
 msgid "search only these sections (colon-separated)"
-msgstr "hanya cari di bagian ini"
+msgstr "hanya cari di bagian ini (dipisah titik dua)"
 
 #: src/whatis.c:144
 msgid "define the locale for this search"
@@ -943,7 +945,7 @@ msgstr "%s apa?\n"
 #: src/whatis.c:386 src/whatis.c:404
 #, c-format
 msgid "warning: %s contains a pointer loop"
-msgstr "peringatan: %s berisi sebuah penunjuk loop"
+msgstr "peringatan: %s berisi sebuah pengulangan penunjuk"
 
 #: src/whatis.c:398 src/whatis.c:405
 msgid "(unknown subject)"
@@ -957,7 +959,7 @@ msgstr "%s: tidak ada yang sesuai.\n"
 #: src/zsoelim.l:186
 #, c-format
 msgid "%s:%d: .so requests nested too deeply or are recursive"
-msgstr "%s:%d: permintaan .so nested terlalu dalam atau rekursif"
+msgstr "%s:%d: permintaan .so berlapis terlalu dalam atau rekursif"
 
 #: src/zsoelim.l:201
 #, c-format
@@ -977,12 +979,8 @@ msgstr "%s:%d: peringatan: baris baru dalam permintaan .lf, diabaikan"
 #: src/zsoelim.l:333
 #, c-format
 msgid "%s:%d: unterminated quote in roff request"
-msgstr "%s:%d: quote tidak terselesaikan dalam permintaan roff"
+msgstr "%s:%d: kutip tak diakhiri dalam permintaan roff"
 
 #: src/zsoelim_main.c:73
 msgid "compatibility switch (ignored)"
-msgstr "pilihan untuk kompabilitas saja (diabaikan)"
-
-#, c-format
-#~ msgid "warning: can't update index cache %s"
-#~ msgstr "peringatan: tidak dapat memperbarui persediaan indeks %s"
+msgstr "pengalih kompabilitas (diabaikan)"
