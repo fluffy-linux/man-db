@@ -1,13 +1,13 @@
 # Korean translation of the man-db-manpages package.
-# Copyright (C) 2022 Colin Watson <cjwatson@debian.org>
+# Copyright (C) 2022-2025 Colin Watson <cjwatson@debian.org>
 # This file is distributed under the same license as the man-db package.
-# Seong-ho Cho <darkcircle.0426@gmail.com>, 2022.
+# Seong-ho Cho <darkcircle.0426@gmail.com>, 2022-2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages 2.12.1-pre1\n"
+"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
 "POT-Creation-Date: 2025-04-21 18:50+0100\n"
-"PO-Revision-Date: 2024-03-29 12:04+0900\n"
+"PO-Revision-Date: 2025-04-23 14:51+0900\n"
 "Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>\n"
 "Language-Team: Korean <translation-team-ko@googlegroups.com>\n"
 "Language: ko\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.4.2\n"
+"X-Generator: Poedit 3.6\n"
 
 #. type: TH
 #: ../../man/man1/apropos.man1:12 ../../man/man1/lexgrog.man1:44
@@ -1061,10 +1061,9 @@ msgstr ""
 
 #. type: TP
 #: ../../man/man1/man.man1:202
-#, fuzzy, no-wrap
-#| msgid "B<%man% '>I<man>(I<7>)'"
+#, no-wrap
 msgid "B<%man% '>I<man>(I<7>)B<'>"
-msgstr "B<%man% '>I<man>(I<7>)'"
+msgstr "B<%man% '>I<man>(I<7>)B<'>"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:214
@@ -2769,7 +2768,7 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man1/whatis.man1:71
 msgid "where I<manpath> is a manual page hierarchy such as I</usr/man>."
-msgstr "I<맨_페이지_경로>는 I</usr/man>과 같은 설명서 페이지 계층입니다."
+msgstr "I<맨페이지경로>는 I</usr/man>과 같은 설명서 페이지 계층입니다."
 
 #. type: Plain text
 #: ../../man/man1/whatis.man1:89
@@ -2944,19 +2943,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:73
-#, fuzzy
-#| msgid ""
-#| "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
-#| "variable is set, then that should consist of a sequence of operating "
-#| "system names separated by commas or colons.  This acts as a template, "
-#| "expanding the search path once more to allow access to other operating "
-#| "systems' manual pages: for each system name, man-db looks for that name "
-#| "as a subdirectory of each entry in the search path, and adds it to the "
-#| "final search path if it exists.  A system name of B<man> inserts the "
-#| "normal search path without subdirectories.  For example, if the search "
-#| "path would otherwise have been I</usr/share/man:/usr/local/man>, and "
-#| "$B<SYSTEM> is set to I<newOS:man>, then the final search path will be I</"
-#| "usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/local/man>."
 msgid ""
 "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
 "variable is set, then that should consist of a sequence of operating system "
@@ -2978,8 +2964,8 @@ msgstr ""
 "의 시스템 이름을 하위 디렉터리를 넣지 않고 일반 검색 경로에 추가합니다.  예"
 "를 들면 검색 경로에 I</usr/share/man:/usr/local/man> 경로가 들어갔고, "
 "$B<SYSTEM> 환경 변수에 I<newOS:man> 값이 들어갔다면, 최종 검색 경로 설정 값"
-"은 I</usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/local/"
-"man> 값이 됩니다."
+"은 I</usr/share/man/newOS:\\:/usr/share/man:\\:/usr/local/man/newOS:\\:/usr/"
+"local/man> 값이 됩니다."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:83
@@ -3188,13 +3174,6 @@ msgstr "다중 B<SECTION> 지시자를 지정했다면, 섹션 목록을 합칩�
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:209
-#, fuzzy
-#| msgid ""
-#| "If a particular extension is not in this list (say, 1mh) it will be "
-#| "displayed with the rest of the section it belongs to.  The effect of this "
-#| "is that you only need to explicitly list extensions if you want to force "
-#| "a particular order.  Sections with extensions should usually be adjacent "
-#| "to their main section (e.g. \"1 1mh 8 ...\")."
 msgid ""
 "If a particular extension is not in this list (say, 1mh) it will be "
 "displayed with the rest of the section it belongs to.  The effect of this is "
@@ -3204,8 +3183,8 @@ msgid ""
 msgstr ""
 "각 확장이 이 목록(1mh라 합니다)에 없으면 목록에 속한 섹션의 나머지를 나타냅니"
 "다.  이 결과에 대해 제각각의 순서를 강제하고 싶다면 확장자 목록을 분명하게 지"
-"정하는 것 뿐입니다.  확장자가 붙은 섹션은 주 섹션에 인접해야 합니다(예: \"1 "
-"1mh 8 ...\")."
+"정하는 것 뿐입니다.  확장자가 붙은 섹션은 주 섹션에 인접해야 합니다(예:\\& "
+"\"1 1mh 8 ...\")."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:212
@@ -3301,7 +3280,7 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man8/accessdb.man8:29
 msgid "Supplying an argument to accessdb will override this default."
-msgstr "accessdb에 인자를 지정하면 기본값 대신 활용합니다."
+msgstr "accessdb에 지정한 인자는 기본값보다 우선합니다."
 
 #. type: Plain text
 #: ../../man/man8/catman.man8:15
