@@ -1,13 +1,14 @@
 # Ukrainian translation for man-db-manpages.
 # This file is distributed under the same license as the man-db package.
 #
-# Volodymyr Lisivka <vlisivka@gmail.com>, 2025
+# Volodymyr Lisivka <vlisivka@gmail.com>, 2025.
+# Yuri Chornoivan <yurchor@ukr.net>, 2025.
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages-2.12.1-pre1\n"
+"Project-Id-Version: man-db-manpages-2.13.1-pre1\n"
 "POT-Creation-Date: 2025-04-21 18:50+0100\n"
-"PO-Revision-Date: 2025-01-23 14:42+0200\n"
-"Last-Translator: Volodymyr Lisivka <vlisivka@gmail.com>\n"
+"PO-Revision-Date: 2025-04-22 20:25+0300\n"
+"Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
 "MIME-Version: 1.0\n"
@@ -16,6 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Lokalize 23.04.3\n"
 
 #. type: TH
 #: ../../man/man1/apropos.man1:12 ../../man/man1/lexgrog.man1:44
@@ -1093,10 +1095,9 @@ msgstr ""
 
 #. type: TP
 #: ../../man/man1/man.man1:202
-#, fuzzy, no-wrap
-#| msgid "B<%man% '>I<man>(I<7>)'"
+#, no-wrap
 msgid "B<%man% '>I<man>(I<7>)B<'>"
-msgstr "B<%man% '>I<man>(I<7>)'"
+msgstr "B<%man% '>I<man>(I<7>)B<'>"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:214
@@ -3068,19 +3069,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:73
-#, fuzzy
-#| msgid ""
-#| "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
-#| "variable is set, then that should consist of a sequence of operating "
-#| "system names separated by commas or colons.  This acts as a template, "
-#| "expanding the search path once more to allow access to other operating "
-#| "systems' manual pages: for each system name, man-db looks for that name "
-#| "as a subdirectory of each entry in the search path, and adds it to the "
-#| "final search path if it exists.  A system name of B<man> inserts the "
-#| "normal search path without subdirectories.  For example, if the search "
-#| "path would otherwise have been I</usr/share/man:/usr/local/man>, and "
-#| "$B<SYSTEM> is set to I<newOS:man>, then the final search path will be I</"
-#| "usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/local/man>."
 msgid ""
 "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
 "variable is set, then that should consist of a sequence of operating system "
@@ -3103,8 +3091,8 @@ msgstr ""
 "пошуку, якщо він існує. Назва системного B<man> вставляє звичайний шлях "
 "пошуку без підкаталогів. Наприклад, якщо шлях пошуку був би I</usr/share/"
 "man:/usr/local/man>, а $B<SYSTEM> встановлено на I<newOS:man>, то остаточний "
-"шлях пошуку буде I</usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/"
-"usr/local/man>."
+"шлях пошуку буде I</usr/share/man/newOS:\\:/usr/share/man:\\:/usr/local/man/"
+"newOS:\\:/usr/local/man>."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:83
@@ -3324,13 +3312,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:209
-#, fuzzy
-#| msgid ""
-#| "If a particular extension is not in this list (say, 1mh) it will be "
-#| "displayed with the rest of the section it belongs to.  The effect of this "
-#| "is that you only need to explicitly list extensions if you want to force "
-#| "a particular order.  Sections with extensions should usually be adjacent "
-#| "to their main section (e.g. \"1 1mh 8 ...\")."
 msgid ""
 "If a particular extension is not in this list (say, 1mh) it will be "
 "displayed with the rest of the section it belongs to.  The effect of this is "
@@ -3815,7 +3796,7 @@ msgstr ""
 #: ../../man/man8/mandb.man8:169
 #, no-wrap
 msgid "B<E<lt>filenameE<gt>: bad symlink or ROFF `.so' request>"
-msgstr "B<E<lt>filenameE<gt>: погане символічне посилання або неправильний запит ROFF «.so»>"
+msgstr "B<E<lt>filenameE<gt>: помилкове символічне посилання або неправильний запит ROFF «.so»>"
 
 #. type: Plain text
 #: ../../man/man8/mandb.man8:173
