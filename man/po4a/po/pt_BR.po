@@ -1,12 +1,13 @@
 # Brazilian Portuguese translations for man-db-manpages
-# Copyright (C) 2019 Free Software Foundation, Inc.
+# Copyright (C) 2025 Free Software Foundation, Inc.
 # This file is distributed under the same license as the man-db package.
-# Rafael Fontenelle <rafaelff@gnome.org>, 2017-2019.
+# Rafael Fontenelle <rafaelff@gnome.org>, 2017-2025.
+#
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages 2.9.0-pre1\n"
+"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
 "POT-Creation-Date: 2025-04-21 18:50+0100\n"
-"PO-Revision-Date: 2019-10-01 14:35-0200\n"
+"PO-Revision-Date: 2025-04-23 15:19-0300\n"
 "Last-Translator: Rafael Fontenelle <rafaelff@gnome.org>\n"
 "Language-Team: Brazilian Portuguese <ldpbr-"
 "translation@lists.sourceforge.net>\n"
@@ -15,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Virtaal 1.0.0-beta1\n"
+"X-Generator: Gtranslator 48.0\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 
 #. type: TH
@@ -242,18 +243,13 @@ msgstr "B<-m> I<sistema>\\|[\\|,.\\|.\\|.\\|]\\|, B<--systems=>I<sistema>\\|[\\|
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:126
-#, fuzzy
-#| msgid ""
-#| "If this system has access to other operating system's manual page "
-#| "descriptions, they can be searched using this option.  To search NewOS's "
-#| "manual page descriptions, use the option B<-m> B<NewOS>."
 msgid ""
 "If this system has access to other operating systems' manual page "
 "descriptions, they can be searched using this option.  To search NewOS's "
 "manual page descriptions, use the option B<-m> B<NewOS>."
 msgstr ""
-"Se sistema atual possuir acesso às descrições de páginas de manual do outro "
-"sistema operacional, é possível pesquisar nelas usando essa opção. Para "
+"Se sistema atual possuir acesso às descrições de páginas de manual de outros "
+"sistemas operacionais, é possível pesquisar nelas usando essa opção. Para "
 "pesquisar nas descrições de página de manual do NewOS, use a opção B<-m> "
 "B<NewOS>."
 
@@ -333,14 +329,12 @@ msgstr "B<-C\\ >I<arquivo>,\\ B<--config-file=>I<arquivo>"
 #: ../../man/man1/apropos.man1:173 ../../man/man1/man.man1:417
 #: ../../man/man1/manpath.man1:78 ../../man/man1/whatis.man1:177
 #: ../../man/man8/catman.man8:68 ../../man/man8/mandb.man8:129
-#, fuzzy
-#| msgid ""
-#| "Use this user configuration file rather than the default of I<~/.manpath>."
 msgid ""
 "Use this user configuration file rather than the default of I<\\"
 "(ti/.manpath>."
 msgstr ""
-"Usa esse arquivo de configuração de usuário em vez do padrão I<~/.manpath>."
+"Usa esse arquivo de configuração de usuário em vez do padrão I<\\"
+"(ti/.manpath>."
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:176 ../../man/man1/lexgrog.man1:124
@@ -437,6 +431,8 @@ msgid ""
 "See the B<SEARCH PATH> section of B<manpath>(5)  for the default behaviour "
 "and details of how this environment variable is handled."
 msgstr ""
+"Veja a seção B<CAMINHO DE PESQUISA> de B<manpath>(5) para o comportamento "
+"padrão e detalhes de como essa variável de ambiente é manipulada."
 
 #. type: Plain text
 #: ../../man/man1/apropos.man1:229 ../../man/man1/whatis.man1:233
@@ -687,16 +683,13 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:174
-#, fuzzy, no-wrap
-#| msgid ""
-#| "CW<\\&.SH NAME\n"
-#| "foo \\e- program to do something>\n"
+#, no-wrap
 msgid ""
 "\\&.SH NAME\n"
 "foo \\e- program to do something\n"
 msgstr ""
-"CW<\\&.SH NAME\n"
-"foo \\e- programa para fazer alguma coisa>\n"
+"\\&.SH NAME\n"
+"foo \\e- programa para fazer alguma coisa\n"
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:181
@@ -728,35 +721,26 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:198
-#, fuzzy, no-wrap
-#| msgid ""
-#| "CW<\\&.SH NAME\n"
-#| "foo, bar \\e- programs to do something\n"
-#| "\\&.br\n"
-#| "baz \\e- program to do nothing>\n"
+#, no-wrap
 msgid ""
 "\\&.SH NAME\n"
 "foo, bar \\e- programs to do something\n"
 "\\&.br\n"
 "baz \\e- program to do nothing\n"
 msgstr ""
-"CW<\\&.SH NAME\n"
+"\\&.SH NAME\n"
 "foo, bar \\e- programas para fazer alguma coisa\n"
 "\\&.br\n"
-"baz \\e- programas para fazer nada>\n"
+"baz \\e- programas para fazer nada\n"
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:203
-#, fuzzy
-#| msgid ""
-#| "(A macro which starts a new paragraph, like CW<.PP>, may be used instead "
-#| "of the break macro CW<.br>.)"
 msgid ""
 "(A macro which starts a new paragraph, like B<.PP>, may be used instead of "
 "the break macro B<.br>.)"
 msgstr ""
-"(Uma macro que se inicia com um novo parágrafo, como a CW<.PP>, pode ser "
-"usada em vez da macro de quebra de linha CW<.br>.)"
+"(Uma macro que se inicia com um novo parágrafo, como a B<.PP>, pode ser "
+"usada em vez da macro de quebra de linha B<.br>.)"
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:209
@@ -769,19 +753,15 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:215
-#, fuzzy, no-wrap
-#| msgid ""
-#| "CW<\\&.Sh NAME\n"
-#| "\\&.Nm foo\n"
-#| "\\&.Nd program to do something>\n"
+#, no-wrap
 msgid ""
 "\\&.Sh NAME\n"
 "\\&.Nm foo\n"
 "\\&.Nd program to do something\n"
 msgstr ""
-"CW<\\&.Sh NAME\n"
+"\\&.Sh NAME\n"
 "\\&.Nm foo\n"
-"\\&.Nd programa para fazer alguma coisa>\n"
+"\\&.Nd programa para fazer alguma coisa\n"
 
 #. type: Plain text
 #: ../../man/man1/lexgrog.man1:226
@@ -956,16 +936,13 @@ msgstr "Jogos"
 
 #. type: tbl table
 #: ../../man/man1/man.man1:117
-#, fuzzy, no-wrap
-#| msgid ""
-#| "Miscellaneous (including macro packages and conventions),\n"
-#| "e.g.\\& B<man>(7), B<groff>(7)"
+#, no-wrap
 msgid ""
 "Miscellaneous (including macro packages and conventions),\n"
 "e.g.\\& B<man>(7), B<groff>(7), B<man-pages>(7)"
 msgstr ""
 "Miscelânea (incluindo convenções e pacotes macro),\n"
-"(ex.: \\& B<man>(7), B<groff>(7))"
+"(ex.: \\& B<man>(7), B<groff>(7), B<man-pages>(7))"
 
 #. type: tbl table
 #: ../../man/man1/man.man1:120
@@ -986,13 +963,6 @@ msgstr "Uma I<página> de manual consiste em várias seções."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:149
-#, fuzzy
-#| msgid ""
-#| "Conventional section names include B<NAME>, B<SYNOPSIS>, "
-#| "B<CONFIGURATION>, B<DESCRIPTION>, B<OPTIONS>, B<EXIT\\ STATUS>, "
-#| "B<RETURN\\ VALUE>, B<ERRORS>, B<ENVIRONMENT>, B<FILES>, B<VERSIONS>, "
-#| "B<CONFORMING\\ TO>, B<NOTES>, B<BUGS>, B<EXAMPLE>, B<AUTHORS>, and "
-#| "B<SEE\\ ALSO>."
 msgid ""
 "Conventional section names include B<NAME>, B<SYNOPSIS>, B<CONFIGURATION>, "
 "B<DESCRIPTION>, B<OPTIONS>, B<EXIT\\ STATUS>, B<RETURN\\ VALUE>, B<ERRORS>, "
@@ -1001,8 +971,8 @@ msgid ""
 msgstr ""
 "Nomes de seção convencional incluem B<NAME>, B<SYNOPSIS>, B<CONFIGURATION>, "
 "B<DESCRIPTION>, B<OPTIONS>, B<EXIT\\ STATUS>, B<RETURN\\ VALUE>, B<ERRORS>, "
-"B<ENVIRONMENT>, B<FILES>, B<VERSIONS>, B<CONFORMING\\ TO>, B<NOTES>, "
-"B<BUGS>, B<EXAMPLE>, B<AUTHORS> e B<SEE\\ ALSO>."
+"B<ENVIRONMENT>, B<FILES>, B<VERSIONS>, B<STANDARDS>, B<NOTES>, B<BUGS>, "
+"B<EXAMPLE>, B<AUTHORS> e B<SEE\\ ALSO>."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:153
@@ -1136,10 +1106,9 @@ msgstr ""
 
 #. type: TP
 #: ../../man/man1/man.man1:202
-#, fuzzy, no-wrap
-#| msgid "B<%man% '>I<man>(I<7>)'"
+#, no-wrap
 msgid "B<%man% '>I<man>(I<7>)B<'>"
-msgstr "B<%man% '>I<man>(I<7>)'"
+msgstr "B<%man% '>I<man>(I<7>)B<'>"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:214
@@ -1495,13 +1464,6 @@ msgstr "B<--warnings>[=I<avisos\\/>]"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:448
-#, fuzzy
-#| msgid ""
-#| "Enable warnings from I<groff>.  This may be used to perform sanity checks "
-#| "on the source text of manual pages.  I<warnings> is a comma-separated "
-#| "list of warning names; if it is not supplied, the default is \"mac\".  "
-#| "See the \\(lqWarnings\\(rq node in B<info groff> for a list of available "
-#| "warning names."
 msgid ""
 "Enable warnings from I<groff>.  This may be used to perform sanity checks on "
 "the source text of manual pages.  I<warnings> is a comma-separated list of "
@@ -1514,8 +1476,10 @@ msgstr ""
 "Habilita avisos do I<groff>. Isso pode ser usado para realizar verificações "
 "de sanidade no texto fonte de páginas de manual. I<avisos> é uma lista "
 "separada por vírgulas de nomes de avisos; se ela não for fornecida, o padrão "
-"é \"mac\". Veja o nó \\(lqWarnings\\(rq em B<info groff> para uma lista de "
-"nomes de avisos disponíveis."
+"é \"mac\". Para desabilitar um aviso I<groff>, prefixe-o com \"!\": por "
+"exemplo, B<--warnings=mac,!break> habilita avisos na categoria \"mac\" e "
+"desabilita avisos na categoria \"break\". Veja o nó \\(lqWarnings\\(rq em "
+"B<info groff> para uma lista de nomes de avisos disponíveis."
 
 #. type: SS
 #: ../../man/man1/man.man1:448
@@ -1525,31 +1489,23 @@ msgstr "Modos principais de operação"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:457
-#, fuzzy
-#| msgid ""
-#| "Equivalent to B<%whatis%>.  Display a short description from the manual "
-#| "page, if available.  See B<%whatis%>(1)  for details."
 msgid ""
 "Approximately equivalent to B<%whatis%>.  Display a short description from "
 "the manual page, if available.  See B<%whatis%>(1)  for details."
 msgstr ""
-"Equivalente a B<%whatis%>. Exibe uma descrição curta da página de manual, se "
-"disponível. Veja B<%whatis%>(1) para detalhes."
+"Aproximadamente equivalente a B<%whatis%>. Exibe uma descrição curta da "
+"página de manual, se disponível. Veja B<%whatis%>(1) para detalhes."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:466
-#, fuzzy
-#| msgid ""
-#| "Equivalent to B<%apropos%>.  Search the short manual page descriptions "
-#| "for keywords and display any matches.  See B<%apropos%>(1)  for details."
 msgid ""
 "Approximately equivalent to B<%apropos%>.  Search the short manual page "
 "descriptions for keywords and display any matches.  See B<%apropos%>(1)  for "
 "details."
 msgstr ""
-"Equivalente a B<%apropos%>. Pesquisa as descrições curtas de página de "
-"manual para palavras-chave e exibe quaisquer correspondências. Veja "
-"B<%apropos%>(1) para detalhes."
+"Aproximadamente equivalente a B<%apropos%>. Pesquisa as descrições curtas de "
+"página de manual para palavras-chave e exibe quaisquer correspondências. "
+"Veja B<%apropos%>(1) para detalhes."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:476
@@ -1568,12 +1524,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/man.man1:483
-#, fuzzy
-#| msgid ""
-#| "Note that this searches the I<sources> of the manual pages, not the "
-#| "rendered text, and so may include false positives due to things like "
-#| "comments in source files.  Searching the rendered text would be much "
-#| "slower."
 msgid ""
 "Note that this searches the I<sources> of the manual pages, not the rendered "
 "text, and so may include false positives due to things like comments in "
@@ -1582,24 +1532,15 @@ msgid ""
 msgstr ""
 "Note que isso pesquisa os I<fontes> das páginas de manual, não o texto "
 "renderizado e, portanto, pode incluir falso positivos em razão de coisas "
-"como comentários nos arquivos-fontes. Pesquisar o texto renderizado seria "
-"ainda mais lento."
+"como comentários nos arquivos-fontes ou falsos negativos devido a coisas "
+"como hifens sendo escritos como \"\\e-\" em arquivos-fonte. Pesquisar o "
+"texto renderizado seria ainda mais lento."
 
 #.  Compressed nroff source files with a supported compression
 #.  extension will be decompressed by man prior to being displaying via the
 #.  usual filters.
 #. type: Plain text
 #: ../../man/man1/man.man1:495
-#, fuzzy
-#| msgid ""
-#| "Activate \"local\" mode.  Format and display local manual files instead "
-#| "of searching through the system's manual collection.  Each manual page "
-#| "argument will be interpreted as an nroff source file in the correct "
-#| "format.  No cat file is produced.  If '-' is listed as one of the "
-#| "arguments, input will be taken from stdin.  When this option is not used, "
-#| "and man fails to find the page required, before displaying the error "
-#| "message, it attempts to act as if this option was supplied, using the "
-#| "name as a filename and looking for an exact match."
 msgid ""
 "Activate \"local\" mode.  Format and display local manual files instead of "
 "searching through the system's manual collection.  Each manual page argument "
@@ -1611,11 +1552,7 @@ msgstr ""
 "pesquisar na coleção de manuais do sistema. Cada argumento de página de "
 "manual será interpretado como um arquivo-fonte nroff no formato correto. "
 "Nenhum arquivo cat é produzido. Se \"-\" é listado como um dos argumentos, a "
-"entrada será obtida de stdin (entrada padrão). Quando essa opção não é "
-"usada, e o man falha em localizar a página solicitada, antes de exibir a "
-"mensagem de erro, ele tenta agir como se essa opção tivesse sido fornecida, "
-"usando o nome como um nome de arquivo e procurando por uma correspondência "
-"exata."
+"entrada será obtida de stdin (entrada padrão)."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:501
@@ -1625,6 +1562,10 @@ msgid ""
 "contains a \"/\" character, since that is a good indication that the "
 "argument refers to a path on the file system."
 msgstr ""
+"Se esta opção não for usada, B<%man%> também retornará à interpretação dos "
+"argumentos da página de manual como nomes de arquivos locais se o argumento "
+"contiver um caractere \"/\", pois isso é uma boa indicação de que o "
+"argumento se refere a um caminho no sistema de arquivos."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:509
@@ -1715,20 +1656,15 @@ msgstr "Localizando as páginas de manual"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:580
-#, fuzzy
-#| msgid ""
-#| "If this system has access to other operating system's manual pages, they "
-#| "can be accessed using this option.  To search for a manual page from "
-#| "NewOS's manual page collection, use the option B<-m> B<NewOS>."
 msgid ""
 "If this system has access to other operating systems' manual pages, they can "
 "be accessed using this option.  To search for a manual page from NewOS's "
 "manual page collection, use the option B<-m> B<NewOS>."
 msgstr ""
-"Se esse sistema possui acesso às páginas de manual de outro sistema "
-"operacional, é possível acessá-las usando essa opção. Para pesquisar por uma "
-"página de manual da coleção de páginas de manual do NewOS, use a opção B<-m> "
-"B<NewOS>."
+"Se esse sistema possui acesso às páginas de manual de outros sistemas "
+"operacionais, é possível acessá-las usando essa opção. Para pesquisar por "
+"uma página de manual da coleção de páginas de manual do NewOS, use a opção "
+"B<-m> B<NewOS>."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:591
@@ -1983,7 +1919,7 @@ msgstr ""
 #. type: Plain text
 #: ../../man/man1/man.man1:782
 msgid "B< Manual page>I< name>B<(>I<sec>B<) line>I< x>"
-msgstr "B< Manual pagel>I< nome>B<(>I<seção>B<) line>I< x>"
+msgstr "B< Manual page>I< nome>B<(>I<seção>B<) line>I< x>"
 
 #. The default options are
 #. .BR \-six8 .
@@ -2259,22 +2195,16 @@ msgstr "B<-T>[I<dispositivo\\/>], B<--troff-device>[=I<dispositivo\\/>]"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:998
-#, fuzzy
-#| msgid ""
-#| "This option is used to change B<groff> (or possibly B<troff's>)  output "
-#| "to be suitable for a device other than the default.  It implies B<-t>.  "
-#| "Examples (provided with Groff-1.17) include B<dvi>, B<latin1>, B<ps>, "
-#| "B<utf8>, B<X75> and B<X100>."
 msgid ""
 "This option is used to change B<groff> (or possibly B<troff's>)  output to "
 "be suitable for a device other than the default.  It implies B<-t>.  "
 "Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
 "B<utf8>, B<X75> and B<X100>."
 msgstr ""
-"Essa opção é usada para alterar a saída do B<groff> (ou, possivelmente, "
-"B<troff>) para ser adequado para um dispositivo diferente do padrão. Essa "
-"opção resulta em B<-t>. Exemplos (com Groff-1.17) incluem B<dvi>, B<latin1>, "
-"B<ps>, B<utf8>, B<X75> e B<X100>."
+"Essa opção é usada para alterar a saída do B<groff> (ou, possivelmente, do "
+"B<troff>) para ser adequada para um dispositivo diferente do padrão. Essa "
+"opção resulta em B<-t>. Exemplos (com groff 1.23.0) incluem B<dvi>, "
+"B<latin1>, B<pdf>, B<ps>, B<utf8>, B<X75> e B<X100>."
 
 #. type: TP
 #: ../../man/man1/man.man1:998
@@ -2377,6 +2307,8 @@ msgid ""
 "For example, B<MANROFFOPT=-P-i> tells the formatter to use italic text "
 "(which is only supported by some terminals) rather than underlined text."
 msgstr ""
+"Por exemplo, B<MANROFFOPT=-P-i> informa ao formatador para usar texto em "
+"itálico (que só é suportado por alguns terminais) em vez de texto sublinhado."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1108
@@ -2538,6 +2470,12 @@ msgid ""
 "unrelated to the content of the page being displayed, you can set "
 "$B<MAN_DISABLE_SECCOMP> to any non-empty value to disable the sandbox."
 msgstr ""
+"No Linux, B<%man%> normalmente confina subprocessos que manipulam dados não "
+"confiáveis ​​usando uma sandbox (isolamento) da B<seccomp>(2). Isso torna mais "
+"seguro executar código de análise complexo em páginas de manual arbitrárias. "
+"Se isso der errado por algum motivo não relacionado ao conteúdo da página "
+"exibida, você pode definir $B<MAN_DISABLE_SECCOMP> como qualquer valor não "
+"vazio para desabilitar o sandbox."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1259
@@ -2546,6 +2484,9 @@ msgid ""
 "B<%man%> will print debugging messages to standard error describing each "
 "subprocess it runs."
 msgstr ""
+"Se a variável de ambiente $B<PIPELINE_DEBUG> estiver definida como \"1\", "
+"então B<%man%> imprimirá mensagens de depuração para erro padrão descrevendo "
+"cada subprocesso executado."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1271
@@ -2576,12 +2517,12 @@ msgstr "Uma hierarquia global de páginas de manual."
 #: ../../man/man1/man.man1:1278
 #, no-wrap
 msgid "STANDARDS"
-msgstr ""
+msgstr "PADRÕES"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1280
 msgid "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
-msgstr ""
+msgstr "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1297
@@ -2874,18 +2815,13 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/manpath.man1:63
-#, fuzzy
-#| msgid ""
-#| "If this system has access to other operating system's manual hierarchies, "
-#| "this option can be used to include them in the output of B<%manpath%>.  "
-#| "To include NewOS's manual page hierarchies use the option B<-m> B<NewOS>."
 msgid ""
 "If this system has access to other operating systems' manual hierarchies, "
 "this option can be used to include them in the output of B<%manpath%>.  To "
 "include NewOS's manual page hierarchies use the option B<-m> B<NewOS>."
 msgstr ""
-"Se esse sistema possuir acesso às hierarquias de manual de outro sistema "
-"operacional, essa opção pode ser usada para incluí-las na saída de "
+"Se esse sistema tiver acesso às hierarquias de manual de outros sistemas "
+"operacionais, essa opção pode ser usada para incluí-las na saída de "
 "B<%manpath%>. Para incluir hierarquias de página de manual do NewOS, use a "
 "opção B<-m> B<NewOS>."
 
@@ -2909,6 +2845,8 @@ msgid ""
 "If $B<MANPATH> is set, B<%manpath%> displays its value rather than "
 "determining it on the fly."
 msgstr ""
+"Se $B<MANPATH> estiver definido, B<%manpath%> exibirá seu valor em vez de "
+"determiná-lo instantaneamente."
 
 #. type: Plain text
 #: ../../man/man1/whatis.man1:15
@@ -3005,19 +2943,14 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man1/whatis.man1:131
-#, fuzzy
-#| msgid ""
-#| "If this system has access to other operating system's manual page names, "
-#| "they can be accessed using this option.  To search NewOS's manual page "
-#| "names, use the option B<-m> B<NewOS>."
 msgid ""
 "If this system has access to other operating systems' manual page names, "
 "they can be accessed using this option.  To search NewOS's manual page "
 "names, use the option B<-m> B<NewOS>."
 msgstr ""
-"Se esse sistema possui acesso aos nomes de páginas de manual do outro "
-"sistema operacional, é possível acessá-las usando essa opção. Para pesquisar "
-"os nomes de página de manual do NewOS, use a opção B<-m> B<NewOS>."
+"Se esse sistema possui acesso aos nomes de páginas de manual de outros "
+"sistemas operacionais, é possível acessá-las usando essa opção. Para "
+"pesquisar os nomes de página de manual do NewOS, use a opção B<-m> B<NewOS>."
 
 #. type: Plain text
 #: ../../man/man1/whatis.man1:142
@@ -3132,7 +3065,7 @@ msgstr ""
 #: ../../man/man5/manpath.man5:26
 #, no-wrap
 msgid "SEARCH PATH"
-msgstr ""
+msgstr "CAMINHO DE PESQUISA"
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:35
@@ -3140,6 +3073,9 @@ msgid ""
 "By default, man-db examines the user's $B<PATH>.  For each I<path_element> "
 "found there, it adds I<manpath_element> to the search path."
 msgstr ""
+"Por padrão, o man-db examina o $B<PATH> do usuário. Para cada "
+"I<path_element> encontrado, ele adiciona I<manpath_element> ao caminho de "
+"pesquisa."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:47
@@ -3149,6 +3085,10 @@ msgid ""
 "man>, I<path_element/../share/man>, and I<path_element/share/man> that exist "
 "as directories to the search path."
 msgstr ""
+"Se não houver nenhuma linha B<MANPATH_MAP> no arquivo de configuração para "
+"um determinado I<path_element>, ele adicionará todos os I<path_element/../"
+"man>, I<path_element/man>, I<path_element/../share/man> e I<path_element/"
+"share/man> que existem como diretórios ao caminho de pesquisa."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:51
@@ -3156,6 +3096,8 @@ msgid ""
 "It then adds any B<MANDATORY_MANPATH> entries from the configuration file to "
 "the search path."
 msgstr ""
+"Em seguida, ele adiciona quaisquer entradas B<MANDATORY_MANPATH> do arquivo "
+"de configuração ao caminho de pesquisa."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:73
@@ -3172,6 +3114,18 @@ msgid ""
 "then the final search path will be I</usr/share/man/newOS:\\:/usr/share/man:"
 "\\:/usr/local/man/newOS:\\:/usr/local/man>."
 msgstr ""
+"Por fim, se a opção B<--systems> for usada ou a variável de ambiente "
+"$B<SYSTEM> for definida, isso deverá consistir em uma sequência de nomes de "
+"sistemas operacionais separados por vírgulas ou dois pontos. Isso funciona "
+"como um modelo, expandindo o caminho de pesquisa mais uma vez para permitir "
+"o acesso às páginas de manual de outros sistemas operacionais: para cada "
+"nome de sistema, man-db procura esse nome como um subdiretório de cada "
+"entrada no caminho de busca e o adiciona ao caminho de pesquisa final, se "
+"existir. Um nome de sistema B<man> insere o caminho de pesquisa normal sem "
+"subdiretórios. Por exemplo, se o caminho de pesquisa fosse I</usr/share/man:/"
+"usr/local/man> e $B<SYSTEM> estiver definido como I<newOS:man>, o caminho de "
+"busca final seria I</usr/share/man/newOS:\\:/usr/share/man:\\:/usr/local/man/"
+"newOS:\\:/usr/local/man>."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:83
@@ -3182,19 +3136,14 @@ msgid ""
 "names separated by colons.  It overrides the default search path described "
 "above."
 msgstr ""
+"A variável de ambiente $B<MANPATH> substitui os caminhos de pesquisa padrão "
+"das páginas de manual do man-db. A maioria dos usuários não precisa defini-"
+"la. Sua sintaxe é semelhante à da variável de ambiente $B<PATH>: consiste em "
+"uma sequência de nomes de diretórios separados por dois pontos. Ela "
+"substitui o caminho de pesquisa padrão descrito acima."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:96
-#, fuzzy
-#| msgid ""
-#| "If $B<MANPATH> is set, B<%manpath%> displays its value rather than "
-#| "determining it on the fly.  If $B<MANPATH> is prefixed by a colon, then "
-#| "the value of the variable is appended to the list determined from the "
-#| "content of the configuration files.  If the colon comes at the end of the "
-#| "value in the variable, then the determined list is appended to the "
-#| "content of the variable.  If the value of the variable contains a double "
-#| "colon (B<::>), then the determined list is inserted in the middle of the "
-#| "value, between the two colons."
 msgid ""
 "If the value of $B<MANPATH> starts with a colon, then the default search "
 "path is added at its start.  If the value of $B<MANPATH> ends with a colon, "
@@ -3205,7 +3154,7 @@ msgstr ""
 "Se $B<MANPATH> estiver definido, B<%manpath%> exibe seu valor em vez de "
 "determiná-lo dinamicamente. Se $B<MANPATH> for prefixado por um caractere de "
 "dois pontos, então o valor de variável é anexado à lista determinada a "
-"partir do conteúdo dos arquivos de configuração.  Se o caractere de dois "
+"partir do conteúdo dos arquivos de configuração. Se o caractere de dois "
 "pontos vem ao final do valor na variável, então a lista determinada é "
 "anexada ao conteúdo da variável. Se o valor da variável contiver dupla de "
 "caractere de dois pontos (B<::>), então a lista determinada é inserida no "
@@ -3401,13 +3350,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:209
-#, fuzzy
-#| msgid ""
-#| "If a particular extension is not in this list (say, 1mh) it will be "
-#| "displayed with the rest of the section it belongs to.  The effect of this "
-#| "is that you only need to explicitly list extensions if you want to force "
-#| "a particular order.  Sections with extensions should usually be adjacent "
-#| "to their main section (e.g. \"1 1mh 8 ...\")."
 msgid ""
 "If a particular extension is not in this list (say, 1mh) it will be "
 "displayed with the rest of the section it belongs to.  The effect of this is "
@@ -3419,7 +3361,7 @@ msgstr ""
 "será exibida com o resto da seção à qual ela pertence. O efeito disso é que "
 "você apenas precisa listar explicitamente extensões se você deseja forçar "
 "uma ordem em particular. As seções com extensões geralmente devem ser "
-"adjacente às suas seções principais (ex.: \"1 1mh 8 ...\")."
+"adjacente às suas seções principais (ex.\\&: \"1 1mh 8 ...\")."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:212
@@ -3464,12 +3406,6 @@ msgstr "B<CATWIDTH>I<\\ largura>"
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:235
-#, fuzzy
-#| msgid ""
-#| "If I<width> is non-zero, cat pages will always be formatted for a "
-#| "terminal of the given width, regardless of the width of the terminal "
-#| "actually being used.  This should generally be within the range set by "
-#| "B<MINCATWIDTH> and B<MAXCATWIDTH>."
 msgid ""
 "If I<width> is non-zero, cat pages will always be formatted for a terminal "
 "of the given width, regardless of the width of the terminal actually being "
@@ -3477,8 +3413,7 @@ msgid ""
 msgstr ""
 "Se I<largura> é diferente de zero, páginas cat sempre serão formatadas para "
 "um terminal da largura fornecida, independente da largura usada para o "
-"terminal. Isso geralmente deve estar dentro do intervalo definido por "
-"B<MINCATWIDTH> e B<MAXCATWIDTH>."
+"terminal. Isso substitui B<MINCATWIDTH> e B<MAXCATWIDTH>."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:240
@@ -3712,7 +3647,7 @@ msgstr "Sim"
 #: ../../man/man8/mandb.man8:61
 #, no-wrap
 msgid "I<index.bt>"
-msgstr "I<índice.bt>"
+msgstr "I<index.bt>"
 
 #. type: tbl table
 #: ../../man/man8/mandb.man8:62
@@ -3724,7 +3659,7 @@ msgstr "GNU gdbm"
 #: ../../man/man8/mandb.man8:62
 #, no-wrap
 msgid "I<index.db>"
-msgstr "I<índice.db>"
+msgstr "I<index.db>"
 
 #. type: tbl table
 #: ../../man/man8/mandb.man8:63
@@ -3742,7 +3677,7 @@ msgstr "Não"
 #: ../../man/man8/mandb.man8:63
 #, no-wrap
 msgid "I<index.(dir|pag)>"
-msgstr "I<índice.(dir|pag)>"
+msgstr "I<index.(dir|pag)>"
 
 #. type: Plain text
 #: ../../man/man8/mandb.man8:74
