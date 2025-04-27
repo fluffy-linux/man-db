@@ -9,13 +9,13 @@
 # Erik Pfannenstein <debianignatz@gmx.de>, 2010.
 # Martin Eberhard Schauer <Martin.E.Schauer@gmx.de>, 2010-2012.
 # Helge Kreutzmann <debian@helgefjell.de>, 2018.
-# Mario Blättermann <mario.blaettermann@gmail.com>, 2014, 2016, 2018-2024.
+# Mario Blättermann <mario.blaettermann@gmail.com>, 2014, 2016, 2018-2025.
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages 2.12.1-pre1\n"
+"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
 "POT-Creation-Date: 2025-04-21 18:50+0100\n"
-"PO-Revision-Date: 2024-03-28 20:47+0100\n"
+"PO-Revision-Date: 2025-04-24 21:04+0200\n"
 "Last-Translator: Mario Blättermann <mario.blaettermann@gmail.com>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
 "Language: de\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 24.02.1\n"
+"X-Generator: Lokalize 25.04.0\n"
 
 # #-#-#-#-#  apropos.1.po (man-db 2.5.7)  #-#-#-#-#
 # Alle Programme aus dem Paket man-db haben diese Beschreibung, die in der
@@ -1215,10 +1215,9 @@ msgstr ""
 
 #. type: TP
 #: ../../man/man1/man.man1:202
-#, fuzzy, no-wrap
-#| msgid "B<%man% '>I<man>(I<7>)'"
+#, no-wrap
 msgid "B<%man% '>I<man>(I<7>)B<'>"
-msgstr "B<%man% '>I<man>(I<7>)'"
+msgstr "B<%man% '>I<man>(I<7>)B<'>"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:214
@@ -3256,19 +3255,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:73
-#, fuzzy
-#| msgid ""
-#| "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
-#| "variable is set, then that should consist of a sequence of operating "
-#| "system names separated by commas or colons.  This acts as a template, "
-#| "expanding the search path once more to allow access to other operating "
-#| "systems' manual pages: for each system name, man-db looks for that name "
-#| "as a subdirectory of each entry in the search path, and adds it to the "
-#| "final search path if it exists.  A system name of B<man> inserts the "
-#| "normal search path without subdirectories.  For example, if the search "
-#| "path would otherwise have been I</usr/share/man:/usr/local/man>, and "
-#| "$B<SYSTEM> is set to I<newOS:man>, then the final search path will be I</"
-#| "usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/local/man>."
 msgid ""
 "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
 "variable is set, then that should consist of a sequence of operating system "
@@ -3290,8 +3276,8 @@ msgstr ""
 "db nach diesem Namen als Unterverzeichnis jedes der Einträge im Suchpfad und "
 "fügt, sofern er existiert, ihn zum finalen Suchpfad hinzu. Wenn der Suchpfad "
 "beispielsweise I</usr/share/man:/usr/local/man> wäre und $B<SYSTEM> auf "
-"I<newOS:man> gesetzt ist, wäre der finale Suchpfad I</usr/share/man/newOS:/"
-"usr/share/man:/usr/local/man/newOS:/usr/local/man>."
+"I<newOS:man> gesetzt ist, wäre der finale Suchpfad I</usr/share/man/newOS:"
+"\\:/usr/share/man:\\:/usr/local/man/newOS:\\:/usr/local/man>."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:83
@@ -3515,13 +3501,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:209
-#, fuzzy
-#| msgid ""
-#| "If a particular extension is not in this list (say, 1mh) it will be "
-#| "displayed with the rest of the section it belongs to.  The effect of this "
-#| "is that you only need to explicitly list extensions if you want to force "
-#| "a particular order.  Sections with extensions should usually be adjacent "
-#| "to their main section (e.g. \"1 1mh 8 ...\")."
 msgid ""
 "If a particular extension is not in this list (say, 1mh) it will be "
 "displayed with the rest of the section it belongs to.  The effect of this is "
@@ -3534,7 +3513,7 @@ msgstr ""
 "Abschnitts angezeigt. Der Effekt davon ist: Nur, wenn Sie eine bestimmte "
 "Reihenfolge erzwingen wollen, müssen Sie explizit eine Liste von "
 "Erweiterungen angeben. Abschnitte mit Erweiterungen sollten in der Regel den "
-"Hauptabschnitten benachbart sein (z.B. »1 1mh 8 ... «)."
+"Hauptabschnitten benachbart sein (z.B.\\& »1 1mh 8 ... «)."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:212
