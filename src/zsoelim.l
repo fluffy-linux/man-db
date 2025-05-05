@@ -38,8 +38,7 @@
  * GNU General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License
- * along with man-db; if not, write to the Free Software Foundation,
- * Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
+ * along with man-db.  If not, see <https://www.gnu.org/licenses/>.
  *
  * Added functionality over gsoelim to allow for compressed .so includes.
  * This is required as the first *roff preprocessor in order to deal with

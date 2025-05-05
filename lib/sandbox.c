@@ -16,8 +16,7 @@
  * GNU General Public License for more details.
  *
  * You should have received a copy of the GNU General Public License
- * along with man-db; if not, write to the Free Software Foundation,
- * Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
+ * along with man-db.  If not, see <https://www.gnu.org/licenses/>.
  *
  * Some of the syscall lists in this file come from systemd, whose
  * copyright/licensing statement is as follows.  Per LGPLv2.1 s. 3, I have

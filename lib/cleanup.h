@@ -15,8 +15,7 @@
  *
  * You should have received a copy of the GNU Library General Public
  * License along with this library; see the file docs/COPYING.LIB.  If not,
- * write to the Free Software Foundation, Inc., 51 Franklin St, Fifth
- * Floor, Boston, MA  02110-1301  USA.
+ * see <https://www.gnu.org/licenses/>.
  */
 
 #ifndef _CLEANUP_H
