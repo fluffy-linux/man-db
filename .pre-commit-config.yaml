@@ -2,7 +2,7 @@
 # See https://pre-commit.com/hooks.html for more hooks
 repos:
 -   repo: https://github.com/pre-commit/pre-commit-hooks
-    rev: v4.6.0
+    rev: v5.0.0
     hooks:
     -   id: check-added-large-files
     -   id: check-yaml
@@ -13,7 +13,7 @@ repos:
         exclude: ^(ChangeLog-2013|patches/.*)$
         args: [--chars, " \t\n\r\v"]
 -   repo: https://github.com/pre-commit/mirrors-clang-format
-    rev: v18.1.8
+    rev: v20.1.4
     hooks:
     -   id: clang-format
         exclude: ^lib/mp\.h$
@@ -23,7 +23,7 @@ repos:
     -   id: shellcheck
         exclude: ^bootstrap$
 -   repo: https://github.com/scop/pre-commit-perlcritic
-    rev: v1.152-1
+    rev: v1.156-1
     hooks:
     -   id: perlcritic
         args: [--stern]

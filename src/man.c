@@ -1749,7 +1749,7 @@ static int commit_tmp_cat (const char *cat_file, const char *tmp_cat,
 	int status = 0;
 
 #ifdef MAN_OWNER
-	if (!delete &&global_manpath && euid == 0) {
+	if (!delete && global_manpath && euid == 0) {
 		if (debug_level) {
 			debug ("fixing temporary cat's ownership\n");
 			status = 0;
@@ -1764,7 +1764,7 @@ static int commit_tmp_cat (const char *cat_file, const char *tmp_cat,
 	}
 #endif /* MAN_OWNER */
 
-	if (!delete &&!status) {
+	if (!delete && !status) {
 		if (debug_level) {
 			debug ("fixing temporary cat's mode\n");
 			status = 0;
@@ -1776,7 +1776,7 @@ static int commit_tmp_cat (const char *cat_file, const char *tmp_cat,
 		}
 	}
 
-	if (!delete &&!status) {
+	if (!delete && !status) {
 		if (debug_level) {
 			debug ("renaming temporary cat to %s\n", cat_file);
 			status = 0;
@@ -1788,7 +1788,7 @@ static int commit_tmp_cat (const char *cat_file, const char *tmp_cat,
 		}
 	}
 
-	if (!delete &&!status) {
+	if (!delete && !status) {
 		if (debug_level) {
 			debug ("setting modtime on cat file %s\n", cat_file);
 			status = 0;

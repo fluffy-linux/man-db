@@ -275,7 +275,7 @@ static int parse_for_sec (MYDBM_FILE dbf, const char *manpath,
 				fatal (0, _ ("NULL content for key: %s"),
 				       MYDBM_DPTR (key));
 
-				/* ignore overflow entries */
+			/* ignore overflow entries */
 #pragma GCC diagnostic push
 #if GNUC_PREREQ(10, 0)
 #  pragma GCC diagnostic ignored "-Wanalyzer-use-after-free"
