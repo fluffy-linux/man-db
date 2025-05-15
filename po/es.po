@@ -4,12 +4,13 @@
 # César Ballardini <cballard@santafe.com.ar>, 1998.
 # David Martínez <ender@adi.uam.es>
 # Antonio Ceballos Roa <aceballos@gmail.com>, 2019
+# Cristian Othón Martínez Vera <cfuga@cfuga.mx>, 2025
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db 2.12.0-pre1\n"
+"Project-Id-Version: man-db 2.13.1-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2025-05-02 13:43+0100\n"
-"PO-Revision-Date: 2024-06-06 17:06-0600\n"
+"POT-Creation-Date: 2025-04-21 18:12+0000\n"
+"PO-Revision-Date: 2025-05-14 14:12-0600\n"
 "Last-Translator: Cristian Othón Martínez Vera <cfuga@cfuga.mx>\n"
 "Language-Team: Spanish <es@tp.org.es>\n"
 "Language: es\n"
@@ -622,7 +623,7 @@ msgstr "falló la orden mandb con estado de salida %d"
 #: src/man.c:3680
 #, c-format
 msgid "internal error: candidate type %d out of range"
-msgstr "error interno: tipo candidato %d fuera de rango"
+msgstr "error interno: tipo candidato %d fuera de intervalo"
 
 #: src/man.c:4284
 msgid " Manual page "
