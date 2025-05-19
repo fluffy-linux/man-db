@@ -1,13 +1,13 @@
 # Serbian translation for man-db manual pages
 # Copyright ©2016 Colin Watson (msgids)
 # This file is distributed under the same license as the man-db package.
-# Мирослав Николић <miroslavnikolic@rocketmail.com>, 2014–2023.
+# Мирослав Николић <miroslavnikolic@rocketmail.com>, 2014–2025.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages 2.12.1-pre1\n"
+"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
 "POT-Creation-Date: 2025-04-21 18:50+0100\n"
-"PO-Revision-Date: 2024-12-17 22:45+0100\n"
+"PO-Revision-Date: 2025-05-18 08:19+0200\n"
 "Last-Translator: Мирослав Николић <miroslavnikolic@rocketmail.com>\n"
 "Language-Team: Serbian <(nothing)>\n"
 "Language: sr\n"
@@ -1090,10 +1090,9 @@ msgstr ""
 
 #. type: TP
 #: ../../man/man1/man.man1:202
-#, fuzzy, no-wrap
-#| msgid "B<%man% '>I<man>(I<7>)'"
+#, no-wrap
 msgid "B<%man% '>I<man>(I<7>)B<'>"
-msgstr "B<%man% '>I<ман>(I<7>)'"
+msgstr "B<%man% '>I<man>(I<7>)B<'>"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:214
@@ -1129,7 +1128,7 @@ msgstr ""
 #: ../../man/man1/man.man1:220
 #, no-wrap
 msgid "B<%man% -t >I<bash >|I< lpr -Pps>"
-msgstr "B<%man% -t >I<баш >|I< lpr -Pps>"
+msgstr "B<%man% -t >I<bash >|I< lpr -Pps>"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:237
@@ -3041,19 +3040,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:73
-#, fuzzy
-#| msgid ""
-#| "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
-#| "variable is set, then that should consist of a sequence of operating "
-#| "system names separated by commas or colons.  This acts as a template, "
-#| "expanding the search path once more to allow access to other operating "
-#| "systems' manual pages: for each system name, man-db looks for that name "
-#| "as a subdirectory of each entry in the search path, and adds it to the "
-#| "final search path if it exists.  A system name of B<man> inserts the "
-#| "normal search path without subdirectories.  For example, if the search "
-#| "path would otherwise have been I</usr/share/man:/usr/local/man>, and "
-#| "$B<SYSTEM> is set to I<newOS:man>, then the final search path will be I</"
-#| "usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/local/man>."
 msgid ""
 "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
 "variable is set, then that should consist of a sequence of operating system "
@@ -3077,7 +3063,7 @@ msgstr ""
 "нормалну путању претраге без поддиректоријума. На пример, ако би путања "
 "претраге иначе била I</usr/share/man:/usr/local/man>, а $B<SYSTEM> је "
 "постављен на I<newOS:man>, тада ће крајња путања претраге бити I</usr/share/"
-"man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/local/man>."
+"man/newOS:\\:/usr/share/man:\\:/usr/local/man/newOS:\\:/usr/local/man>."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:83
@@ -3295,13 +3281,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:209
-#, fuzzy
-#| msgid ""
-#| "If a particular extension is not in this list (say, 1mh) it will be "
-#| "displayed with the rest of the section it belongs to.  The effect of this "
-#| "is that you only need to explicitly list extensions if you want to force "
-#| "a particular order.  Sections with extensions should usually be adjacent "
-#| "to their main section (e.g. \"1 1mh 8 ...\")."
 msgid ""
 "If a particular extension is not in this list (say, 1mh) it will be "
 "displayed with the rest of the section it belongs to.  The effect of this is "
@@ -3312,8 +3291,8 @@ msgstr ""
 "Ако нарочито проширење није на списку (рецимо, 1mh) биће приказано са "
 "остатком одељка коме припада.  Ово доводи до тога да једино морате изричито "
 "да излистате проширења ако желите да приморате нарочити редослед.  Одељци са "
-"проширењима обично би требали бити близу њихових главних одељака (тј. „1 1mh "
-"8 ...“)."
+"проширењима обично би требали бити близу њихових главних одељака (тј.\\& „1 "
+"1mh 8 ...“)."
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:212
