@@ -1,5 +1,5 @@
 default:
-  image: debian:unstable
+  image: debian:testing
 
 variables:
   GIT_DEPTH: 0
