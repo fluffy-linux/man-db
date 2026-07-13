@@ -2,13 +2,13 @@
 # Copyright (C) 2013 Free Software Foundation, Inc.
 # This file is distributed under the same license as the man-db package.
 # Wylmer Wang <wantinghard@gmail.com>, 2013.
-# Boyuan Yang <073plan@gmail.com>, 2017, 2020, 2022, 2023.
+# Boyuan Yang <073plan@gmail.com>, 2017, 2020, 2022, 2023, 2026.
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages-2.12.0-pre2\n"
+"Project-Id-Version: man-db-manpages-2.13.1-pre1\n"
 "POT-Creation-Date: 2025-04-21 18:50+0100\n"
-"PO-Revision-Date: 2023-08-07 10:37-0400\n"
+"PO-Revision-Date: 2026-07-12 16:03-0400\n"
 "Last-Translator: Boyuan Yang <073plan@gmail.com>\n"
 "Language-Team: Chinese (simplified) <i18n-zh@googlegroups.com>\n"
 "Language: zh_CN\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.2.2\n"
+"X-Generator: Poedit 3.9\n"
 
 #. type: TH
 #: ../../man/man1/apropos.man1:12 ../../man/man1/lexgrog.man1:44
@@ -1025,10 +1025,9 @@ msgstr ""
 
 #. type: TP
 #: ../../man/man1/man.man1:202
-#, fuzzy, no-wrap
-#| msgid "B<%man% '>I<man>(I<7>)'"
+#, no-wrap
 msgid "B<%man% '>I<man>(I<7>)B<'>"
-msgstr "B<%man% '>I<man>(I<7>)'"
+msgstr "B<%man% '>I<man>(I<7>)B<'>"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:214
@@ -2004,12 +2003,6 @@ msgstr "B<-T>[I<设备\\/>], B<--troff-device>[=I<设备\\/>]"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:998
-#, fuzzy
-#| msgid ""
-#| "This option is used to change B<groff> (or possibly B<troff's>)  output "
-#| "to be suitable for a device other than the default.  It implies B<-t>.  "
-#| "Examples (provided with Groff-1.17) include B<dvi>, B<latin1>, B<ps>, "
-#| "B<utf8>, B<X75> and B<X100>."
 msgid ""
 "This option is used to change B<groff> (or possibly B<troff's>)  output to "
 "be suitable for a device other than the default.  It implies B<-t>.  "
@@ -2017,8 +2010,8 @@ msgid ""
 "B<utf8>, B<X75> and B<X100>."
 msgstr ""
 "此选项用于更改 B<groff> (也可能是 B<troff>) 的输出以适合某个非默认设备。此选"
-"项隐含了 B<-t>。(Groff-1.17 提供的)例子包括 B<dvi>、B<latin1>、B<ps>、"
-"B<utf8>、B<X75> 和 B<X100>。"
+"项隐含了 B<-t>。（Groff 1.23.0 提供的）例子包括 B<dvi>、B<latin1>、B<pdf>、"
+"B<ps>、B<utf8>、B<X75> 和 B<X100>。"
 
 #. type: TP
 #: ../../man/man1/man.man1:998
@@ -2111,6 +2104,8 @@ msgid ""
 "For example, B<MANROFFOPT=-P-i> tells the formatter to use italic text "
 "(which is only supported by some terminals) rather than underlined text."
 msgstr ""
+"例如，B<MANROFFOPT=-P-i> 告知格式化工具使用斜体文本（只被某些终端所支持）而非"
+"带下划线的文本。"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1108
@@ -2821,19 +2816,6 @@ msgstr ""
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:73
-#, fuzzy
-#| msgid ""
-#| "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
-#| "variable is set, then that should consist of a sequence of operating "
-#| "system names separated by commas or colons.  This acts as a template, "
-#| "expanding the search path once more to allow access to other operating "
-#| "systems' manual pages: for each system name, man-db looks for that name "
-#| "as a subdirectory of each entry in the search path, and adds it to the "
-#| "final search path if it exists.  A system name of B<man> inserts the "
-#| "normal search path without subdirectories.  For example, if the search "
-#| "path would otherwise have been I</usr/share/man:/usr/local/man>, and "
-#| "$B<SYSTEM> is set to I<newOS:man>, then the final search path will be I</"
-#| "usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/usr/local/man>."
 msgid ""
 "Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
 "variable is set, then that should consist of a sequence of operating system "
@@ -2853,8 +2835,8 @@ msgstr ""
 "定条目为名称的子目录，并在其存在的情况下将其添加到最终的搜索路径中。若系统名"
 "称为 B<man>，则将使用通常的、不带子目录的搜索路径。例如，如果搜索路径原先为 "
 "I</usr/share/man:/usr/local/man> 且 $B<SYSTEM> 被设置为 I<newOS:man>，则最终"
-"的搜索路径将为 I</usr/share/man/newOS:/usr/share/man:/usr/local/man/newOS:/"
-"usr/local/man>。"
+"的搜索路径将为 I</usr/share/man/newOS:\\:/usr/share/man:\\:/usr/local/man/"
+"newOS:\\:/usr/local/man>。"
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:83
@@ -3054,13 +3036,6 @@ msgstr "如果给出了多个 B<SECTION> 指令，它们的章节列表会被合
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:209
-#, fuzzy
-#| msgid ""
-#| "If a particular extension is not in this list (say, 1mh) it will be "
-#| "displayed with the rest of the section it belongs to.  The effect of this "
-#| "is that you only need to explicitly list extensions if you want to force "
-#| "a particular order.  Sections with extensions should usually be adjacent "
-#| "to their main section (e.g. \"1 1mh 8 ...\")."
 msgid ""
 "If a particular extension is not in this list (say, 1mh) it will be "
 "displayed with the rest of the section it belongs to.  The effect of this is "
@@ -3068,9 +3043,9 @@ msgid ""
 "particular order.  Sections with extensions should usually be adjacent to "
 "their main section (e.g.\\& \"1 1mh 8 ...\")."
 msgstr ""
-"如果某个特定扩展不在列表中(像 1mh)，它会和它所属章节的其他部分一起显示。这样"
-"的效果是，若要强制某种特定的顺序，您只需明确列出扩展。带扩展的章节通常应该与"
-"其主章节相邻(如“1 1mh 8 ...)。"
+"如果某个特定扩展不在列表中（例如“1mh”），它会和它所属章节的其他部分一起显示。"
+"这样的效果是，若要强制某种特定的顺序，您只需明确列出扩展。带扩展的章节通常应"
+"该与其主章节相邻（如“1 1mh 8 ...”)。"
 
 #. type: Plain text
 #: ../../man/man5/manpath.man5:212
