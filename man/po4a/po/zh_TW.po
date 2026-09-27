@@ -1,0 +1,3523 @@
+# Traditional Chinese Messages for man-db-manpages
+# Copyright (C) 2026 Free Software Foundation, Inc.
+# This file is distributed under the same license as the man-db package.
+# Alang Hsu <alang.hsu@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
+"POT-Creation-Date: 2025-04-21 18:50+0100\n"
+"PO-Revision-Date: 2026-09-25 20:49+0800\n"
+"Last-Translator: Alang Hsu <alang.hsu@gmail.com>\n"
+"Language-Team: Chinese (traditional) <zh-l10n@lists.slat.org>\n"
+"Language: zh_TW\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"X-Generator: Gtranslator 51.0\n"
+
+#. type: TH
+#: ../../man/man1/apropos.man1:12 ../../man/man1/lexgrog.man1:44
+#: ../../man/man1/man.man1:15 ../../man/man1/man-recode.man1:9
+#: ../../man/man1/manconv.man1:9 ../../man/man1/manpath.man1:13
+#: ../../man/man1/whatis.man1:12 ../../man/man1/zsoelim.man1:12
+#: ../../man/man8/accessdb.man8:12 ../../man/man8/catman.man8:12
+#: ../../man/man8/mandb.man8:14
+#, no-wrap
+msgid "Manual pager utils"
+msgstr "手動分頁工具"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:13 ../../man/man1/lexgrog.man1:45
+#: ../../man/man1/man.man1:16 ../../man/man1/man-recode.man1:10
+#: ../../man/man1/manconv.man1:10 ../../man/man1/manpath.man1:14
+#: ../../man/man1/whatis.man1:13 ../../man/man1/zsoelim.man1:13
+#: ../../man/man5/manpath.man5:14 ../../man/man8/accessdb.man8:13
+#: ../../man/man8/catman.man8:13 ../../man/man8/mandb.man8:15
+#, no-wrap
+msgid "NAME"
+msgstr "名稱"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:15
+msgid "%apropos% - search the manual page names and descriptions"
+msgstr "%apropos% - 搜尋手冊頁名稱與描述"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:15 ../../man/man1/lexgrog.man1:47
+#: ../../man/man1/man.man1:18 ../../man/man1/man-recode.man1:12
+#: ../../man/man1/manconv.man1:12 ../../man/man1/manpath.man1:16
+#: ../../man/man1/whatis.man1:15 ../../man/man1/zsoelim.man1:15
+#: ../../man/man8/accessdb.man8:16 ../../man/man8/catman.man8:15
+#: ../../man/man8/mandb.man8:17
+#, no-wrap
+msgid "SYNOPSIS"
+msgstr "語法"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:32
+msgid ""
+"B<%apropos%> [\\|B<-dalv?V>\\|] [\\|B<-e>\\||\\|B<-w>\\||\\|B<-r>\\|] [\\|B<-"
+"s> I<list>\\|] [\\|B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|] [\\|B<-M> "
+"I<path>\\|] [\\|B<-L> I<locale>\\|] [\\|B<-C> I<file>\\|] I<keyword> \\&.\\|."
+"\\|."
+msgstr ""
+"B<%apropos%> [\\|B<-dalv?V>\\|] [\\|B<-e>\\||\\|B<-w>\\||\\|B<-r>\\|] [\\|B<-"
+"s> I<list>\\|] [\\|B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|] [\\|B<-M> "
+"I<path>\\|] [\\|B<-L> I<locale>\\|] [\\|B<-C> I<file>\\|] I<keyword> \\&.\\|."
+"\\|."
+
+#. type: SH
+#: ../../man/man1/apropos.man1:32 ../../man/man1/lexgrog.man1:55
+#: ../../man/man1/man.man1:60 ../../man/man1/man-recode.man1:20
+#: ../../man/man1/manconv.man1:20 ../../man/man1/manpath.man1:23
+#: ../../man/man1/whatis.man1:32 ../../man/man1/zsoelim.man1:20
+#: ../../man/man5/manpath.man5:16 ../../man/man8/accessdb.man8:20
+#: ../../man/man8/catman.man8:24 ../../man/man8/mandb.man8:30
+#, no-wrap
+msgid "DESCRIPTION"
+msgstr "描述"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:37
+msgid ""
+"Each manual page has a short description available within it.  B<%apropos%> "
+"searches the descriptions for instances of I<keyword>."
+msgstr ""
+"每個手動分頁都有一個簡短的描述可供使用。B<%apropos%> 搜尋描述中是否包含 "
+"I<keyword> 的執行個體。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:50
+msgid ""
+"I<keyword> is usually a regular expression, as if (B<-r>)  was used, or may "
+"contain wildcards (B<-w>), or match the exact keyword (B<-e>).  Using these "
+"options, it may be necessary to quote the I<keyword> or escape (\\e) the "
+"special characters to stop the shell from interpreting them."
+msgstr ""
+"I<keyword> 通常是正規表示法，如同使用了 (B<-r>)，或者可以包含萬用字元 (B<-"
+"w>)，或者精確符合關鍵字 (B<-e>)。使用這些選項時，可能需要對 I<keyword> 加上引"
+"號或跳脫 (\\e) 特殊字元，以防止殼層解讀它們。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:53
+msgid ""
+"The standard matching rules allow matches to be made against the page name "
+"and word boundaries in the description."
+msgstr "標準比對規則允許對頁面名稱和描述中的單字邊界進行比對。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:61
+msgid ""
+"The database searched by B<%apropos%> is updated by the B<%mandb%> program.  "
+"Depending on your installation, this may be run by a periodic cron job, or "
+"may need to be run manually after new manual pages have been installed."
+msgstr ""
+"B<%apropos%> 搜尋的資料庫由 B<%mandb%> 程式更新。根據您的安裝方式，這可能由週"
+"期性的 cron 工作執行，或者在安裝新手動分頁後可能需要手動執行。"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:61 ../../man/man1/lexgrog.man1:80
+#: ../../man/man1/man.man1:406 ../../man/man1/man-recode.man1:52
+#: ../../man/man1/manconv.man1:50 ../../man/man1/manpath.man1:38
+#: ../../man/man1/whatis.man1:71 ../../man/man1/zsoelim.man1:55
+#: ../../man/man8/accessdb.man8:29 ../../man/man8/catman.man8:55
+#: ../../man/man8/mandb.man8:74
+#, no-wrap
+msgid "OPTIONS"
+msgstr "選項"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:65 ../../man/man1/lexgrog.man1:84
+#: ../../man/man1/man.man1:420 ../../man/man1/man-recode.man1:72
+#: ../../man/man1/manconv.man1:67 ../../man/man1/manpath.man1:45
+#: ../../man/man1/whatis.man1:75 ../../man/man8/accessdb.man8:33
+#: ../../man/man8/catman.man8:59 ../../man/man8/mandb.man8:78
+msgid "Print debugging information."
+msgstr "列印除錯資訊。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:68 ../../man/man1/whatis.man1:78
+msgid "Print verbose warning messages."
+msgstr "列印詳盡警告訊息。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:76
+msgid ""
+"Interpret each keyword as a regular expression.  This is the default "
+"behaviour.  Each keyword will be matched against the page names and the "
+"descriptions independently.  It can match any part of either.  The match is "
+"not limited to word boundaries."
+msgstr ""
+"將每個關鍵字解讀為正規表示法。這是預設行為。每個關鍵字將獨立地與頁面名稱和描"
+"述進行比對。它可以符合其中任何部分。比對不限於單字邊界。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:88
+msgid ""
+"Interpret each keyword as a pattern containing shell style wildcards.  Each "
+"keyword will be matched against the page names and the descriptions "
+"independently.  If B<--exact> is also used, a match will only be found if an "
+"expanded keyword matches an entire description or page name.  Otherwise the "
+"keyword is also allowed to match on word boundaries in the description."
+msgstr ""
+"將每個關鍵字解讀為包含殼層樣式萬用字元的模式。每個關鍵字將獨立地與頁面名稱和"
+"描述進行比對。如果同時使用 B<--exact>，則只有當展開的關鍵字符合整個描述或頁面"
+"名稱時才會找到比對。否則關鍵字也可以在描述中的單字邊界上進行比對。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:92
+msgid ""
+"Each keyword will be exactly matched against the page names and the "
+"descriptions."
+msgstr "每個關鍵字將精確地與頁面名稱和描述進行比對。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:96
+msgid ""
+"Only display items that match all the supplied keywords.  The default is to "
+"display items that match any keyword."
+msgstr "只顯示符合所有提供關鍵字的項目。預設是顯示符合任何關鍵字的項目。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:103 ../../man/man1/whatis.man1:107
+msgid ""
+"Do not trim output to the terminal width.  Normally, output will be "
+"truncated to the terminal width to avoid ugly results from poorly-written "
+"B<NAME> sections."
+msgstr ""
+"不要將輸出裁剪到終端寬度。通常輸出會被截斷到終端寬度，以避免格式不佳的 "
+"B<NAME> 區段產生難看的結果。"
+
+#. type: TP
+#: ../../man/man1/apropos.man1:103 ../../man/man1/whatis.man1:107
+#, no-wrap
+msgid "B<-s> I<list\\/>, B<--sections=>I<list\\/>, B<--section=>I<list>"
+msgstr "B<-s> I<list\\/>, B<--sections=>I<list\\/>, B<--section=>I<list>"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:118 ../../man/man1/whatis.man1:122
+msgid ""
+"Search only the given manual sections.  I<list> is a colon- or comma-"
+"separated list of sections.  If an entry in I<list> is a simple section, for "
+"example \"3\", then the displayed list of descriptions will include pages in "
+"sections \"3\", \"3perl\", \"3x\", and so on; while if an entry in I<list> "
+"has an extension, for example \"3perl\", then the list will only include "
+"pages in that exact part of the manual section."
+msgstr ""
+"只搜尋指定的手動分頁區段。I<list> 是以冒號或逗號分隔的區段清單。如果 I<list> "
+"中的項目是簡單的區段，例如「3」，則顯示的描述清單將包含區段「3」、「3perl」、"
+"「3x」等中的頁面；而如果 I<list> 中的項目有延伸，例如「3perl」，則清單只包含"
+"手動分頁區段中該確切部分的頁面。"
+
+#. type: TP
+#: ../../man/man1/apropos.man1:118 ../../man/man1/man.man1:571
+#: ../../man/man1/manpath.man1:54 ../../man/man1/whatis.man1:122
+#, no-wrap
+msgid "B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|, B<--systems=>I<system>\\|[\\|,.\\|.\\|.\\|]"
+msgstr "B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|, B<--systems=>I<system>\\|[\\|,.\\|.\\|.\\|]"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:126
+msgid ""
+"If this system has access to other operating systems' manual page "
+"descriptions, they can be searched using this option.  To search NewOS's "
+"manual page descriptions, use the option B<-m> B<NewOS>."
+msgstr ""
+"如果此系統可以存取其他作業系統的說明頁描述，則可以使用此選項進行搜尋。要搜尋 "
+"NewOS 的說明頁描述，請使用選項 B<-m> B<NewOS>。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:138
+msgid ""
+"The I<system> specified can be a combination of comma-delimited operating "
+"system names.  To include a search of the native operating system's "
+"B<whatis> descriptions, include the system name B<man> in the argument "
+"string.  This option will override the $B<SYSTEM> environment variable."
+msgstr ""
+"指定的 I<system> 可以是逗號分隔的作業系統名稱的組合。要包含原生作業系統的 "
+"B<whatis> 描述搜尋，請在引數字串中包含系統名稱 B<man>。此選項將覆寫 "
+"$B<SYSTEM> 環境變數。"
+
+#. type: TP
+#: ../../man/man1/apropos.man1:138 ../../man/man1/man.man1:591
+#: ../../man/man1/whatis.man1:142 ../../man/man8/catman.man8:59
+#, no-wrap
+msgid "B<-M\\ >I<path>,\\ B<--manpath=>I<path>"
+msgstr "B<-M\\ >I<path>,\\ B<--manpath=>I<path>"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:152 ../../man/man1/whatis.man1:156
+msgid ""
+"Specify an alternate set of colon-delimited manual page hierarchies to "
+"search.  By default, B<%program%> uses the $B<MANPATH> environment variable, "
+"unless it is empty or unset, in which case it will determine an appropriate "
+"manpath based on your $B<PATH> environment variable.  This option overrides "
+"the contents of $B<MANPATH>."
+msgstr ""
+"指定一組以冒號分隔的替代說明頁階層進行搜尋。預設情況下，B<%program%> 使用 "
+"$B<MANPATH> 環境變數，除非它是空的或未設定，在這種情況下它將根據您的 "
+"$B<PATH> 環境變數確定適當的手動分頁路徑。此選項覆寫 $B<MANPATH> 的內容。"
+
+#. type: TP
+#: ../../man/man1/apropos.man1:152 ../../man/man1/man.man1:554
+#: ../../man/man1/whatis.man1:156
+#, no-wrap
+msgid "B<-L\\ >I<locale>,\\ B<--locale=>I<locale>"
+msgstr "B<-L\\ >I<locale>,\\ B<--locale=>I<locale>"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:169 ../../man/man1/man.man1:571
+#: ../../man/man1/whatis.man1:173
+msgid ""
+"B<%program%> will normally determine your current locale by a call to the C "
+"function B<setlocale>(3)  which interrogates various environment variables, "
+"possibly including $B<LC_MESSAGES> and $B<LANG>.  To temporarily override "
+"the determined value, use this option to supply a I<locale> string directly "
+"to B<%program%>.  Note that it will not take effect until the search for "
+"pages actually begins.  Output such as the help message will always be "
+"displayed in the initially determined locale."
+msgstr ""
+"B<%program%> 通常會透過呼叫 C 函式 B<setlocale>(3) 來判斷您的當前語系，它會詢"
+"問各種環境變數，可能包括 $B<LC_MESSAGES> 和 $B<LANG>。要暫時覆寫判斷的值，請"
+"使用此選項將 I<locale> 字串直接提供給 B<%program%>。請注意，在頁面搜尋實際生"
+"效之前，它不會生效。說明訊息等輸出將一律以最初判斷的語系顯示。"
+
+#. type: TP
+#: ../../man/man1/apropos.man1:169 ../../man/man1/man.man1:413
+#: ../../man/man1/manpath.man1:74 ../../man/man1/whatis.man1:173
+#: ../../man/man8/catman.man8:64 ../../man/man8/mandb.man8:125
+#, no-wrap
+msgid "B<-C\\ >I<file>,\\ B<--config-file=>I<file>"
+msgstr "B<-C\\ >I<file>,\\ B<--config-file=>I<file>"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:173 ../../man/man1/man.man1:417
+#: ../../man/man1/manpath.man1:78 ../../man/man1/whatis.man1:177
+#: ../../man/man8/catman.man8:68 ../../man/man8/mandb.man8:129
+msgid ""
+"Use this user configuration file rather than the default of I<\\"
+"(ti/.manpath>."
+msgstr "使用此使用者設定檔，而非預設的 I<\\(ti/.manpath>。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:176 ../../man/man1/lexgrog.man1:124
+#: ../../man/man1/man.man1:1048 ../../man/man1/man-recode.man1:75
+#: ../../man/man1/manconv.man1:70 ../../man/man1/manpath.man1:81
+#: ../../man/man1/whatis.man1:180 ../../man/man1/zsoelim.man1:67
+#: ../../man/man8/accessdb.man8:36 ../../man/man8/catman.man8:71
+msgid "Print a help message and exit."
+msgstr "列印說明訊息並退出。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:179 ../../man/man1/lexgrog.man1:127
+#: ../../man/man1/man.man1:1051 ../../man/man1/manpath.man1:84
+#: ../../man/man1/whatis.man1:183 ../../man/man8/accessdb.man8:39
+#: ../../man/man8/catman.man8:74 ../../man/man8/mandb.man8:135
+msgid "Print a short usage message and exit."
+msgstr "列印簡短用法訊息並退出。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:182 ../../man/man1/lexgrog.man1:130
+#: ../../man/man1/man.man1:1054 ../../man/man1/man-recode.man1:78
+#: ../../man/man1/manconv.man1:73 ../../man/man1/manpath.man1:87
+#: ../../man/man1/whatis.man1:186 ../../man/man1/zsoelim.man1:70
+#: ../../man/man8/accessdb.man8:42 ../../man/man8/catman.man8:77
+msgid "Display version information."
+msgstr "顯示版本資訊。"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:182 ../../man/man1/lexgrog.man1:130
+#: ../../man/man1/man.man1:1054 ../../man/man1/whatis.man1:186
+#: ../../man/man8/mandb.man8:138
+#, no-wrap
+msgid "EXIT STATUS"
+msgstr "結束狀態"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:186 ../../man/man1/lexgrog.man1:134
+#: ../../man/man1/man.man1:1058 ../../man/man1/whatis.man1:190
+#: ../../man/man8/mandb.man8:142
+msgid "Successful program execution."
+msgstr "程式執行成功。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:189 ../../man/man1/man.man1:1061
+#: ../../man/man1/whatis.man1:193
+msgid "Usage, syntax or configuration file error."
+msgstr "用法、語法或設定檔錯誤。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:192 ../../man/man1/man.man1:1064
+#: ../../man/man1/whatis.man1:196 ../../man/man8/mandb.man8:148
+msgid "Operational error."
+msgstr "操作錯誤。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:195 ../../man/man1/whatis.man1:199
+msgid "Nothing was found that matched the criteria specified."
+msgstr "未找到任何符合指定條件的項目。"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:195 ../../man/man1/man.man1:1070
+#: ../../man/man1/manpath.man1:87 ../../man/man1/whatis.man1:199
+#: ../../man/man8/catman.man8:77
+#, no-wrap
+msgid "ENVIRONMENT"
+msgstr "環境"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:204 ../../man/man1/man.man1:1186
+#: ../../man/man1/manpath.man1:110 ../../man/man1/whatis.man1:208
+msgid ""
+"If $B<SYSTEM> is set, it will have the same effect as if it had been "
+"specified as the argument to the B<-m> option."
+msgstr "如果已設定 $B<SYSTEM>，其效果與將指定為 B<-m> 選項的引數相同。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:210 ../../man/man1/whatis.man1:214
+#: ../../man/man8/catman.man8:94
+msgid ""
+"If $B<MANPATH> is set, its value is interpreted as the colon-delimited "
+"manual page hierarchy search path to use."
+msgstr ""
+"如果已設定 $B<MANPATH>，其值會被解讀為要使用的以冒號分隔的說明頁階層搜尋路"
+"徑。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:217 ../../man/man1/man.man1:1084
+#: ../../man/man1/manpath.man1:102 ../../man/man1/whatis.man1:221
+#: ../../man/man8/catman.man8:101
+msgid ""
+"See the B<SEARCH PATH> section of B<manpath>(5)  for the default behaviour "
+"and details of how this environment variable is handled."
+msgstr ""
+"請參閱 B<manpath>(5) 的 B<SEARCH PATH> 區段，了解此環境變數的預設行為和處理方"
+"式的詳細資訊。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:229 ../../man/man1/whatis.man1:233
+msgid ""
+"If $B<MANWIDTH> is set, its value is used as the terminal width (see the B<--"
+"long> option).  If it is not set, the terminal width will be calculated "
+"using the value of $B<COLUMNS>, and B<ioctl>(2)  if available, or falling "
+"back to 80 characters if all else fails."
+msgstr ""
+"如果已設定 $B<MANWIDTH>，其值會被用作終端寬度（請參閱 B<--long> 選項）。如果"
+"未設定，終端寬度將使用 $B<COLUMNS> 的值來計算，如果可用則使用 B<ioctl>(2)，或"
+"者如果全部失敗則退回使用 80 個字元。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:238
+msgid ""
+"If $B<POSIXLY_CORRECT> is set, even to a null value, the default "
+"B<%apropos%> search will be as an extended regex (B<-r>).  Nowadays, this is "
+"the default behaviour anyway."
+msgstr ""
+"如果已設定 $B<POSIXLY_CORRECT>，即使是空值，預設的 B<%apropos%> 搜尋也會是擴"
+"充正規表示法 (B<-r>)。如今，這反正就是預設行為。"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:238 ../../man/man1/man.man1:1271
+#: ../../man/man1/manpath.man1:110 ../../man/man1/whatis.man1:233
+#: ../../man/man8/catman.man8:101 ../../man/man8/mandb.man8:185
+#, no-wrap
+msgid "FILES"
+msgstr "檔案"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:244 ../../man/man1/whatis.man1:239
+#: ../../man/man8/catman.man8:110 ../../man/man8/mandb.man8:201
+msgid "A traditional global I<index> database cache."
+msgstr "傳統的全域 I<index> 資料庫快取。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:250 ../../man/man1/whatis.man1:245
+#: ../../man/man8/mandb.man8:194
+msgid "An FHS compliant global I<index> database cache."
+msgstr "符合 FHS 的全域 I<index> 資料庫快取。"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:255 ../../man/man1/whatis.man1:250
+msgid "A traditional B<whatis> text database."
+msgstr "傳統的 B<whatis> 文字資料庫。"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:255 ../../man/man1/lexgrog.man1:226
+#: ../../man/man1/man.man1:1280 ../../man/man1/man-recode.man1:78
+#: ../../man/man1/manconv.man1:73 ../../man/man1/manpath.man1:114
+#: ../../man/man1/whatis.man1:250 ../../man/man1/zsoelim.man1:70
+#: ../../man/man8/catman.man8:116 ../../man/man8/mandb.man8:207
+#, no-wrap
+msgid "SEE ALSO"
+msgstr "請參閱"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:259 ../../man/man1/lexgrog.man1:236
+#: ../../man/man1/man-recode.man1:86 ../../man/man1/manconv.man1:77
+#: ../../man/man1/manpath.man1:118 ../../man/man1/whatis.man1:254
+#: ../../man/man1/zsoelim.man1:75 ../../man/man8/accessdb.man8:42
+#: ../../man/man8/catman.man8:120 ../../man/man8/mandb.man8:217
+#, no-wrap
+msgid "AUTHOR"
+msgstr "作者"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:265 ../../man/man1/lexgrog.man1:249
+#: ../../man/man1/man.man1:1313 ../../man/man1/man-recode.man1:82
+#: ../../man/man1/manconv.man1:81 ../../man/man1/manpath.man1:124
+#: ../../man/man1/whatis.man1:260 ../../man/man1/zsoelim.man1:81
+#: ../../man/man5/manpath.man5:240 ../../man/man8/accessdb.man8:48
+#: ../../man/man8/catman.man8:126 ../../man/man8/mandb.man8:223
+#, no-wrap
+msgid "BUGS"
+msgstr "錯誤"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:47
+msgid "lexgrog - parse header information in man pages"
+msgstr "lexgrog - 剖析 man 頁面的標頭資訊"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:55
+msgid ""
+"B<lexgrog> [\\|B<-m>\\||\\|B<-c>\\|] [\\|B<-dfw?V>\\|] [\\|B<-E> "
+"I<encoding>\\|] I<file> \\&.\\|.\\|."
+msgstr ""
+"B<lexgrog> [\\|B<-m>\\||\\|B<-c>\\|] [\\|B<-dfw?V>\\|] [\\|B<-E> "
+"I<encoding>\\|] I<file> \\&.\\|.\\|."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:71
+msgid ""
+"B<lexgrog> is an implementation of the traditional \\(lqgroff guess\\(rq "
+"utility in B<lex>.  It reads the list of files on its command line as either "
+"man page source files or preformatted \\(lqcat\\(rq pages, and displays "
+"their name and description as used by B<apropos> and B<whatis>, the list of "
+"preprocessing filters required by the man page before it is passed to "
+"B<nroff> or B<troff>, or both."
+msgstr ""
+"B<lexgrog> 是傳統 \\(lqgroff guess\\(rq 工具在 B<lex> 中的實作。它讀取其命令"
+"列上的檔案清單作為 man 頁面源檔案或預先格式化的 \\(lqcat\\(rq 頁面，並顯示它"
+"們的名稱和描述（如同 B<apropos> 和 B<whatis> 所使用的），以及 man 頁面在傳遞"
+"給 B<nroff> 或 B<troff> 之前所需的預處理篩選器清單，或者兩者都顯示。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:80
+msgid ""
+"If its input is badly formatted, B<lexgrog> will print \\(lqparse failed\\"
+"(rq; this may be useful for external programs that need to check man pages "
+"for correctness.  If one of B<lexgrog>'s input files is \\(lq-\\(rq, it will "
+"read from standard input; if any input file is compressed, a decompressed "
+"version will be read automatically."
+msgstr ""
+"如果其輸入格式不正確，B<lexgrog> 將顯示 \\(lqparse failed\\(rq；這對於需要檢"
+"查 man 頁面正確性的外部程式可能很有用。如果 B<lexgrog> 的輸入檔案之一是 \\"
+"(lq-\\(rq，它將從標準輸入讀取；如果有任何輸入檔案被壓縮，將自動讀取解壓縮的版"
+"本。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:92
+msgid ""
+"Parse input as man page source files.  This is the default if neither B<--"
+"man> nor B<--cat> is given."
+msgstr ""
+"將輸入剖析為 man 頁面源檔案。如果未指定 B<--man> 或 B<--cat>，這是預設值。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:99
+msgid ""
+"Parse input as preformatted man pages (\\(lqcat pages\\(rq).  B<--man> and "
+"B<--cat> may not be given simultaneously."
+msgstr ""
+"將輸入剖析為預先格式化的 man 頁面 (\\(lqcat pages\\(rq)。B<--man> 和 B<--"
+"cat> 不可同時指定。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:110
+msgid ""
+"Display the name and description from the man page's header, as used by "
+"B<apropos> and B<whatis>.  This is the default if neither B<--whatis> nor "
+"B<--filters> is given."
+msgstr ""
+"顯示 man 頁面標頭中的名稱和描述（如同 B<apropos> 和 B<whatis> 所使用的）。如"
+"果未指定 B<--whatis> 或 B<--filters>，這是預設值。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:117
+msgid ""
+"Display the list of filters needed to preprocess the man page before "
+"formatting with B<nroff> or B<troff>."
+msgstr ""
+"顯示在使用 B<nroff> 或 B<troff> 格式化之前預處理 man 頁面所需的篩選器清單。"
+
+#. type: TP
+#: ../../man/man1/lexgrog.man1:117
+#, no-wrap
+msgid "B<-E> I<encoding>, B<--encoding> I<encoding>"
+msgstr "B<-E> I<encoding>, B<--encoding> I<encoding>"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:121
+msgid "Override the guessed character set for the page to I<encoding>."
+msgstr "覆寫頁面猜測的字元集為 I<encoding>。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:137
+msgid "Usage error."
+msgstr "用法錯誤。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:141
+msgid "B<lexgrog> failed to parse one or more of its input files."
+msgstr "B<lexgrog> 無法剖析一或多個輸入檔案。"
+
+#. type: SH
+#: ../../man/man1/lexgrog.man1:141 ../../man/man1/man.man1:187
+#, no-wrap
+msgid "EXAMPLES"
+msgstr "範例"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:151
+#, no-wrap
+msgid ""
+"  $ lexgrog man.1\n"
+"  man.1: \"man - an interface to the system reference manuals\"\n"
+"  $ lexgrog -fw man.1\n"
+"  man.1 (t): \"man - an interface to the system reference manuals\"\n"
+"  $ lexgrog -c whatis.cat1\n"
+"  whatis.cat1: \"whatis - display manual page descriptions\"\n"
+"  $ lexgrog broken.1\n"
+"  broken.1: parse failed\n"
+msgstr ""
+"  $ lexgrog man.1\n"
+"  man.1: \"man - an interface to the system reference manuals\"\n"
+"  $ lexgrog -fw man.1\n"
+"  man.1 (t): \"man - an interface to the system reference manuals\"\n"
+"  $ lexgrog -c whatis.cat1\n"
+"  whatis.cat1: \"whatis - display manual page descriptions\"\n"
+"  $ lexgrog broken.1\n"
+"  broken.1: parse failed\n"
+
+#. type: SH
+#: ../../man/man1/lexgrog.man1:152
+#, no-wrap
+msgid "WHATIS PARSING"
+msgstr "WHATIS 剖析"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:163
+msgid ""
+"B<%mandb%> (which uses the same code as B<lexgrog>)  parses the B<NAME> "
+"section at the top of each manual page looking for names and descriptions of "
+"the features documented in each.  While the parser is quite tolerant, as it "
+"has to cope with a number of different forms that have historically been "
+"used, it may sometimes fail to extract the required information."
+msgstr ""
+"B<%mandb%>（使用與 B<lexgrog> 相同的程式碼）剖析每個手動分頁頂部的 B<NAME> 區"
+"段，尋找每個分頁中記錄的功能名稱和描述。雖然剖析器相當寬容，因為它必須處理歷"
+"史上使用的多種不同形式，但它有時可能無法擷取所需的資訊。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:169
+msgid ""
+"When using the traditional I<man> macro set, a correct B<NAME> section looks "
+"something like this:"
+msgstr "使用傳統的 I<man> 巨集集時，正確的 B<NAME> 區段大致如下："
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:174
+#, no-wrap
+msgid ""
+"\\&.SH NAME\n"
+"foo \\e- program to do something\n"
+msgstr ""
+"\\&.SH NAME\n"
+"foo \\e- program to do something\n"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:181
+msgid ""
+"Some manual pagers require the \\(oq\\e-\\(cq to be exactly as shown; "
+"B<%mandb%> is more tolerant, but for compatibility with other systems it is "
+"nevertheless a good idea to retain the backslash."
+msgstr ""
+"某些手動分頁器要求 \\(oq\\e-\\(cq 必須如所示；B<%mandb%> 較為寬容，但為了與其"
+"他系統相容，保留反斜線仍是個好主意。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:191
+msgid ""
+"On the left-hand side, there may be several names, separated by commas.  "
+"Names containing whitespace will be ignored to avoid pathological behaviour "
+"on certain ill-formed B<NAME> sections.  The text on the right-hand side is "
+"free-form, and may be spread over multiple lines.  If several features with "
+"different descriptions are being documented in the same manual page, the "
+"following form is therefore used:"
+msgstr ""
+"左側可以有多個名稱，以逗號分隔。包含空白字元的名稱將被忽略，以避免在某些格式"
+"不佳的 B<NAME> 區段上出現病態行為。右側的文字是自由格式，可以跨越多行。如果同"
+"一手動分頁中記錄了多個具有不同描述的功能，則使用以下格式："
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:198
+#, no-wrap
+msgid ""
+"\\&.SH NAME\n"
+"foo, bar \\e- programs to do something\n"
+"\\&.br\n"
+"baz \\e- program to do nothing\n"
+msgstr ""
+"\\&.SH NAME\n"
+"foo, bar \\e- programs to do something\n"
+"\\&.br\n"
+"baz \\e- program to do nothing\n"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:203
+msgid ""
+"(A macro which starts a new paragraph, like B<.PP>, may be used instead of "
+"the break macro B<.br>.)"
+msgstr "（開始新段落的巨集，如 B<.PP>，可用來代替換行巨集 B<.br>。）"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:209
+msgid ""
+"When using the BSD-derived I<mdoc> macro set, a correct B<NAME> section "
+"looks something like this:"
+msgstr "使用 BSD 衍生的 I<mdoc> 巨集集時，正確的 B<NAME> 區段大致如下："
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:215
+#, no-wrap
+msgid ""
+"\\&.Sh NAME\n"
+"\\&.Nm foo\n"
+"\\&.Nd program to do something\n"
+msgstr ""
+"\\&.Sh NAME\n"
+"\\&.Nm foo\n"
+"\\&.Nd program to do something\n"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:226
+msgid ""
+"There are several common reasons why whatis parsing fails.  Sometimes "
+"authors of manual pages replace \\(oq.SH NAME\\(cq with \\(oq.SH MYPROGRAM\\"
+"(cq, and then B<%mandb%> cannot find the section from which to extract the "
+"information it needs.  Sometimes authors include a NAME section, but place "
+"free-form text there rather than \\(oqname \\e- description\\(cq.  However, "
+"any syntax resembling the above should be accepted."
+msgstr ""
+"whatis 剖析失敗的常見原因有幾個。有時手動分頁的作者將 \\(oq.SH NAME\\(cq 替換"
+"為 \\(oq.SH MYPROGRAM\\(cq，然後 B<%mandb%> 就無法找到要從中擷取所需資訊的區"
+"段。有時作者包含 NAME 區段，但放置自由格式的文字而非 \\(oqname \\e- "
+"description\\(cq。然而，任何類似上述的語法都應被接受。"
+
+#. type: SH
+#: ../../man/man1/lexgrog.man1:231
+#, no-wrap
+msgid "NOTES"
+msgstr "注意事項"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:236
+msgid ""
+"B<lexgrog> attempts to parse files containing .so requests, but will only be "
+"able to do so correctly if the files are properly installed in a manual page "
+"hierarchy."
+msgstr ""
+"B<lexgrog> 嘗試剖析包含 .so 要求的檔案，但只有在檔案正確安裝在手動分頁階層中"
+"時才能正確剖析。"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:240
+msgid "The code used by B<lexgrog> to scan man pages was written by:"
+msgstr "B<lexgrog> 用來掃描 man 頁面的程式碼是由："
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:249
+msgid ""
+"Colin Watson wrote the current incarnation of the command-line front-end, as "
+"well as this man page."
+msgstr "Colin Watson 撰寫了命令列前端的目前版本，以及此 man 頁面。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:18
+msgid "%man% - an interface to the system reference manuals"
+msgstr "%man% - 系統參考手冊的介面"
+
+#.  The general command line
+#.  The apropos command line
+#. type: Plain text
+#: ../../man/man1/man.man1:25
+msgid ""
+"B<%man%> [\\|I<man options>\\|] [\\|[\\|I<section>\\|] I<page>\\ \\|.\\|.\\|."
+"\\|]\\ .\\|.\\|.\\&"
+msgstr ""
+"B<%man%> [\\|I<man options>\\|] [\\|[\\|I<section>\\|] I<page>\\ \\|.\\|.\\|."
+"\\|]\\ .\\|.\\|.\\&"
+
+#.  The --global-apropos command line
+#. type: Plain text
+#: ../../man/man1/man.man1:32
+msgid "B<%man%> B<-k> [\\|I<apropos options>\\|] I<regexp> \\&.\\|.\\|.\\&"
+msgstr "B<%man%> B<-k> [\\|I<apropos options>\\|] I<regexp> \\&.\\|.\\|.\\&"
+
+#.  The whatis command line
+#. type: Plain text
+#: ../../man/man1/man.man1:39
+msgid ""
+"B<%man%> B<-K> [\\|I<man options>\\|] [\\|I<section>\\|] I<term>\\ .\\|.\\|."
+"\\&"
+msgstr ""
+"B<%man%> B<-K> [\\|I<man options>\\|] [\\|I<section>\\|] I<term>\\ .\\|.\\|."
+"\\&"
+
+#.  The --local command line
+#. type: Plain text
+#: ../../man/man1/man.man1:47
+msgid "B<%man%> B<-f> [\\|I<whatis> I<options>\\|] I<page> \\&.\\|.\\|.\\&"
+msgstr "B<%man%> B<-f> [\\|I<whatis> I<options>\\|] I<page> \\&.\\|.\\|.\\&"
+
+#.  The --where/--where-cat command line
+#. type: Plain text
+#: ../../man/man1/man.man1:54
+msgid "B<%man%> B<-l> [\\|I<man options>\\|] I<file> \\&.\\|.\\|.\\&"
+msgstr "B<%man%> B<-l> [\\|I<man options>\\|] I<file> \\&.\\|.\\|.\\&"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:60
+msgid ""
+"B<%man%> B<-w>\\||\\|B<-W> [\\|I<man options>\\|] I<page> \\&.\\|.\\|.\\&"
+msgstr ""
+"B<%man%> B<-w>\\||\\|B<-W> [\\|I<man options>\\|] I<page> \\&.\\|.\\|.\\&"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:88
+msgid ""
+"B<%man%> is the system's manual pager.  Each I<page> argument given to "
+"B<%man%> is normally the name of a program, utility or function.  The "
+"I<manual page> associated with each of these arguments is then found and "
+"displayed.  A I<section>, if provided, will direct B<%man%> to look only in "
+"that I<section> of the manual.  The default action is to search in all of "
+"the available I<sections> following a pre-defined order (see B<DEFAULTS>), "
+"and to show only the first I<page> found, even if I<page> exists in several "
+"I<sections>."
+msgstr ""
+"B<%man%> 是系統的手動分頁器。提供給 B<%man%> 的每個 I<page> 引數通常是程式、"
+"公用程式或函式的名稱。然後會找到並顯示與每個這些引數相關的 I<manual page>。如"
+"果提供 I<section>，它將指示 B<%man%> 只搜尋該 I<section> 的手冊。預設動作是依"
+"照預定義的順序搜尋所有可用的 I<sections>（請參閱 B<DEFAULTS>），並且只顯示找"
+"到的第一個 I<page>，即使 I<page> 存在於多個 I<sections> 中。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:92
+msgid ""
+"The table below shows the I<section> numbers of the manual followed by the "
+"types of pages they contain."
+msgstr "下表顯示手冊的 I<section> 編號，以及它們包含的頁面類型。"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:98
+#, no-wrap
+msgid "Executable programs or shell commands"
+msgstr "可執行程式或 shell 命令"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:101
+#, no-wrap
+msgid "System calls (functions provided by the kernel)"
+msgstr "系統呼叫（核心提供的函式）"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:104
+#, no-wrap
+msgid "Library calls (functions within program libraries)"
+msgstr "程式庫呼叫（程式庫內的函式）"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:107
+#, no-wrap
+msgid "Special files (usually found in I</dev\\/>)"
+msgstr "特殊檔案（通常位於 I</dev\\/>）"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:110
+#, no-wrap
+msgid "File formats and conventions, e.g.\\& I</etc/passwd>"
+msgstr "檔案格式慣例，例如 I</etc/passwd>"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:113
+#, no-wrap
+msgid "Games"
+msgstr "遊戲"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:117
+#, no-wrap
+msgid ""
+"Miscellaneous (including macro packages and conventions),\n"
+"e.g.\\& B<man>(7), B<groff>(7), B<man-pages>(7)"
+msgstr ""
+"雜項（包括巨集套件和慣例），\n"
+"例如 B<man>(7)、B<groff>(7)、B<man-pages>(7)"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:120
+#, no-wrap
+msgid "System administration commands (usually only for root)"
+msgstr "系統管理命令（通常僅限 root）"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:123
+#, no-wrap
+msgid "Kernel routines [\\|Non standard\\|]"
+msgstr "核心常式 [\\|非標準\\|]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:129
+msgid "A manual I<page> consists of several sections."
+msgstr "手動 I<page> 由多個區段組成。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:149
+msgid ""
+"Conventional section names include B<NAME>, B<SYNOPSIS>, B<CONFIGURATION>, "
+"B<DESCRIPTION>, B<OPTIONS>, B<EXIT\\ STATUS>, B<RETURN\\ VALUE>, B<ERRORS>, "
+"B<ENVIRONMENT>, B<FILES>, B<VERSIONS>, B<STANDARDS>, B<NOTES>, B<BUGS>, "
+"B<EXAMPLE>, B<AUTHORS>, and B<SEE\\ ALSO>."
+msgstr ""
+"慣用的區段名稱包括 B<NAME>、B<SYNOPSIS>、B<CONFIGURATION>、B<DESCRIPTION>、"
+"B<OPTIONS>、B<EXIT\\ STATUS>、B<RETURN\\ VALUE>、B<ERRORS>、B<ENVIRONMENT>、"
+"B<FILES>、B<VERSIONS>、B<STANDARDS>、B<NOTES>、B<BUGS>、B<EXAMPLE>、"
+"B<AUTHORS> 和 B<SEE\\ ALSO>。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:153
+msgid ""
+"The following conventions apply to the B<SYNOPSIS> section and can be used "
+"as a guide in other sections."
+msgstr "以下慣例適用於 B<SYNOPSIS> 區段，可作為其他區段的指南。"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:157
+#, no-wrap
+msgid "B<bold text>"
+msgstr "B<粗體文字>"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:159
+#, no-wrap
+msgid "type exactly as shown."
+msgstr "完全按照所示輸入。"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:160
+#, no-wrap
+msgid "I<italic text>"
+msgstr "I<斜體文字>"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:162
+#, no-wrap
+msgid "replace with appropriate argument."
+msgstr "替換為適當的引數。"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:163
+#, no-wrap
+msgid "[\\|B<-abc>\\|]"
+msgstr "[\\|B<-abc>\\|]"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:165
+#, no-wrap
+msgid "any or all arguments within [ ] are optional."
+msgstr "[ ] 中的任何或所有引數都是選用的。"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:166
+#, no-wrap
+msgid "B<-a\\|>|\\|B<-b>"
+msgstr "B<-a\\|>|\\|B<-b>"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:168
+#, no-wrap
+msgid "options delimited by | cannot be used together."
+msgstr "以 | 分隔的選項不能同時使用。"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:169
+#, no-wrap
+msgid "I<argument> .\\|.\\|."
+msgstr "I<argument> .\\|.\\|."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:171
+#, no-wrap
+msgid "I<argument> is repeatable."
+msgstr "I<argument> 可以重複。"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:172
+#, no-wrap
+msgid "[\\|I<expression>\\|] .\\|.\\|."
+msgstr "[\\|I<expression>\\|] .\\|.\\|."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:174
+#, no-wrap
+msgid "entire I<expression>\\ within [ ] is repeatable."
+msgstr "[ ] 中的整個 I<expression> 可以重複。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:180
+msgid ""
+"Exact rendering may vary depending on the output device.  For instance, man "
+"will usually not be able to render italics when running in a terminal, and "
+"will typically use underlined or coloured text instead."
+msgstr ""
+"實際轉譯可能會因輸出裝置而異。例如，man 在終端機運行時通常無法轉譯斜體，而通"
+"常會使用底線或彩色文字代替。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:187
+msgid ""
+"The command or function illustration is a pattern that should match all "
+"possible invocations.  In some cases it is advisable to illustrate several "
+"exclusive invocations as is shown in the B<SYNOPSIS> section of this manual "
+"page."
+msgstr ""
+"命令或函式說明是一個模式，應符合所有可能的呼叫。在某些情況下，建議如本手冊的 "
+"B<SYNOPSIS> 區段所示，說明多個互斥的呼叫。"
+
+#. type: TP
+#: ../../man/man1/man.man1:188
+#, no-wrap
+msgid "B<%man%>I<\\ ls>"
+msgstr "B<%man%>I<\\ ls>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:194
+msgid "Display the manual page for the I<item> (program)  I<ls>."
+msgstr "顯示 I<item> (程式) I<ls> 的手動分頁。"
+
+#. type: TP
+#: ../../man/man1/man.man1:194
+#, no-wrap
+msgid "B<%man%> I<man>.I<7>"
+msgstr "B<%man%> I<man>.I<7>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:202
+msgid ""
+"Display the manual page for macro package I<man> from section I<7>.  (This "
+"is an alternative spelling of \"B<%man%> I<7 man>\".)"
+msgstr ""
+"顯示第 I<7> 區段中 I<man> 巨集套件的手動分頁。（這是「B<%man%> I<7 man>」的另"
+"一種寫法。）"
+
+#. type: TP
+#: ../../man/man1/man.man1:202
+#, no-wrap
+msgid "B<%man% '>I<man>(I<7>)B<'>"
+msgstr "B<%man% '>I<man>(I<7>)B<'>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:214
+msgid ""
+"Display the manual page for macro package I<man> from section I<7>.  (This "
+"is another alternative spelling of \"B<%man%> I<7 man>\".  It may be more "
+"convenient when copying and pasting cross-references to manual pages.  Note "
+"that the parentheses must normally be quoted to protect them from the shell.)"
+msgstr ""
+"顯示第 I<7> 區段中 I<man> 巨集套件的手動分頁。（這是「B<%man%> I<7 man>」的另"
+"一種寫法。在手冊中複製和貼上交叉參考時可能更方便。請注意，括號通常必須加上引"
+"號以保護它們免受殼層的影響。）"
+
+#. type: TP
+#: ../../man/man1/man.man1:214
+#, no-wrap
+msgid "B<%man%\\ -a>I<\\ intro>"
+msgstr "B<%man%\\ -a>I<\\ intro>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:220
+msgid ""
+"Display, in succession, all of the available I<intro> manual pages contained "
+"within the manual.  It is possible to quit between successive displays or "
+"skip any of them."
+msgstr ""
+"連續顯示手動中包含的所有可用的 I<intro> 手動分頁。可以在連續顯示之間退出或跳"
+"過任何分頁。"
+
+#. type: TP
+#: ../../man/man1/man.man1:220
+#, no-wrap
+msgid "B<%man% -t >I<bash >|I< lpr -Pps>"
+msgstr "B<%man% -t >I<bash >|I< lpr -Pps>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:237
+msgid ""
+"Format the manual page for I<bash> into the default B<troff> or B<groff> "
+"format and pipe it to the printer named I<ps>.  The default output for "
+"B<groff> is usually PostScript.  B<%man% --help> should advise as to which "
+"processor is bound to the B<-t> option."
+msgstr ""
+"將 I<bash> 的手動分頁格式化為預設的 B<troff> 或 B<groff> 格式，並將其管道到名"
+"為 I<ps> 的印表機。B<groff> 的預設輸出通常是 PostScript。B<%man% --help> 應告"
+"知哪個處理程式绑定到 B<-t> 選項。"
+
+#. type: TP
+#: ../../man/man1/man.man1:237
+#, no-wrap
+msgid "B<%man% -l -T>I<dvi ./foo.1x.gz>B< E<gt> >I<./foo.1x.dvi>"
+msgstr "B<%man% -l -T>I<dvi ./foo.1x.gz>B< E<gt> >I<./foo.1x.dvi>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:253
+msgid ""
+"This command will decompress and format the nroff source manual page I<./"
+"foo.1x.gz> into a B<device independent (dvi)> file.  The redirection is "
+"necessary as the B<-T> flag causes output to be directed to B<stdout> with "
+"no pager.  The output could be viewed with a program such as B<xdvi> or "
+"further processed into PostScript using a program such as B<dvips>."
+msgstr ""
+"此命令將解壓縮並將 nroff 源手動分頁 I<./foo.1x.gz> 格式化為 B<device "
+"independent (dvi)> 檔案。重定向是必要的，因為 B<-T> 標誌會將輸出導向 "
+"B<stdout> 而沒有分頁器。輸出可以用 B<xdvi> 等程式查看，或使用 B<dvips> 等程式"
+"進一步處理為 PostScript。"
+
+#. type: TP
+#: ../../man/man1/man.man1:253
+#, no-wrap
+msgid "B<%man%\\ -k>I<\\ printf>"
+msgstr "B<%man%\\ -k>I<\\ printf>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:261
+msgid ""
+"Search the short descriptions and manual page names for the keyword "
+"I<printf> as regular expression.  Print out any matches.  Equivalent to "
+"B<%apropos%>I<\\ printf>B<.>"
+msgstr ""
+"搜尋關鍵字 I<printf> 的簡短描述和手動分頁名作為正規表示法。列印出任何相符項"
+"目。等同於 B<%apropos%>I<\\ printf>B<.>。"
+
+#. type: TP
+#: ../../man/man1/man.man1:261
+#, no-wrap
+msgid "B<%man%\\ -f>I<\\ smail>"
+msgstr "B<%man%\\ -f>I<\\ smail>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:268
+msgid ""
+"Lookup the manual pages referenced by I<smail> and print out the short "
+"descriptions of any found.  Equivalent to B<%whatis%>I<\\ smail>B<.>"
+msgstr ""
+"查詢 I<smail> 參考的手動分頁，並列印出找到的任何簡短描述。等同於 "
+"B<%whatis%>I<\\ smail>B<.>。"
+
+#. type: SH
+#: ../../man/man1/man.man1:268
+#, no-wrap
+msgid "OVERVIEW"
+msgstr "概觀"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:274
+msgid ""
+"Many options are available to B<%man%> in order to give as much flexibility "
+"as possible to the user.  Changes can be made to the search path, section "
+"order, output processor, and other behaviours and operations detailed below."
+msgstr ""
+"為了給使用者盡可能的彈性，B<%man%> 提供了許多選項。可以對搜尋路徑、區段順序、"
+"輸出處理程式以及以下詳細的其他行為和作業進行更改。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:296
+msgid ""
+"If set, various environment variables are interrogated to determine the "
+"operation of B<%man%>.  It is possible to set the \"catch-all\" variable "
+"$B<MANOPT> to any string in command line format, with the exception that any "
+"spaces used as part of an option's argument must be escaped (preceded by a "
+"backslash).  B<%man%> will parse $B<MANOPT> prior to parsing its own command "
+"line.  Those options requiring an argument will be overridden by the same "
+"options found on the command line.  To reset all of the options set in "
+"$B<MANOPT>, B<-D> can be specified as the initial command line option.  This "
+"will allow %man% to \"forget\" about the options specified in $B<MANOPT>, "
+"although they must still have been valid."
+msgstr ""
+"如果設定，則會詢問各種環境變數以判斷 B<%man%> 的作業。可以將「catch-all」變"
+"數 $B<MANOPT> 設定為任何命令列格式的字串，但作為選項引數一部分的任何空格必須"
+"跳脫（在前面加上反斜線）。B<%man%> 將先解析 $B<MANOPT>，再解析其命令列。需要"
+"引數的選項將被命令列中找到的相同選項覆寫。要重設 $B<MANOPT> 中設定的所有選"
+"項，可以將 B<-D> 指定為初始命令列選項。這將允許 B<%man%>「忘記」在 "
+"$B<MANOPT> 中指定的選項，儘管它們必須仍然有效。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:307
+msgid ""
+"Manual pages are normally stored in B<nroff>(1)  format under a directory "
+"such as I</usr/share/man>.  In some installations, there may also be "
+"preformatted I<cat pages> to improve performance.  See B<manpath>(5)  for "
+"details of where these files are stored."
+msgstr ""
+"手動分頁通常以 B<nroff>(1) 格式儲存在 I</usr/share/man> 等目錄下。在某些安裝"
+"中，也可能有預先格式化的 I<cat pages> 以提高效能。請參閱 B<manpath>(5) 了解這"
+"些檔案存放位置的詳細資訊。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:318
+msgid ""
+"This package supports manual pages in multiple languages, controlled by your "
+"I<locale>.  If your system did not set this up for you automatically, then "
+"you may need to set $B<LC_MESSAGES>, $B<LANG>, or another system-dependent "
+"environment variable to indicate your preferred locale, usually specified in "
+"the B<POSIX> format:"
+msgstr ""
+"此套件支援多語言的手動分頁，由您的 I<locale> 控制。如果系統未自動為您設定，則"
+"可能需要設定 $B<LC_MESSAGES>、$B<LANG> 或另一個系統相關的環境變數以表示您的慣"
+"用語系，通常以 B<POSIX> 格式指定："
+
+#. type: Plain text
+#: ../../man/man1/man.man1:323
+msgid ""
+"E<lt>I<language>E<gt>[\\|B<_>E<lt>I<territory>E<gt>\\|[\\|"
+"B<.>E<lt>I<character-set>E<gt>\\|[\\|B<,>E<lt>I<version>E<gt>\\|]\\|]\\|]"
+msgstr ""
+"E<lt>I<language>E<gt>[\\|B<_>E<lt>I<territory>E<gt>\\|[\\|"
+"B<.>E<lt>I<character-set>E<gt>\\|[\\|B<,>E<lt>I<version>E<gt>\\|]\\|]\\|]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:328
+msgid ""
+"If the desired page is available in your I<locale>, it will be displayed in "
+"lieu of the standard (usually American English) page."
+msgstr ""
+"如果所需的頁面在您的 I<locale> 中可用，將顯示它而非標準（通常是美式英文）頁"
+"面。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:332
+msgid ""
+"If you find that the translations supplied with this package are not "
+"available in your native language and you would like to supply them, please "
+"contact the maintainer who will be coordinating such activity."
+msgstr ""
+"如果您發現此套件提供的翻譯無法使用於您的母語，且您願意提供翻譯，請聯絡協調此"
+"活動的維護者。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:338
+msgid ""
+"Individual manual pages are normally written and maintained by the "
+"maintainers of the program, function, or other topic that they document, and "
+"are not included with this package.  If you find that a manual page is "
+"missing or inadequate, please report that to the maintainers of the package "
+"in question."
+msgstr ""
+"個別的手動分頁通常由程式、函式或他們記錄的其他主題的維護者撰寫和維護，不包含"
+"在此套件中。如果您發現手動分頁缺失或不當，請向相關套件的維護者報告。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:341
+msgid ""
+"For information regarding other features and extensions available with this "
+"manual pager, please read the documents supplied with the package."
+msgstr "關於此手動分頁器可用的其他功能和擴充套件的資訊，請閱讀套件提供的文件。"
+
+#. type: SH
+#: ../../man/man1/man.man1:341
+#, no-wrap
+msgid "DEFAULTS"
+msgstr "預設"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:350
+msgid ""
+"The order of sections to search may be overridden by the environment "
+"variable $B<MANSECT> or by the B<SECTION> directive in "
+"I<%manpath_config_file%>.  By default it is as follows:"
+msgstr ""
+"搜尋區段的順序可能會被環境變數 $B<MANSECT> 或 I<%manpath_config_file%> 中的 "
+"B<SECTION> 指示詞覆寫。預設順序如下："
+
+#. type: Plain text
+#: ../../man/man1/man.man1:361
+msgid ""
+"The formatted manual page is displayed using a I<pager>.  This can be "
+"specified in a number of ways, or else will fall back to a default (see "
+"option B<-P> for details)."
+msgstr ""
+"格式化的手動分頁使用 I<pager> 顯示。這可以用多種方式指定，或者退回使用預設值"
+"（請參閱選項 B<-P> 以取得詳細資訊）。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:373
+msgid ""
+"The filters are deciphered by a number of means.  Firstly, the command line "
+"option B<-p> or the environment variable $B<MANROFFSEQ> is interrogated.  If "
+"B<-p> was not used and the environment variable was not set, the initial "
+"line of the nroff file is parsed for a preprocessor string.  To contain a "
+"valid preprocessor string, the first line must resemble"
+msgstr ""
+"篩選器透過多種方式解讀。首先，詢問命令列選項 B<-p> 或環境變數 "
+"$B<MANROFFSEQ>。如果未使用 B<-p> 且未設定環境變數，則剖析 nroff 檔案的初始行"
+"以取得預處理字串。要包含有效的預處理字串，第一行必須類似於"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:376
+msgid "B<'\\e\"> E<lt>B<string>E<gt>"
+msgstr "B<'\\e\"> E<lt>B<string>E<gt>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:382
+msgid ""
+"where B<string> can be any combination of letters described by option B<-p> "
+"below."
+msgstr "其中 B<string> 可以是以下選項 B<-p> 所述的任何字母組合。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:385
+msgid ""
+"If none of the above methods provide any filter information, a default set "
+"is used."
+msgstr "如果以上方法都未提供任何篩選器資訊，則使用預設集。"
+
+#.  ********************************************************************
+#. type: Plain text
+#: ../../man/man1/man.man1:406
+msgid ""
+"A formatting pipeline is formed from the filters and the primary formatter "
+"(B<nroff> or [B<tg>]B<roff> with B<-t>)  and executed.  Alternatively, if an "
+"executable program I<mandb_nfmt> (or I<mandb_tfmt> with B<-t>)  exists in "
+"the man tree root, it is executed instead.  It gets passed the manual source "
+"file, the preprocessor string, and optionally the device specified with B<-"
+"T> or B<-E> as arguments."
+msgstr ""
+"從篩選器和主要格式器（B<nroff> 或 [B<tg>]B<roff> 搭配 B<-t>）形成並執行格式化"
+"管線。或者，如果可執行程式 I<mandb_nfmt>（或 I<mandb_tfmt> 搭配 B<-t>）存在"
+"於 man 樹根中，則改而執行它。它接收手動源檔案、預處理字串，以及可選的以 B<-"
+"T> 或 B<-E> 指定的裝置作為引數。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:412
+msgid ""
+"Non-argument options that are duplicated either on the command line, in "
+"$B<MANOPT>, or both, are not harmful.  For options that require an argument, "
+"each duplication will override the previous argument value."
+msgstr ""
+"在命令列、$B<MANOPT> 中或兩者中重複的非引數選項是無害的。對於需要引數的選項，"
+"每次重複將覆寫先前的引數值。"
+
+#. type: SS
+#: ../../man/man1/man.man1:412
+#, no-wrap
+msgid "General options"
+msgstr "一般選項"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:430
+msgid ""
+"This option is normally issued as the very first option and resets "
+"B<%man%'s> behaviour to its default.  Its use is to reset those options that "
+"may have been set in $B<MANOPT>.  Any options that follow B<-D> will have "
+"their usual effect."
+msgstr ""
+"此選項通常作為第一個選項發出，並將 B<%man%> 的行為重設為其預設值。其用途是重"
+"設可能已在 $B<MANOPT> 中設定的選項。在 B<-D> 之後的任何選項將具有其通常效果。"
+
+#. type: TP
+#: ../../man/man1/man.man1:430
+#, no-wrap
+msgid "B<--warnings>[=I<warnings\\/>]"
+msgstr "B<--warnings>[=I<warnings\\/>]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:448
+msgid ""
+"Enable warnings from I<groff>.  This may be used to perform sanity checks on "
+"the source text of manual pages.  I<warnings> is a comma-separated list of "
+"warning names; if it is not supplied, the default is \"mac\".  To disable a "
+"I<groff> warning, prefix it with \"!\": for example, B<--warnings=mac,!"
+"break> enables warnings in the \"mac\" category and disables warnings in the "
+"\"break\" category.  See the \\(lqWarnings\\(rq node in B<info groff> for a "
+"list of available warning names."
+msgstr ""
+"啟用 I<groff> 的警告。這可用於對手動分頁的原始文字執行健全性檢查。"
+"I<warnings> 是以逗號分隔的警告名稱清單；如果未提供，預設為「mac」。要停用 "
+"I<groff> 警告，請在其前面加上「!」：例如，B<--warnings=mac,!break> 會啟用"
+"「mac」類別的警告並停用「break」類別的警告。請參閱 B<info groff> 中的 \\"
+"(lqWarnings\\(rq 節點以取得可用警告名稱的清單。"
+
+#. type: SS
+#: ../../man/man1/man.man1:448
+#, no-wrap
+msgid "Main modes of operation"
+msgstr "主要操作模式"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:457
+msgid ""
+"Approximately equivalent to B<%whatis%>.  Display a short description from "
+"the manual page, if available.  See B<%whatis%>(1)  for details."
+msgstr ""
+"大約等同於 B<%whatis%>。如果可用，顯示手動分頁的簡短描述。請參閱 "
+"B<%whatis%>(1) 以取得詳細資訊。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:466
+msgid ""
+"Approximately equivalent to B<%apropos%>.  Search the short manual page "
+"descriptions for keywords and display any matches.  See B<%apropos%>(1)  for "
+"details."
+msgstr ""
+"大約等同於 B<%apropos%>。在手動分頁的簡短描述中搜尋關鍵字並顯示任何相符項目。"
+"請參閱 B<%apropos%>(1) 以取得詳細資訊。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:476
+msgid ""
+"Search for text in all manual pages.  This is a brute-force search, and is "
+"likely to take some time; if you can, you should specify a section to reduce "
+"the number of pages that need to be searched.  Search terms may be simple "
+"strings (the default), or regular expressions if the B<--regex> option is "
+"used."
+msgstr ""
+"在所有手動分頁中搜尋文字。這是暴力搜尋，可能需要一些時間；如果可以，您應指定"
+"一個區段以減少需要搜尋的頁面數量。搜尋詞可以是簡單的字串（預設），或者如果使"
+"用了 B<--regex> 選項，則可以是正規表示法。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:483
+msgid ""
+"Note that this searches the I<sources> of the manual pages, not the rendered "
+"text, and so may include false positives due to things like comments in "
+"source files, or false negatives due to things like hyphens being written as "
+"\"\\e-\" in source files.  Searching the rendered text would be much slower."
+msgstr ""
+"請注意，這搜尋的是手動分頁的 I<sources>，而非轉譯後的文字，因此可能包含偽陽"
+"性，例如源檔案中的註解，或偽陰性，例如連字號在源檔案中寫成「\\e-」。搜尋轉譯"
+"後的文字會慢得多。"
+
+#.  Compressed nroff source files with a supported compression
+#.  extension will be decompressed by man prior to being displaying via the
+#.  usual filters.
+#. type: Plain text
+#: ../../man/man1/man.man1:495
+msgid ""
+"Activate \"local\" mode.  Format and display local manual files instead of "
+"searching through the system's manual collection.  Each manual page argument "
+"will be interpreted as an nroff source file in the correct format.  No cat "
+"file is produced.  If '-' is listed as one of the arguments, input will be "
+"taken from stdin."
+msgstr ""
+"啟用「區域」模式。格式並顯示區域手動檔案，而非透過系統的手動分頁集合進行搜"
+"尋。每個手動分頁引數將被解讀為正確格式的 nroff 源檔案。不產生 cat 檔案。如果"
+"「-」被列為其中一個引數，則將從 stdin 接收輸入。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:501
+msgid ""
+"If this option is not used, then B<%man%> will also fall back to "
+"interpreting manual page arguments as local file names if the argument "
+"contains a \"/\" character, since that is a good indication that the "
+"argument refers to a path on the file system."
+msgstr ""
+"如果未使用此選項，則 B<%man%> 也會退回將手動分頁引數解讀為區域檔案名稱，如果"
+"引數包含「/」字元，因為這很好地表示該引數指的是檔案系統中的路徑。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:509
+msgid ""
+"Don't actually display the manual page, but do print the location of the "
+"source nroff file that would be formatted.  If the B<-a> option is also "
+"used, then print the locations of all source files that match the search "
+"criteria."
+msgstr ""
+"不要實際顯示手動分頁，而是列印要格式的源 nroff 檔案的位置。如果同時使用 B<-"
+"a> 選項，則列印所有符合搜尋條件的源檔案的位置。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:517
+msgid ""
+"Don't actually display the manual page, but do print the location of the "
+"preformatted cat file that would be displayed.  If the B<-a> option is also "
+"used, then print the locations of all preformatted cat files that match the "
+"search criteria."
+msgstr ""
+"不要實際顯示手動分頁，而是列印要顯示的預先格式化的 cat 檔案的位置。如果同時使"
+"用 B<-a> 選項，則列印所有符合搜尋條件的預先格式化的 cat 檔案的位置。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:531
+msgid ""
+"If B<-w> and B<-W> are both used, then print both source file and cat file "
+"separated by a space.  If all of B<-w>, B<-W>, and B<-a> are used, then do "
+"this for each possible match."
+msgstr ""
+"如果同時使用 B<-w> 和 B<-W>，則列印源檔案和 cat 檔案，以空格分隔。如果同時使"
+"用 B<-w>、B<-W> 和 B<-a> 全部，則對每個可能的相符項目執行此動作。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:536
+msgid ""
+"This option is not for general use and should only be used by the "
+"B<%catman%> program."
+msgstr "此選項不供一般使用，僅供 B<%catman%> 程式使用。"
+
+#. type: TP
+#: ../../man/man1/man.man1:536
+#, no-wrap
+msgid "B<-R\\ >I<encoding>,\\ B<--recode>=I<encoding>"
+msgstr "B<-R\\ >I<encoding>,\\ B<--recode>=I<encoding>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:548
+msgid ""
+"Instead of formatting the manual page in the usual way, output its source "
+"converted to the specified I<encoding>.  If you already know the encoding of "
+"the source file, you can also use B<%manconv%>(1)  directly.  However, this "
+"option allows you to convert several manual pages to a single encoding "
+"without having to explicitly state the encoding of each, provided that they "
+"were already installed in a structure similar to a manual page hierarchy."
+msgstr ""
+"不要以通常方式格式化手動分頁，而是輸出轉換為指定 I<encoding> 的源。如果您已經"
+"知道源檔案的編碼，也可以直接使用 B<%manconv%>(1)。然而，此選項允許您將多個手"
+"動分頁轉換為單一編碼，而不需明確指定每個的編碼，前提是以安裝在類似手動分頁階"
+"層的結構中。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:553
+msgid ""
+"Consider using B<%man_recode%>(1)  instead for converting multiple manual "
+"pages, since it has an interface designed for bulk conversion and so can be "
+"much faster."
+msgstr ""
+"考慮使用 B<%man_recode%>(1) 來轉換多個手動分頁，因為它有為大量轉換設計的介"
+"面，因此可以更快。"
+
+#. type: SS
+#: ../../man/man1/man.man1:553
+#, no-wrap
+msgid "Finding manual pages"
+msgstr "尋找手動分頁"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:580
+msgid ""
+"If this system has access to other operating systems' manual pages, they can "
+"be accessed using this option.  To search for a manual page from NewOS's "
+"manual page collection, use the option B<-m> B<NewOS>."
+msgstr ""
+"如果此系統可以存取其他作業系統的手動分頁，則可以使用此選項存取。要從 NewOS 的"
+"手動分頁集合搜尋手動分頁，請使用選項 B<-m> B<NewOS>。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:591
+msgid ""
+"The I<system> specified can be a combination of comma delimited operating "
+"system names.  To include a search of the native operating system's manual "
+"pages, include the system name B<man> in the argument string.  This option "
+"will override the $B<SYSTEM> environment variable."
+msgstr ""
+"指定的 I<system> 可以是逗號分隔的作業系統名稱的組合。要包含原生作業系統的手動"
+"分頁搜尋，請在引數字串中包含系統名稱 B<man>。此選項將覆寫 $B<SYSTEM> 環境變"
+"數。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:604
+msgid ""
+"Specify an alternate manpath to use.  By default, B<%man%> uses B<%manpath%> "
+"derived code to determine the path to search.  This option overrides the "
+"$B<MANPATH> environment variable and causes option B<-m> to be ignored."
+msgstr ""
+"指定要使用的替代 manpath。預設情況下，B<%man%> 使用 B<%manpath%> 衍生程式碼來"
+"判斷搜尋路徑。此選項覆寫 $B<MANPATH> 環境變數，並導致忽略選項 B<-m>。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:611
+msgid ""
+"A path specified as a manpath must be the root of a manual page hierarchy "
+"structured into sections as described in the man-db manual (under \"The "
+"manual page system\").  To view manual pages outside such hierarchies, see "
+"the B<-l> option."
+msgstr ""
+"指定為 manpath 的路徑必須是以區段結構化的手動分頁階層的根，如 man-db 手冊中所"
+"述（在手動分頁系統下）。要查看此類階層之外的手動分頁，請參閱 B<-l> 選項。"
+
+#. type: TP
+#: ../../man/man1/man.man1:611
+#, no-wrap
+msgid "B<-S> I<list\\/>, B<-s> I<list\\/>, B<--sections=>I<list\\/>"
+msgstr "B<-S> I<list\\/>, B<-s> I<list\\/>, B<--sections=>I<list\\/>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:625
+msgid ""
+"The given I<list> is a colon- or comma-separated list of sections, used to "
+"determine which manual sections to search and in what order.  This option "
+"overrides the $B<MANSECT> environment variable.  (The B<-s> spelling is for "
+"compatibility with System V.)"
+msgstr ""
+"給定的 I<list> 是以冒號或逗號分隔的區段清單，用於判斷要搜尋哪些手動區段以及順"
+"序。此選項覆寫 $B<MANSECT> 環境變數。（B<-s> 拼法是與 System V 相容。）"
+
+#. type: TP
+#: ../../man/man1/man.man1:625
+#, no-wrap
+msgid "B<-e\\ >I<sub-extension>,\\ B<--extension=>I<sub-extension>"
+msgstr "B<-e\\ >I<sub-extension>,\\ B<--extension=>I<sub-extension>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:659
+msgid ""
+"Some systems incorporate large packages of manual pages, such as those that "
+"accompany the B<Tcl> package, into the main manual page hierarchy.  To get "
+"around the problem of having two manual pages with the same name such as "
+"B<exit>(3), the B<Tcl> pages were usually all assigned to section B<l>.  As "
+"this is unfortunate, it is now possible to put the pages in the correct "
+"section, and to assign a specific \"extension\" to them, in this case, "
+"B<exit>(3tcl).  Under normal operation, B<%man%> will display B<exit>(3)  in "
+"preference to B<exit>(3tcl).  To negotiate this situation and to avoid "
+"having to know which section the page you require resides in, it is now "
+"possible to give B<%man%> a I<sub-extension> string indicating which package "
+"the page must belong to.  Using the above example, supplying the option B<-"
+"e\\ tcl> to B<%man%> will restrict the search to pages having an extension "
+"of B<*tcl>."
+msgstr ""
+"某些系統將大型的手動分頁套件（例如 B<Tcl> 套件附帶的分頁）納入主要手動分頁階"
+"層。為了解決有兩個同名手動分頁（如 B<exit>(3)）的問題，B<Tcl> 分頁通常都被指"
+"派到區段 B<l>。由於這很不幸，現在可以將分頁放在正確的區段，並給它們指定特定的"
+"「延伸」，在此情況下是 B<exit>(3tcl)。在正常操作下，B<%man%> 會優先顯示 "
+"B<exit>(3) 而非 B<exit>(3tcl)。為了解決這種情況並避免必須知道所需頁面位於哪個"
+"區段，現在可以給 B<%man%> 一個 I<sub-extension> 字串，指示頁面必須屬於哪個套"
+"件。然後 B<%man%> 只會顯示屬於指定套件的手動分頁。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:663
+msgid "Ignore case when searching for manual pages.  This is the default."
+msgstr "搜尋手動分頁時忽略大小寫。這是預設。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:666
+msgid "Search for manual pages case-sensitively."
+msgstr "區分大小寫地搜尋手動分頁。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:676
+msgid ""
+"Show all pages with any part of either their names or their descriptions "
+"matching each I<page> argument as a regular expression, as with "
+"B<apropos>(1).  Since there is usually no reasonable way to pick a \"best\" "
+"page when searching for a regular expression, this option implies B<-a>."
+msgstr ""
+"顯示所有名稱或描述的任何部分與每個 I<page> 引數相符的頁面，如同 "
+"B<apropos>(1) 一樣作為正規表示法。由於在搜尋正規表示法時通常沒有合理的方法選"
+"擇「最佳」頁面，此選項暗示 B<-a>。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:691
+msgid ""
+"Show all pages with any part of either their names or their descriptions "
+"matching each I<page> argument using shell-style wildcards, as with "
+"B<apropos>(1)  B<--wildcard>.  The I<page> argument must match the entire "
+"name or description, or match on word boundaries in the description.  Since "
+"there is usually no reasonable way to pick a \"best\" page when searching "
+"for a wildcard, this option implies B<-a>."
+msgstr ""
+"顯示所有名稱或描述的任何部分與每個 I<page> 引數相符的頁面，使用殼層樣式萬用字"
+"元，如同 B<apropos>(1)  B<--wildcard>。I<page> 引數必須符合整個名稱或描述，或"
+"者在描述中的單字邊界上相符。由於在搜尋萬用字元時通常沒有合理的方法選擇「最"
+"佳」頁面，此選項暗示 B<-a>。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:700
+msgid ""
+"If the B<--regex> or B<--wildcard> option is used, match only page names, "
+"not page descriptions, as with B<whatis>(1).  Otherwise, no effect."
+msgstr ""
+"如果使用 B<--regex> 或 B<--wildcard> 選項，則只符合頁面名稱而非頁面描述，如"
+"同 B<whatis>(1)。否則，無效果。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:708
+msgid ""
+"By default, B<%man%> will exit after displaying the most suitable manual "
+"page it finds.  Using this option forces B<%man%> to display all the manual "
+"pages with names that match the search criteria."
+msgstr ""
+"預設情況下，B<%man%> 會在顯示找到的最合適手動分頁後退出。使用此選項會強制 "
+"B<%man%> 顯示所有名稱符合搜尋條件的手動分頁。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:716
+msgid ""
+"This option causes B<%man%> to update its database caches of installed "
+"manual pages.  This is only needed in rare situations, and it is normally "
+"better to run B<%mandb%>(8)  instead."
+msgstr ""
+"此選項會導致 B<%man%> 更新其已安裝手動分頁的資料庫快取。這只在少數情況下需"
+"要，通常最好改而執行 B<%mandb%>(8)。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:728
+msgid ""
+"By default, B<%man%> will try to interpret pairs of manual page names given "
+"on the command line as equivalent to a single manual page name containing a "
+"hyphen or an underscore.  This supports the common pattern of programs that "
+"implement a number of subcommands, allowing them to provide manual pages for "
+"each that can be accessed using similar syntax as would be used to invoke "
+"the subcommands themselves.  For example:"
+msgstr ""
+"預設情況下，B<%man%> 會嘗試將命令列上給定的一對手動分頁名稱解讀為等同於包含連"
+"字號或底線的單一手動分頁名稱。這支援實作多個子命令的程式的常見模式，允許它們"
+"為每個子頁面提供手動分頁，可以使用類似於呼叫子命令本身的語法來存取。例如："
+
+#. type: Plain text
+#: ../../man/man1/man.man1:737
+msgid "To disable this behaviour, use the B<--no-subpages> option."
+msgstr "要停用此行為，請使用 B<--no-subpages> 選項。"
+
+#. type: SS
+#: ../../man/man1/man.man1:744
+#, no-wrap
+msgid "Controlling formatted output"
+msgstr "控制格式化輸出"
+
+#. type: TP
+#: ../../man/man1/man.man1:745
+#, no-wrap
+msgid "B<-P\\ >I<pager>,\\ B<--pager=>I<pager>"
+msgstr "B<-P\\ >I<pager>,\\ B<--pager=>I<pager>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:766
+msgid ""
+"Specify which output pager to use.  By default, B<%man%> uses B<%pager%>, "
+"falling back to B<%cat%> if B<%pager%> is not found or is not executable.  "
+"This option overrides the $B<MANPAGER> environment variable, which in turn "
+"overrides the $B<PAGER> environment variable.  It is not used in conjunction "
+"with B<-f> or B<-k>."
+msgstr ""
+"指定要使用的輸出分頁器。預設情況下，B<%man%> 使用 B<%pager%>，如果找不到 "
+"B<%pager%> 或無法執行，則退回使用 B<%cat%>。此選項覆寫 $B<MANPAGER> 環境變"
+"數，該變數又會覆寫 $B<PAGER> 環境變數。它不與 B<-f> 或 B<-k> 一起使用。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:772 ../../man/man1/man.man1:1143
+msgid ""
+"The value may be a simple command name or a command with arguments, and may "
+"use shell quoting (backslashes, single quotes, or double quotes).  It may "
+"not use pipes to connect multiple commands; if you need that, use a wrapper "
+"script, which may take the file to display either as an argument or on "
+"standard input."
+msgstr ""
+"值可以是簡單命令名稱或帶引數的命令，可以使用殼層引號（反斜線、單引號或雙引"
+"號）。它不可以使用管線連接多個命令；如果需要，請使用包裝指令碼，它可以將要顯"
+"示的檔案作為引數或在標準輸入上接收。"
+
+#. type: TP
+#: ../../man/man1/man.man1:772
+#, no-wrap
+msgid "B<-r\\ >I<prompt>,\\ B<--prompt=>I<prompt>"
+msgstr "B<-r\\ >I<prompt>,\\ B<--prompt=>I<prompt>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:780
+msgid ""
+"If a recent version of B<less> is used as the pager, B<%man%> will attempt "
+"to set its prompt and some sensible options.  The default prompt looks like"
+msgstr ""
+"如果 B<less> 的最新版本被用作分頁器，B<%man%> 將嘗試設定其提示和一些合理的選"
+"項。預設提示看起來像"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:782
+msgid "B< Manual page>I< name>B<(>I<sec>B<) line>I< x>"
+msgstr "B< Manual page>I< name>B<(>I<sec>B<) line>I< x>"
+
+#. The default options are
+#. .BR \-six8 .
+#. The actual default will depend on your chosen
+#. .BR locale .
+#. type: Plain text
+#: ../../man/man1/man.man1:797
+msgid ""
+"where I<name> denotes the manual page name, I<sec> denotes the section it "
+"was found under and I<x> the current line number.  This is achieved by using "
+"the $B<LESS> environment variable."
+msgstr ""
+"其中 I<name> 表示手動分頁名稱，I<sec> 表示找到它的區段，I<x> 是目前的行號。這"
+"透過使用 $B<LESS> 環境變數來達成。"
+
+#. You may need to do this if your
+#. version of
+#. .B less
+#. rejects the default options or if you prefer a different prompt.
+#. type: Plain text
+#: ../../man/man1/man.man1:810
+msgid ""
+"Supplying B<-r> with a string will override this default.  The string may "
+"contain the text B<$MAN_PN> which will be expanded to the name of the "
+"current manual page and its section name surrounded by \"(\" and \")\".  The "
+"string used to produce the default could be expressed as"
+msgstr ""
+"提供帶有字串的 B<-r> 將覆寫此預設值。字串可以包含文字 B<$MAN_PN>，它將擴展為"
+"目前手動分頁的名稱和區段名稱，以「(」和「)」包圍。用來產生預設值的字串可以表"
+"示為"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:812
+msgid "B<\\e\\ Manual\\e\\ page\\e\\ \\e$MAN_PN\\e\\ ?ltline\\e\\ %lt?L/%L.:>"
+msgstr "B<\\e\\ Manual\\e\\ page\\e\\ \\e$MAN_PN\\e\\ ?ltline\\e\\ %lt?L/%L.:>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:814
+msgid "B<byte\\e\\ %bB?s/%s..?\\e\\ (END):?pB\\e\\ %pB\\e\\e%..>"
+msgstr "B<byte\\e\\ %bB?s/%s..?\\e\\ (END):?pB\\e\\ %pB\\e\\e%..>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:816
+msgid "B<(press h for help or q to quit)>"
+msgstr "B<(press h for help or q to quit)>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:831
+msgid ""
+"It is broken into three lines here for the sake of readability only.  For "
+"its meaning see the B<less>(1)  manual page.  The prompt string is first "
+"evaluated by the shell.  All double quotes, back-quotes and backslashes in "
+"the prompt must be escaped by a preceding backslash.  The prompt string may "
+"end in an escaped $ which may be followed by further options for less.  By "
+"default B<%man%> sets the B<-ix8> options."
+msgstr ""
+"這裡只是為了可讀性而將其分成三行。關於其含義，請參閱 B<less>(1) 手動分頁。提"
+"示字串首先由殼層評估。提示中的所有雙引號、反引號和反斜線必須由前面的反斜線跳"
+"脫。提示字串可以以跳脫的 $ 結尾，後面可以跟著 less 的進一步選項。預設情況下，"
+"B<%man%> 設定 B<-ix8> 選項。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:836
+msgid ""
+"The $B<MANLESS> environment variable described below may be used to set a "
+"default prompt string if none is supplied on the command line."
+msgstr ""
+"如果命令列未提供，下面描述的 $B<MANLESS> 環境變數可用來設定預設提示字串。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:862
+msgid ""
+"When viewing a pure I<ascii>(7)  manual page on a 7 bit terminal or terminal "
+"emulator, some characters may not display correctly when using the "
+"I<latin1>(7)  device description with B<GNU> B<nroff>.  This option allows "
+"pure I<ascii> manual pages to be displayed in I<ascii> with the I<latin1> "
+"device.  It will not translate any I<latin1> text.  The following table "
+"shows the translations performed: some parts of it may only be displayed "
+"properly when using B<GNU> B<nroff>'s I<latin1>(7)  device."
+msgstr ""
+"在 7 位元終端機或終端機模擬器上查看純 I<ascii>(7) 手動分頁時，使用 B<GNU> "
+"B<nroff> 的 I<latin1>(7) 裝置描述時，某些字元可能無法正確顯示。此選項允許純 "
+"I<ascii> 手動分頁以 I<latin1> 裝置顯示。它不會翻譯任何 I<latin1> 文字。下表顯"
+"示執行的轉換：其中某些部分可能僅在使用 B<GNU> B<nroff> 的 I<latin1>(7) 裝置時"
+"才能正確顯示。"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:871
+#, no-wrap
+msgid "Description"
+msgstr "描述"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:871
+#, no-wrap
+msgid "Octal"
+msgstr "八進位"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:873
+#, no-wrap
+msgid "continuation hyphen"
+msgstr "連續連字號"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:874
+#, no-wrap
+msgid "bullet (middle dot)"
+msgstr "項目符號（中點）"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:875
+#, no-wrap
+msgid "acute accent"
+msgstr "揚音符號"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:876
+#, no-wrap
+msgid "multiplication sign"
+msgstr "乘號"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:897
+msgid ""
+"If the I<latin1> column displays correctly, your terminal may be set up for "
+"I<latin1> characters and this option is not necessary.  If the I<latin1> and "
+"I<ascii> columns are identical, you are reading this page using this option "
+"or B<%man%> did not format this page using the I<latin1> device "
+"description.  If the I<latin1> column is missing or corrupt, you may need to "
+"view manual pages with this option."
+msgstr ""
+"如果 I<latin1> 欄顯示正確，您的終端機可能已設定為 I<latin1> 字元，因此不需要"
+"此選項。如果 I<latin1> 和 I<ascii> 欄相同，您正在使用此選項閱讀此頁面，或者 "
+"B<%man%> 未使用 I<latin1> 裝置描述格式化此頁面。如果 I<latin1> 欄遺失或損壞，"
+"您可能需要使用此選項查看手動分頁。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:908
+msgid ""
+"This option is ignored when using options B<-t>, B<-H>, B<-T>, or B<-Z> and "
+"may be useless for B<nroff> other than B<GNU's>."
+msgstr ""
+"使用選項 B<-t>、B<-H>、B<-T> 或 B<-Z> 時會忽略此選項，且對 B<GNU> 以外的 "
+"B<nroff> 可能無用。"
+
+#. type: TP
+#: ../../man/man1/man.man1:908
+#, no-wrap
+msgid "B<-E\\ >I<encoding>,\\ B<--encoding>=I<encoding>"
+msgstr "B<-E\\ >I<encoding>,\\ B<--encoding>=I<encoding>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:919
+msgid ""
+"Generate output for a character encoding other than the default.  For "
+"backward compatibility, I<encoding> may be an B<nroff> device such as "
+"B<ascii>, B<latin1>, or B<utf8> as well as a true character encoding such as "
+"B<UTF-8>."
+msgstr ""
+"產生非預設字元編碼的輸出。為了向下相容，I<encoding> 可以是 B<nroff> 裝置，例"
+"如 B<ascii>、B<latin1> 或 B<utf8>，也可以是真正的字元編碼，例如 B<UTF-8>。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:928
+msgid ""
+"Normally, B<nroff> will automatically hyphenate text at line breaks even in "
+"words that do not contain hyphens, if it is necessary to do so to lay out "
+"words on a line without excessive spacing.  This option disables automatic "
+"hyphenation, so words will only be hyphenated if they already contain "
+"hyphens."
+msgstr ""
+"通常，B<nroff> 會在換行時自動為文字斷字，即使在不包含連字號的字中，如果為了在"
+"一行上排列字而不產生過多的間距而有必要這樣做。此選項會停用自動斷字，因此只有"
+"在字中已包含連字號時才會斷字。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:937
+msgid ""
+"If you are writing a manual page and simply want to prevent B<nroff> from "
+"hyphenating a word at an inappropriate point, do not use this option, but "
+"consult the B<nroff> documentation instead; for instance, you can put \"\\e%"
+"\" inside a word to indicate that it may be hyphenated at that point, or put "
+"\"\\e%\" at the start of a word to prevent it from being hyphenated."
+msgstr ""
+"如果您正在撰寫手動分頁，只是想在防止 B<nroff> 在不適當的點斷字，請不要使用此"
+"選項，而是改而參考 B<nroff> 文件；例如，您可以在字內放置「\\e%」以表示可以在"
+"該點斷字，或在字開頭放置「\\e%」以防止斷字。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:944
+msgid ""
+"Normally, B<nroff> will automatically justify text to both margins.  This "
+"option disables full justification, leaving justified only to the left "
+"margin, sometimes called \"ragged-right\" text."
+msgstr ""
+"通常，B<nroff> 會自動對齊文字到兩邊邊界。此選項會停用完整對齊，只對齊左邊邊"
+"界，有時稱為「不整齊右邊」文字。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:951
+msgid ""
+"If you are writing a manual page and simply want to prevent B<nroff> from "
+"justifying certain paragraphs, do not use this option, but consult the "
+"B<nroff> documentation instead; for instance, you can use the \".na\", "
+"\".nf\", \".fi\", and \".ad\" requests to temporarily disable adjusting and "
+"filling."
+msgstr ""
+"如果您正在撰寫手動分頁，只是想在防止 B<nroff> 對齊某些段落，請不要使用此選"
+"項，而是改而參考 B<nroff> 文件；例如，您可以使用「.na」、「.nf」、「.fi」和"
+"「.ad」要求來暫時停用調整和填充。"
+
+#. type: TP
+#: ../../man/man1/man.man1:951
+#, no-wrap
+msgid "B<-p\\ >I<string>,\\ B<--preprocessor=>I<string>"
+msgstr "B<-p\\ >I<string>,\\ B<--preprocessor=>I<string>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:970
+msgid ""
+"Specify the sequence of preprocessors to run before B<nroff> or B<troff>/"
+"B<groff>.  Not all installations will have a full set of preprocessors.  "
+"Some of the preprocessors and the letters used to designate them are: B<eqn> "
+"(B<e>), B<grap> (B<g>), B<pic> (B<p>), B<tbl> (B<t>), B<vgrind> (B<v>), "
+"B<refer> (B<r>).  This option overrides the $B<MANROFFSEQ> environment "
+"variable.  B<%zsoelim%> is always run as the very first preprocessor."
+msgstr ""
+"指定在 B<nroff> 或 B<troff>/B<groff> 之前執行的預處理程式序列。並非所有安裝都"
+"有完整的預處理程式集。一些預處理程式及其指定字母為：B<eqn> (B<e>)、B<grap> "
+"(B<g>)、B<pic> (B<p>)、B<tbl> (B<t>)、B<vgrind> (B<v>)、B<refer> (B<r>)。此選"
+"項覆寫 $B<MANROFFSEQ> 環境變數。B<%zsoelim%> 一律作為第一個預處理程式執行。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:980
+msgid ""
+"Use I<%troff%> to format the manual page to stdout.  This option is not "
+"required in conjunction with B<-H>, B<-T>, or B<-Z>."
+msgstr ""
+"使用 I<%troff%> 將手動分頁格式化為 stdout。此選項不需要與 B<-H>、B<-T> 或 B<-"
+"Z> 一起使用。"
+
+#. type: TP
+#: ../../man/man1/man.man1:980
+#, no-wrap
+msgid "B<-T>[I<device\\/>], B<--troff-device>[=I<device\\/>]"
+msgstr "B<-T>[I<device\\/>], B<--troff-device>[=I<device\\/>]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:998
+msgid ""
+"This option is used to change B<groff> (or possibly B<troff's>)  output to "
+"be suitable for a device other than the default.  It implies B<-t>.  "
+"Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
+"B<utf8>, B<X75> and B<X100>."
+msgstr ""
+"此選項用於更改 B<groff>（或可能是 B<troff>）的輸出，使其適合非預設裝置。它暗"
+"示 B<-t>。範例（截至 groff 1.23.0）包括 B<dvi>、B<latin1>、B<pdf>、B<ps>、"
+"B<utf8>、B<X75> 和 B<X100>。"
+
+#. type: TP
+#: ../../man/man1/man.man1:998
+#, no-wrap
+msgid "B<-H>[I<browser\\/>], B<--html>[=I<browser\\/>]"
+msgstr "B<-H>[I<browser\\/>], B<--html>[=I<browser\\/>]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1014
+msgid ""
+"This option will cause B<groff> to produce HTML output, and will display "
+"that output in a web browser.  The choice of browser is determined by the "
+"optional I<browser> argument if one is provided, by the $B<BROWSER> "
+"environment variable, or by a compile-time default if that is unset (usually "
+"B<lynx>).  This option implies B<-t>, and will only work with B<GNU> "
+"B<troff>."
+msgstr ""
+"此選項會導致 B<groff> 產生 HTML 輸出，並在網頁瀏覽器中顯示該輸出。瀏覽器的選"
+"擇由選用的 I<browser> 引數（如果提供）、$B<BROWSER> 環境變數或編譯時間預設值"
+"（如果未設定，通常是 B<lynx>）決定。此選項暗示 B<-t>，並且只能與 B<GNU> "
+"B<troff> 一起使用。"
+
+#. type: TP
+#: ../../man/man1/man.man1:1014
+#, no-wrap
+msgid "B<-X>[I<dpi\\/>], B<--gxditview>[=I<dpi\\/>]"
+msgstr "B<-X>[I<dpi\\/>], B<--gxditview>[=I<dpi\\/>]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1028
+msgid ""
+"This option displays the output of B<groff> in a graphical window using the "
+"B<gxditview> program.  The I<dpi> (dots per inch) may be 75, 75-12, 100, or "
+"100-12, defaulting to 75; the -12 variants use a 12-point base font.  This "
+"option implies B<-T> with the X75, X75-12, X100, or X100-12 device "
+"respectively."
+msgstr ""
+"此選項使用 B<gxditview> 程式在圖形視窗中顯示 B<groff> 的輸出。I<dpi>（每英寸"
+"點數）可以是 75、75-12、100 或 100-12，預設為 75；-12 變體使用 12 點基本字"
+"型。此選項暗示分別使用 X75、X75-12、X100 或 X100-12 裝置的 B<-T>。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1044
+msgid ""
+"B<groff> will run B<troff> and then use an appropriate post-processor to "
+"produce output suitable for the chosen device.  If I<%troff%> is B<groff>, "
+"this option is passed to B<groff> and will suppress the use of a post-"
+"processor.  It implies B<-t>."
+msgstr ""
+"B<groff> 將執行 B<troff>，然後使用適當的後處理程式產生適合所選裝置的輸出。如"
+"果 I<%troff%> 是 B<groff>，此選項會傳遞給 B<groff>，並將抑制後處理程式的使"
+"用。它暗示 B<-t>。"
+
+#. type: SS
+#: ../../man/man1/man.man1:1044
+#, no-wrap
+msgid "Getting help"
+msgstr "取得說明"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1067
+msgid "A child process returned a non-zero exit status."
+msgstr "子處理程序傳回非零的結束狀態。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1070
+msgid ""
+"At least one of the pages/files/keywords didn't exist or wasn't matched."
+msgstr "至少有一個頁面/檔案/關鍵字不存在或不符合。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1077
+msgid ""
+"If $B<MANPATH> is set, its value is used as the path to search for manual "
+"pages."
+msgstr "如果已設定 $B<MANPATH>，其值會被用作搜尋手動分頁的路徑。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1096
+msgid ""
+"Every time B<man> invokes the formatter (B<nroff>, B<troff>, or B<groff>), "
+"it adds the contents of $B<MANROFFOPT> to the formatter's command line."
+msgstr ""
+"每次 B<man> 呼叫格式器（B<nroff>、B<troff> 或 B<groff>）時，它會將 "
+"$B<MANROFFOPT> 的內容新增到格式器的命令列。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1101
+msgid ""
+"For example, B<MANROFFOPT=-P-i> tells the formatter to use italic text "
+"(which is only supported by some terminals) rather than underlined text."
+msgstr ""
+"例如，B<MANROFFOPT=-P-i> 告訴格式器使用斜體文字（僅部分終端機支援）而非底線文"
+"字。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1108
+msgid ""
+"If $B<MANROFFSEQ> is set, its value is used to determine the set of "
+"preprocessors to pass each manual page through.  The default preprocessor "
+"list is system dependent."
+msgstr ""
+"如果已設定 $B<MANROFFSEQ>，其值會被用來決定要通過每個手動分頁的預處理程式集。"
+"預設預處理程式清單是系統相關的。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1120 ../../man/man8/catman.man8:88
+msgid ""
+"If $B<MANSECT> is set, its value is a colon-delimited list of sections and "
+"it is used to determine which manual sections to search and in what order.  "
+"The default is \"%sections%\", unless overridden by the B<SECTION> directive "
+"in I<%manpath_config_file%>."
+msgstr ""
+"如果已設定 $B<MANSECT>，其值是以冒號分隔的區段清單，用於判斷要搜尋哪些手動區"
+"段以及順序。預設是「%sections%」，除非被 I<%manpath_config_file%> 中的 "
+"B<SECTION> 指示詞覆寫。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1137
+msgid ""
+"If $B<MANPAGER> or $B<PAGER> is set ($B<MANPAGER> is used in preference), "
+"its value is used as the name of the program used to display the manual "
+"page.  By default, B<%pager%> is used, falling back to B<%cat%> if "
+"B<%pager%> is not found or is not executable."
+msgstr ""
+"如果已設定 $B<MANPAGER> 或 $B<PAGER>（優先使用 $B<MANPAGER>），其值會被用作顯"
+"示手動分頁的程式名稱。預設使用 B<%pager%>，如果找不到 B<%pager%> 或無法執行，"
+"則退回使用 B<%cat%>。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1162
+msgid ""
+"If $B<MANLESS> is set, its value will be used as the default prompt string "
+"for the B<less> pager, as if it had been passed using the B<-r> option (so "
+"any occurrences of the text B<$MAN_PN> will be expanded in the same way).  "
+"For example, if you want to set the prompt string unconditionally to \\(lqmy "
+"prompt string\\(rq, set $B<MANLESS> to \\(oqB<-Psmy\\ prompt\\ string>\\"
+"(cq.  Using the B<-r> option overrides this environment variable."
+msgstr ""
+"如果已設定 $B<MANLESS>，其值會被用作 B<less> 分頁器的預設提示字串，如同使用 "
+"B<-r> 選項傳遞一樣（因此任何出現的文字 B<$MAN_PN> 將以相同方式展開）。例如，"
+"如果您想要無條件地將提示字串設定為 \\(lqmy prompt string\\(rq，請將 "
+"$B<MANLESS> 設定為 \\(oqB<-Psmy\\ prompt\\ string>\\(cq。使用 B<-r> 選項會覆"
+"寫此環境變數。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1178
+msgid ""
+"If $B<BROWSER> is set, its value is a colon-delimited list of commands, each "
+"of which in turn is used to try to start a web browser for B<man> B<--"
+"html>.  In each command, I<%s> is replaced by a filename containing the HTML "
+"output from B<groff>, I<%%> is replaced by a single percent sign (%), and "
+"I<%c> is replaced by a colon (:)."
+msgstr ""
+"如果已設定 $B<BROWSER>，其值是以冒號分隔的命令清單，每個命令輪流用來嘗試為 "
+"B<man> B<--html> 啟動網頁瀏覽器。在每個命令中，I<%s> 會被 B<groff> 輸出的 "
+"HTML 檔案名稱取代，I<%%> 會被單一百分比符號（%）取代，I<%c> 會被冒號（:）取"
+"代。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1201
+msgid ""
+"If $B<MANOPT> is set, it will be parsed prior to B<%man%'s> command line and "
+"is expected to be in a similar format.  As all of the other B<%man%> "
+"specific environment variables can be expressed as command line options, and "
+"are thus candidates for being included in $B<MANOPT> it is expected that "
+"they will become obsolete.  N.B.  All spaces that should be interpreted as "
+"part of an option's argument must be escaped."
+msgstr ""
+"如果已設定 $B<MANOPT>，它將在 B<%man%> 的命令列之前被剖析，並且預期為類似格"
+"式。由於所有其他 B<%man%> 特有的環境變數都可以表示為命令列選項，因此成為包含"
+"在 $B<MANOPT> 的候選者，預期它們將被淘汰。注意：所有應解讀為選項引數一部分的"
+"空格都必須跳脫。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1215
+msgid ""
+"If $B<MANWIDTH> is set, its value is used as the line length for which "
+"manual pages should be formatted.  If it is not set, manual pages will be "
+"formatted with a line length appropriate to the current terminal (using the "
+"value of $B<COLUMNS>, and B<ioctl>(2)  if available, or falling back to 80 "
+"characters if neither is available).  Cat pages will only be saved when the "
+"default formatting can be used, that is when the terminal line length is "
+"between 66 and 80 characters."
+msgstr ""
+"如果已設定 $B<MANWIDTH>，其值會被用作格式化手動分頁的行長度。如果未設定，手動"
+"分頁將使用適合目前終端的行長度進行格式化（使用 $B<COLUMNS> 的值，如果可用則使"
+"用 B<ioctl>(2)，或者如果兩者都不可用則退回使用 80 個字元）。只有在可以使用預"
+"設格式化時，即終端行長度在 66 到 80 個字元之間時，才會儲存 Cat 頁面。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1226
+msgid ""
+"Normally, when output is not being directed to a terminal (such as to a file "
+"or a pipe), formatting characters are discarded to make it easier to read "
+"the result without special tools.  However, if $B<MAN_KEEP_FORMATTING> is "
+"set to any non-empty value, these formatting characters are retained.  This "
+"may be useful for wrappers around B<%man%> that can interpret formatting "
+"characters."
+msgstr ""
+"通常，當輸出不是導向終端機（例如檔案或管線）時，格式字元會被丟棄，以便更容易"
+"在沒有特殊工具的情況下閱讀結果。然而，如果 $B<MAN_KEEP_FORMATTING> 設定為任何"
+"非空值，這些格式字元會被保留。這對於可以解讀格式字元的 B<%man%> 包裝器可能很"
+"有用。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1239
+msgid ""
+"Normally, when output is being directed to a terminal (usually to a pager), "
+"any error output from the command used to produce formatted versions of "
+"manual pages is discarded to avoid interfering with the pager's display.  "
+"Programs such as B<groff> often produce relatively minor error messages "
+"about typographical problems such as poor alignment, which are unsightly and "
+"generally confusing when displayed along with the manual page.  However, "
+"some users want to see them anyway, so, if $B<MAN_KEEP_STDERR> is set to any "
+"non-empty value, error output will be displayed as usual."
+msgstr ""
+"通常，當輸出導向終端機（通常是分頁器）時，用來產生格式化手動分頁版本的命令的"
+"任何錯誤輸出都會被丟棄，以避免干擾分頁器的顯示。B<groff> 等程式經常產生關於排"
+"版問題（如對齊不佳）的相對次要錯誤訊息，這些訊息在手動分頁一同顯示時通常不美"
+"觀且令人困惑。然而，有些使用者無論如何都想看到它們，因此，如果 "
+"$B<MAN_KEEP_STDERR> 設定為任何非空值，錯誤輸出將如往常般顯示。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1251
+msgid ""
+"On Linux, B<%man%> normally confines subprocesses that handle untrusted data "
+"using a B<seccomp>(2)  sandbox.  This makes it safer to run complex parsing "
+"code over arbitrary manual pages.  If this goes wrong for some reason "
+"unrelated to the content of the page being displayed, you can set "
+"$B<MAN_DISABLE_SECCOMP> to any non-empty value to disable the sandbox."
+msgstr ""
+"在 Linux 上，B<%man%> 通常使用 B<seccomp>(2) 沙箱來限制處理不受信任資料的子處"
+"理程序。這使得在手動分頁上執行複雜的剖析程式碼更安全。如果由於與顯示頁面內容"
+"無關的某些原因而出現問題，您可以將 $B<MAN_DISABLE_SECCOMP> 設定為任何非空值以"
+"停用沙箱。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1259
+msgid ""
+"If the $B<PIPELINE_DEBUG> environment variable is set to \"1\", then "
+"B<%man%> will print debugging messages to standard error describing each "
+"subprocess it runs."
+msgstr ""
+"如果 $B<PIPELINE_DEBUG> 環境變數設定為「1」，則 B<%man%> 會將描述其執行的每個"
+"子處理程序的除錯訊息列印到標準錯誤。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1271
+msgid ""
+"Depending on system and implementation, either or both of $B<LANG> and "
+"$B<LC_MESSAGES> will be interrogated for the current message locale.  "
+"B<%man%> will display its messages in that locale (if available).  See "
+"B<setlocale>(3)  for precise details."
+msgstr ""
+"根據系統和實作，將詢問 $B<LANG> 和 $B<LC_MESSAGES> 中的一者或兩者以取得目前的"
+"訊息語系。B<%man%> 將在該語系中顯示其訊息（如果可用）。請參閱 "
+"B<setlocale>(3) 以取得精確詳細資訊。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1275 ../../man/man1/manpath.man1:114
+#: ../../man/man8/catman.man8:105 ../../man/man8/mandb.man8:189
+msgid "man-db configuration file."
+msgstr "man-db 設定檔。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1278
+msgid "A global manual page hierarchy."
+msgstr "全域手動分頁階層。"
+
+#. type: SH
+#: ../../man/man1/man.man1:1278
+#, no-wrap
+msgid "STANDARDS"
+msgstr "標準"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1280
+msgid "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
+msgstr "POSIX.1-2001、POSIX.1-2008、POSIX.1-2017。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1297
+msgid ""
+"Documentation for some packages may be available in other formats, such as "
+"B<info>(1)  or HTML."
+msgstr "某些套件的其他格式文件可能可用，例如 B<info>(1) 或 HTML。"
+
+#. type: SH
+#: ../../man/man1/man.man1:1297
+#, no-wrap
+msgid "HISTORY"
+msgstr "歷史"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1299
+msgid ""
+"1990, 1991 \\(en Originally written by John W.\\& Eaton (jwe@che.utexas.edu)."
+msgstr "1990、1991 \\(en 最初由 John W.\\& Eaton (jwe@che.utexas.edu) 撰寫。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1302
+msgid ""
+"Dec 23 1992: Rik Faith (faith@cs.unc.edu) applied bug fixes supplied by "
+"Willem Kasdorp (wkasdo@nikhefk.nikef.nl)."
+msgstr ""
+"1992 年 12 月 23 日：Rik Faith (faith@cs.unc.edu) 套用了 Willem Kasdorp "
+"(wkasdo@nikhefk.nikef.nl) 提供的錯誤修正。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1306
+msgid ""
+"30th April 1994 \\(en 23rd February 2000: Wilf.\\& "
+"(G.Wilford@ee.surrey.ac.uk)  has been developing and maintaining this "
+"package with the help of a few dedicated people."
+msgstr ""
+"1994 年 4 月 30 日至 2000 年 2 月 23 日：Wilf.\\& "
+"(G.Wilford@ee.surrey.ac.uk) 在少數熱心人士的協助下開發和維護此套件。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1310
+msgid ""
+"30th October 1996 \\(en 30th March 2001: Fabrizio Polacco "
+"E<lt>fpolacco@debian.orgE<gt> maintained and enhanced this package for the "
+"Debian project, with the help of all the community."
+msgstr ""
+"1996 年 10 月 30 日至 2001 年 3 月 30 日：Fabrizio Polacco "
+"E<lt>fpolacco@debian.orgE<gt> 在整個社群的協助下為 Debian 專案維護和增強此套"
+"件。"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1313
+msgid ""
+"31st March 2001 \\(en present day: Colin Watson "
+"E<lt>cjwatson@debian.orgE<gt> is now developing and maintaining man-db."
+msgstr ""
+"2001 年 3 月 31 日至今：Colin Watson E<lt>cjwatson@debian.orgE<gt> 目前正在開"
+"發和維護 man-db。"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:12
+msgid "%man_recode% - convert manual pages to another encoding"
+msgstr "%man_recode% - 將手動分頁轉換為另一種編碼"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:20
+msgid ""
+"B<%man_recode%> B<-t> I<to-code> {\\|B<--suffix=>I<suffix\\/>\\||\\|B<--in-"
+"place>\\|} [\\|B<-dqhV>\\|] [\\|I<filename>\\|]"
+msgstr ""
+"B<%man_recode%> B<-t> I<to-code> {\\|B<--suffix=>I<suffix\\/>\\||\\|B<--in-"
+"place>\\|} [\\|B<-dqhV>\\|] [\\|I<filename>\\|]"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:32
+msgid ""
+"B<%man_recode%> converts multiple manual pages from one encoding to another, "
+"guessing the appropriate input encoding for each one.  It is useful when "
+"permanently recoding pages written in legacy character sets, or in build "
+"systems that need to recode a set of pages to a single common encoding "
+"(usually UTF-8) for installation.  When converting many manual pages, this "
+"program is much faster than running B<%man% --recode> or B<%manconv%> on "
+"each page."
+msgstr ""
+"B<%man_recode%> 將多個手動分頁從一種編碼轉換到另一種編碼，猜測每個分頁適當的"
+"輸入編碼。這在永久重新編碼以舊字元集撰寫的分頁，或需要將一組分頁重新編碼為單"
+"一通用編碼（通常為 UTF-8）以安裝的建置系統時非常有用。在轉換許多手動分頁時，"
+"此程式在每個分頁上執行 B<%man% --recode> 或 B<%manconv%> 快得多。"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:36
+msgid ""
+"If an encoding declaration is found on the first line of a manual page, then "
+"that declaration is used as the input encoding for that page.  Failing that, "
+"the input encoding is guessed based on the file name."
+msgstr ""
+"如果在手動分頁的第一行找到編碼宣告，則該宣告會被用作該分頁的輸入編碼。如果找"
+"不到，則根據檔案名稱猜測輸入編碼。"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:38
+msgid "Encoding declarations have the following form:"
+msgstr "編碼宣告有以下格式："
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:46 ../../man/man1/manconv.man1:44
+msgid "or (if manual page preprocessors are also to be declared):"
+msgstr "或（如果也要宣告手動分頁預處理程式）："
+
+#. type: TP
+#: ../../man/man1/man-recode.man1:53
+#, no-wrap
+msgid "B<-t> I<encoding\\/>, B<--to-code=>I<encoding>"
+msgstr "B<-t> I<encoding\\/>, B<--to-code=>I<encoding>"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:57
+msgid "Convert manual pages to I<encoding>."
+msgstr "將手動分頁轉換為 I<encoding>。"
+
+#. type: TP
+#: ../../man/man1/man-recode.man1:57
+#, no-wrap
+msgid "B<--suffix=>I<suffix>"
+msgstr "B<--suffix=>I<suffix>"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:62
+msgid ""
+"Form each output file name by appending I<suffix> to the input file name, "
+"after removing any compression extension."
+msgstr ""
+"在移除任何壓縮延伸後，將 I<suffix> 附加到輸入檔案名稱來形成每個輸出檔案名稱。"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:66
+msgid ""
+"Overwrite each input file with the output, after removing any compression "
+"extension."
+msgstr "在移除任何壓縮延伸後，用輸出覆寫每個輸入檔案。"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:69 ../../man/man1/manconv.man1:64
+msgid "Do not issue error messages when the page cannot be converted."
+msgstr "當頁面無法轉換時，不發出錯誤訊息。"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:12
+msgid "%manconv% - convert manual page from one encoding to another"
+msgstr "%manconv% - 將手動分頁從一種編碼轉換為另一種編碼"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:20
+msgid ""
+"B<%manconv%> B<-f> [\\|I<from-code>\\|[:I<from-code>\\|.\\|.\\|.]\\|] B<-t> "
+"I<to-code> [\\|B<-dqhV>\\|] [\\|I<filename>\\|]"
+msgstr ""
+"B<%manconv%> B<-f> [\\|I<from-code>\\|[:I<from-code>\\|.\\|.\\|.]\\|] B<-t> "
+"I<to-code> [\\|B<-dqhV>\\|] [\\|I<filename>\\|]"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:30
+msgid ""
+"B<%manconv%> converts a manual page from one encoding to another, like "
+"B<iconv>.  Unlike B<iconv>, it can try multiple possible input encodings in "
+"sequence.  This is useful for manual pages installed in directories without "
+"an explicit encoding declaration, since they may be in UTF-8 or in a legacy "
+"character set."
+msgstr ""
+"B<%manconv%> 將手動分頁從一種編碼轉換為另一種編碼，就像 B<iconv>。與 "
+"B<iconv> 不同，它可以依序嘗試多種可能的輸入編碼。這對於安裝在沒有明確編碼宣告"
+"的目錄中的手動分頁很有用，因為它們可能是 UTF-8 或舊字元集。"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:36
+msgid ""
+"If an encoding declaration is found on the first line of the manual page, "
+"that declaration overrides any input encodings specified on B<%manconv%>'s "
+"command line.  Encoding declarations have the following form:"
+msgstr ""
+"如果在手動分頁的第一行找到編碼宣告，該宣告會覆寫 B<%manconv%> 命令列上指定的"
+"任何輸入編碼。編碼宣告有以下格式："
+
+#. type: TP
+#: ../../man/man1/manconv.man1:51
+#, no-wrap
+msgid "B<-f> I<encodings>, B<--from-code> I<encodings>"
+msgstr "B<-f> I<encodings>, B<--from-code> I<encodings>"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:57
+msgid ""
+"Try each of I<encodings> (a colon-separated list) in sequence as the input "
+"encoding.  The default is to guess likely input encodings based on the file "
+"name."
+msgstr ""
+"依序嘗試 I<encodings>（以冒號分隔的清單）作為輸入編碼。預設是根據檔案名稱猜測"
+"可能的輸入編碼。"
+
+#. type: TP
+#: ../../man/man1/manconv.man1:57
+#, no-wrap
+msgid "B<-t> I<encoding>, B<--to-code> I<encoding>"
+msgstr "B<-t> I<encoding>, B<--to-code> I<encoding>"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:61
+msgid "Convert the manual page to I<encoding>."
+msgstr "將手動分頁轉換為 I<encoding>。"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:16
+msgid "%manpath% - determine search path for manual pages"
+msgstr "%manpath% - 判斷手動分頁的搜尋路徑"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:23
+msgid ""
+"B<%manpath%> [\\|B<-qgdc?V>\\|] [\\|B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|] "
+"[\\|B<-C> I<file>\\|]"
+msgstr ""
+"B<%manpath%> [\\|B<-qgdc?V>\\|] [\\|B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|] "
+"[\\|B<-C> I<file>\\|]"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:33
+msgid ""
+"If $B<MANPATH> is set, B<%manpath%> will simply display its contents and "
+"issue a warning.  If not, B<%manpath%> will determine a suitable manual page "
+"hierarchy search path and display the results."
+msgstr ""
+"如果已設定 $B<MANPATH>，B<%manpath%> 將簡單地顯示其內容並行出警告。如果未設"
+"定，B<%manpath%> 將判斷合適的手動分頁階層搜尋路徑並顯示結果。"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:38
+msgid ""
+"The colon-delimited path is determined using information gained from the man-"
+"db configuration file \\(en (I<%manpath_config_file%>)  and the user's "
+"environment."
+msgstr ""
+"以冒號分隔的路徑是從 man-db 設定檔 \\(en (I<%manpath_config_file%>) 和使用者"
+"環境獲得資訊來判斷的。"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:42
+msgid "Do not issue warnings."
+msgstr "不發出警告。"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:50
+msgid ""
+"Produce a catpath as opposed to a manpath.  Once the manpath is determined, "
+"each path element is converted to its relative catpath."
+msgstr ""
+"產生 catpath 而非 manpath。一旦 manpath 確定，每個路徑元素都會轉換為其相對的 "
+"catpath。"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:54
+msgid ""
+"Produce a manpath consisting of all paths named as \"global\" within the man-"
+"db configuration file."
+msgstr "產生一個由 man-db 設定檔內名為「global」的所有路徑組成的 manpath。"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:63
+msgid ""
+"If this system has access to other operating systems' manual hierarchies, "
+"this option can be used to include them in the output of B<%manpath%>.  To "
+"include NewOS's manual page hierarchies use the option B<-m> B<NewOS>."
+msgstr ""
+"如果此系統可以存取其他作業系統的階層，此選項可用來將它們包含在 B<%manpath%> "
+"的輸出中。要包含 NewOS 的手動分頁階層，請使用選項 B<-m> B<NewOS>。"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:74
+msgid ""
+"The I<system> specified can be a combination of comma delimited operating "
+"system names.  To include the native operating system's manual page "
+"hierarchies, the system name B<man> must be included in the argument "
+"string.  This option will override the $B<SYSTEM> environment variable."
+msgstr ""
+"指定的 I<system> 可以是逗號分隔的作業系統名稱的組合。要包含原生作業系統的手動"
+"分頁階層，必須在引數字串中包含系統名稱 B<man>。此選項將覆寫 $B<SYSTEM> 環境變"
+"數。"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:95
+msgid ""
+"If $B<MANPATH> is set, B<%manpath%> displays its value rather than "
+"determining it on the fly."
+msgstr "如果已設定 $B<MANPATH>，B<%manpath%> 會顯示其價值而非即時判斷。"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:15
+msgid "%whatis% - display one-line manual page descriptions"
+msgstr "%whatis% - 顯示單行手動分頁描述"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:32
+msgid ""
+"B<%whatis%> [\\|B<-dlv?V>\\|] [\\|B<-r>\\||\\|B<-w>\\|] [\\|B<-s> "
+"I<list>\\|] [\\|B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|] [\\|B<-M> "
+"I<path>\\|] [\\|B<-L> I<locale>\\|] [\\|B<-C> I<file>\\|] I<name> \\&.\\|."
+"\\|."
+msgstr ""
+"B<%whatis%> [\\|B<-dlv?V>\\|] [\\|B<-r>\\||\\|B<-w>\\|] [\\|B<-s> "
+"I<list>\\|] [\\|B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|] [\\|B<-M> "
+"I<path>\\|] [\\|B<-L> I<locale>\\|] [\\|B<-C> I<file>\\|] I<name> \\&.\\|."
+"\\|."
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:39
+msgid ""
+"Each manual page has a short description available within it.  B<%whatis%> "
+"searches the manual page names and displays the manual page descriptions of "
+"any I<name> matched."
+msgstr ""
+"每個手動分頁都有一個簡短描述。B<%whatis%> 搜尋手動分頁名稱並顯示任何相符 "
+"I<name> 的手動分頁描述。"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:49
+msgid ""
+"I<name> may contain wildcards (B<-w>)  or be a regular expression (B<-r>).  "
+"Using these options, it may be necessary to quote the I<name> or escape "
+"(\\e) the special characters to stop the shell from interpreting them."
+msgstr ""
+"I<name> 可能包含萬用字元 (B<-w>) 或是正規表示法 (B<-r>)。使用這些選項時，可能"
+"需要對 I<name> 加上引號或跳脫 (\\e) 特殊字元，以防止殼層解讀它們。"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:61
+msgid ""
+"B<index> databases are used during the search, and are updated by the "
+"B<%mandb%> program.  Depending on your installation, this may be run by a "
+"periodic cron job, or may need to be run manually after new manual pages "
+"have been installed.  To produce an old style text B<whatis> database from "
+"the relative B<index> database, issue the command:"
+msgstr ""
+"B<index> 資料庫在搜尋期間使用，並由 B<%mandb%> 程式更新。根據您的安裝方式，這"
+"可能由週期性的 cron 工作執行，或者在安裝新手動分頁後可能需要手動執行。要從相"
+"對的 B<index> 資料庫產生舊式文字 B<whatis> 資料庫，請發出命令："
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:66
+msgid "B<%whatis% -M> I<manpath> B<-w '*' | sort E<gt>> I<manpath/whatis>"
+msgstr "B<%whatis% -M> I<manpath> B<-w '*' | sort E<gt>> I<manpath/whatis>"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:71
+msgid "where I<manpath> is a manual page hierarchy such as I</usr/man>."
+msgstr "其中 I<manpath> 是手動分頁階層，例如 I</usr/man>。"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:89
+msgid ""
+"Interpret each I<name> as a regular expression.  If a I<name> matches any "
+"part of a page name, a match will be made.  This option causes B<%whatis%> "
+"to be somewhat slower due to the nature of database searches."
+msgstr ""
+"將每個 I<name> 解讀為正規表示法。如果 I<name> 符合頁面名稱的任何部分，就會進"
+"行相符。由於資料庫搜尋的特性，此選項會導致 B<%whatis%> 稍慢。"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:100
+msgid ""
+"Interpret each I<name> as a pattern containing shell style wildcards.  For a "
+"match to be made, an expanded I<name> must match the entire page name.  This "
+"option causes B<%whatis%> to be somewhat slower due to the nature of "
+"database searches."
+msgstr ""
+"將每個 I<name> 解讀為包含殼層樣式萬用字元的模式。要進行相符，展開的 I<name> "
+"必須符合整個頁面名稱。由於資料庫搜尋的特性，此選項會導致 B<%whatis%> 稍慢。"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:131
+msgid ""
+"If this system has access to other operating systems' manual page names, "
+"they can be accessed using this option.  To search NewOS's manual page "
+"names, use the option B<-m> B<NewOS>."
+msgstr ""
+"如果此系統可以存取其他作業系統的手動分頁名稱，則可以使用此選項存取。要搜尋 "
+"NewOS 的手動分頁名稱，請使用選項 B<-m> B<NewOS>。"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:142
+msgid ""
+"The I<system> specified can be a combination of comma delimited operating "
+"system names.  To include a search of the native operating system's manual "
+"page names, include the system name B<man> in the argument string.  This "
+"option will override the $B<SYSTEM> environment variable."
+msgstr ""
+"指定的 I<system> 可以是逗號分隔的作業系統名稱的組合。要包含原生作業系統的手動"
+"分頁名稱搜尋，請在引數字串中包含系統名稱 B<man>。此選項將覆寫 $B<SYSTEM> 環境"
+"變數。"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:15
+msgid "%zsoelim% - satisfy .so requests in roff input"
+msgstr "%zsoelim% - 滿足 roff 輸入中的 .so 要求"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:20
+msgid "B<%zsoelim%> [\\|B<-CVh>\\|] [\\|I<file> \\&.\\|.\\|.\\|]"
+msgstr "B<%zsoelim%> [\\|B<-CVh>\\|] [\\|I<file> \\&.\\|.\\|.\\|]"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:26
+msgid ""
+"B<%zsoelim%> parses I<file> arguments, or if none are specified, its "
+"standard input for lines of the form:"
+msgstr ""
+"B<%zsoelim%> 剖析 I<file> 引數，如果未指定，則剖析其標準輸入以取得以下格式的"
+"行："
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:29
+msgid "B<.so> E<lt>\\|I<filename>\\|E<gt>"
+msgstr "B<.so> E<lt>\\|I<filename>\\|E<gt>"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:48
+msgid ""
+"These requests are replaced by the contents of the I<filename> specified.  "
+"If the request cannot be met, B<%zsoelim%> looks for I<filename.ext> where "
+"I<.ext> can be one of B<.gz>, B<.Z> or B<.z>.  Other extension types may be "
+"supported depending upon compile time options.  If the request can be met by "
+"a compressed file, this file is decompressed using an appropriate "
+"decompressor and its output is used to satisfy the request."
+msgstr ""
+"這些要求會被指定的 I<filename> 內容取代。如果無法滿足要求，B<%zsoelim%> 會尋"
+"找 I<filename.ext>，其中 I<.ext> 可以是 B<.gz>、B<.Z> 或 B<.z> 之一。根據編譯"
+"時間選項，可能支援其他延伸檔案類型。如果要求可由壓縮檔案滿足，則使用適當解壓"
+"縮程式解壓縮此檔案，並以其輸出滿足要求。"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:55
+msgid ""
+"Traditionally, B<soelim> programs were used to allow roff preprocessors to "
+"be able to preprocess the files referred to by the requests.  This "
+"particular version was written to circumvent problems created by support for "
+"compressed manual pages."
+msgstr ""
+"傳統上，B<soelim> 程式用來讓 roff 預處理程式能夠預處理要求所參考的檔案。此特"
+"定版本是為了規避支援壓縮手動分頁而產生的問題而撰寫的。"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:64
+msgid ""
+"This flag is available for compatibility with other B<soelim> programs.  Its "
+"use is to enable .so requests followed by something other than whitespace.  "
+"As this is already the default behaviour, it is ignored."
+msgstr ""
+"此旗標可與其他 B<soelim> 程式相容。其用途是啟用後接非空白字元的 .so 要求。由"
+"於這已是預設行為，因此被忽略。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:16
+msgid "manpath - format of the %manpath_config_file% file"
+msgstr "manpath - %manpath_config_file% 檔案的格式"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:21
+msgid ""
+"The manpath configuration file is used by the manual page utilities to "
+"assess users' manpaths at run time, to indicate which manual page "
+"hierarchies (manpaths) are to be treated as system hierarchies and to assign "
+"them directories to be used for storing cat files."
+msgstr ""
+"manpath 設定檔供手動分頁工具在執行時評估使用者的 manpaths，指示哪些手動分頁階"
+"層（manpaths）應視為系統階層，並為其指定用於儲存 cat 檔案的目錄。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:26
+msgid ""
+"If the environment variable $B<MANPATH> is already set, the information "
+"contained within %manpath_config_file% will not override it."
+msgstr ""
+"如果環境變數 $B<MANPATH> 已設定，%manpath_config_file% 中包含的資訊不會覆寫"
+"它。"
+
+#. type: SH
+#: ../../man/man5/manpath.man5:26
+#, no-wrap
+msgid "SEARCH PATH"
+msgstr "搜尋路徑"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:35
+msgid ""
+"By default, man-db examines the user's $B<PATH>.  For each I<path_element> "
+"found there, it adds I<manpath_element> to the search path."
+msgstr ""
+"預設情況下，man-db 檢查使用者的 $B<PATH>。對於找到的每個 I<path_element>，它"
+"會將 I<manpath_element> 新增到搜尋路徑。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:47
+msgid ""
+"If there is no B<MANPATH_MAP> line in the configuration file for a given "
+"I<path_element>, then it adds all of I<path_element/../man>, I<path_element/"
+"man>, I<path_element/../share/man>, and I<path_element/share/man> that exist "
+"as directories to the search path."
+msgstr ""
+"如果設定檔中給定的 I<path_element> 沒有 B<MANPATH_MAP> 列，則它會將所有以目錄"
+"形式存在的 I<path_element/../man>、I<path_element/man>、I<path_element/../"
+"share/man> 和 I<path_element/share/man> 新增到搜尋路徑。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:51
+msgid ""
+"It then adds any B<MANDATORY_MANPATH> entries from the configuration file to "
+"the search path."
+msgstr "然後它將設定檔中的任何 B<MANDATORY_MANPATH> 項目新增到搜尋路徑。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:73
+msgid ""
+"Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
+"variable is set, then that should consist of a sequence of operating system "
+"names separated by commas or colons.  This acts as a template, expanding the "
+"search path once more to allow access to other operating systems' manual "
+"pages: for each system name, man-db looks for that name as a subdirectory of "
+"each entry in the search path, and adds it to the final search path if it "
+"exists.  A system name of B<man> inserts the normal search path without "
+"subdirectories.  For example, if the search path would otherwise have been "
+"I</usr/share/man:/usr/local/man>, and $B<SYSTEM> is set to I<newOS:man>, "
+"then the final search path will be I</usr/share/man/newOS:\\:/usr/share/man:"
+"\\:/usr/local/man/newOS:\\:/usr/local/man>."
+msgstr ""
+"最後，如果使用 B<--systems> 選項或設定了 $B<SYSTEM> 環境變數，則應包含以逗號"
+"或冒號分隔的作業系統名稱序列。這作為模板，再次擴展搜尋路徑以允許存取其他作業"
+"系統的手動分頁：對於每個系統名稱，man-db 會在搜尋路徑的每個項目中尋找該名稱作"
+"為子目錄，如果存在，則將其新增到最終搜尋路徑。系統名稱 B<man> 會插入不含子目"
+"錄的正常搜尋路徑。例如，如果搜尋路徑原本會是 I</usr/share/man:/usr/local/"
+"man>，而 $B<SYSTEM> 設定為 I<newOS:man>，則最終搜尋路徑會是 I</usr/share/man/"
+"newOS:\\:/usr/share/man:\\:/usr/local/man>。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:83
+msgid ""
+"The $B<MANPATH> environment variable overrides man-db's default manual page "
+"search paths.  Most users should not need to set it.  Its syntax is similar "
+"to the $B<PATH> environment variable: it consists of a sequence of directory "
+"names separated by colons.  It overrides the default search path described "
+"above."
+msgstr ""
+"$B<MANPATH> 環境變數會覆寫 man-db 的預設手動分頁搜尋路徑。大多數使用者不需要"
+"設定它。其語法類似於 $B<PATH> 環境變數：它由以冒號分隔的目錄名稱序列組成。它"
+"會覆寫上述的預設搜尋路徑。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:96
+msgid ""
+"If the value of $B<MANPATH> starts with a colon, then the default search "
+"path is added at its start.  If the value of $B<MANPATH> ends with a colon, "
+"then the default search path is added at its end.  If the value of "
+"$B<MANPATH> contains a double colon (B<::>), then the default search path is "
+"inserted in the middle of the value, between the two colons."
+msgstr ""
+"如果 $B<MANPATH> 的值以冒號開頭，則預設搜尋路徑會加在其開頭。如果 "
+"$B<MANPATH> 的值以冒號結尾，則預設搜尋路徑會加在其結尾。如果 $B<MANPATH> 的值"
+"包含雙冒號（B<::>），則預設搜尋路徑會插入到值的兩個冒號中間。"
+
+#. type: SH
+#: ../../man/man5/manpath.man5:96
+#, no-wrap
+msgid "FORMAT"
+msgstr "格式"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:98
+msgid "The following field types are currently recognised:"
+msgstr "目前認可以下欄位類型："
+
+#. type: TP
+#: ../../man/man5/manpath.man5:98
+#, no-wrap
+msgid "B<#>I<\\ comment>"
+msgstr "B<#>I<\\ comment>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:103
+msgid ""
+"Blank lines or those beginning with a B<#> will be treated as comments and "
+"ignored."
+msgstr "空行或以 B<#> 開頭的行將被視為註解並忽略。"
+
+#. type: TP
+#: ../../man/man5/manpath.man5:103
+#, no-wrap
+msgid "B<MANDATORY_MANPATH>I<\\ manpath_element>"
+msgstr "B<MANDATORY_MANPATH>I<\\ manpath_element>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:110
+msgid ""
+"Lines of this form indicate manpaths that every automatically generated "
+"$B<MANPATH> should contain.  This will typically include I</usr/man>."
+msgstr ""
+"此格式的行表示每個自動產生的 $B<MANPATH> 應包含的 manpaths。這通常包括 I</"
+"usr/man>。"
+
+#. type: TP
+#: ../../man/man5/manpath.man5:110
+#, no-wrap
+msgid "B<MANPATH_MAP>I<\\ path_element\\ manpath_element>"
+msgstr "B<MANPATH_MAP>I<\\ path_element\\ manpath_element>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:124
+msgid ""
+"Lines of this form set up $B<PATH> to $B<MANPATH> mappings.  For each "
+"I<path_element> found in the user's $B<PATH>, I<manpath_element> will be "
+"added to the $B<MANPATH>."
+msgstr ""
+"此格式的行設定 $B<PATH> 到 $B<MANPATH> 的對應。對於在使用者 $B<PATH> 中找到的"
+"每個 I<path_element>，I<manpath_element> 會被新增到 $B<MANPATH>。"
+
+#. type: TP
+#: ../../man/man5/manpath.man5:124
+#, no-wrap
+msgid "B<MANDB_MAP >I<manpath_element >\\|[\\| I<catpath_element> \\|]"
+msgstr "B<MANDB_MAP >I<manpath_element >\\|[\\| I<catpath_element> \\|]"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:134
+msgid ""
+"Lines of this form indicate which manpaths are to be treated as system "
+"manpaths, and optionally where their cat files should be stored.  This field "
+"type is particularly important if B<man> is a setuid program, as (when in "
+"the system configuration file %manpath_config_file% rather than the per-user "
+"configuration file .manpath)  it indicates which manual page hierarchies to "
+"access as the setuid user and which as the invoking user."
+msgstr ""
+"此格式的行表示哪些 manpaths 應視為系統 manpaths，以及可選地它們的 cat 檔案應"
+"儲存在何處。如果 B<man> 是 setuid 程式，此欄位類型特別重要，因為（在系統設定"
+"檔 %manpath_config_file% 而非使用者設定檔 .manpath 中）它指示哪些手動分頁階層"
+"應以 setuid 使用者存取，哪些應以呼叫使用者存取。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:142
+msgid ""
+"The system manual page hierarchies are usually those stored under I</usr> "
+"such as I</usr/man>, I</usr/local/man> and I</usr/X11R6/man>."
+msgstr ""
+"系統手動分頁階層通常儲存在 I</usr> 下，例如 I</usr/man>、I</usr/local/man> "
+"和 I</usr/X11R6/man>。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:148
+msgid ""
+"If cat pages from a particular I<manpath_element> are not to be stored or "
+"are to be stored in the traditional location, I<catpath_element> may be "
+"omitted."
+msgstr ""
+"如果特定 I<manpath_element> 的 cat 頁面不儲存或儲存在傳統位置，則可省略 "
+"I<catpath_element>。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:157
+msgid ""
+"Traditional cat placement would be impossible for read only mounted manual "
+"page hierarchies and because of this it is possible to specify any valid "
+"directory hierarchy for their storage.  To observe the B<Linux FSSTND> the "
+"keyword B<FSSTND> can be used in place of an actual directory."
+msgstr ""
+"對於唯讀掛載的手動分頁階層，傳統的 cat 放置是不可能的，因此可以為其儲存指定任"
+"何有效的目錄階層。若要遵守 B<Linux FSSTND>，可以使用 B<FSSTND> 關鍵字代替實際"
+"目錄。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:166
+msgid ""
+"Unfortunately, it is necessary to specify B<all> system man tree paths, "
+"including alternate operating system paths such as I</usr/man/sun> and any "
+"B<NLS locale> paths such as I</usr/man/de_DE.88591>."
+msgstr ""
+"不幸的是，必須指定 B<all> 系統 man 樹狀路徑，包括替代作業系統路徑（如 I</usr/"
+"man/sun>）和任何 B<NLS locale> 路徑（如 I</usr/man/de_DE.88591>）。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:174
+msgid ""
+"As the information is parsed line by line in the order written, it is "
+"necessary for any manpath that is a sub-hierarchy of another hierarchy to be "
+"listed first, otherwise an incorrect match will be made.  An example is that "
+"I</usr/man/de_DE.88591> must come before I</usr/man>."
+msgstr ""
+"由於資訊是以寫入的順序逐行列析，任何作為其他階層的子階層的 manpath 都必須先列"
+"出，否則會進行不正確的相符。例如 I</usr/man/de_DE.88591> 必須在 I</usr/man> "
+"之前。"
+
+#. type: TP
+#: ../../man/man5/manpath.man5:174
+#, no-wrap
+msgid "B<DEFINE>I<\\ key\\ value>"
+msgstr "B<DEFINE>I<\\ key\\ value>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:184
+msgid ""
+"Lines of this form define miscellaneous configuration variables; see the "
+"default configuration file for those variables used by the manual pager "
+"utilities.  They include default paths to various programs (such as I<grep> "
+"and I<tbl>), and default sets of arguments to those programs."
+msgstr ""
+"此格式的行定義雜項設定變數；請參閱手動分頁工具使用的那些變數的預設設定檔。它"
+"們包括各種程式的預設路徑（例如 I<grep> 和 I<tbl>）以及那些程式的預設引數集。"
+
+#. type: TP
+#: ../../man/man5/manpath.man5:184
+#, no-wrap
+msgid "B<SECTION> I<section> .\\|.\\|."
+msgstr "B<SECTION> I<section> .\\|.\\|."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:192
+msgid ""
+"Lines of this form define the order in which manual sections should be "
+"searched.  If there are no B<SECTION> directives in the configuration file, "
+"the default is:"
+msgstr ""
+"此格式的行定義應搜尋手動區段的順序。如果設定檔中沒有 B<SECTION> 指示詞，則預"
+"設為："
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:202
+msgid ""
+"If multiple B<SECTION> directives are given, their section lists will be "
+"concatenated."
+msgstr "如果提供多個 B<SECTION> 指示詞，它們的區段清單將被串接。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:209
+msgid ""
+"If a particular extension is not in this list (say, 1mh) it will be "
+"displayed with the rest of the section it belongs to.  The effect of this is "
+"that you only need to explicitly list extensions if you want to force a "
+"particular order.  Sections with extensions should usually be adjacent to "
+"their main section (e.g.\\& \"1 1mh 8 ...\")."
+msgstr ""
+"如果特定延伸不在此清單中（例如 1mh），則會顯示在其所屬區段的其餘部分。效果"
+"是，只有當您想要強制特定順序時，才需要明確列出延伸。具有延伸的區段通常應與其"
+"主區段相鄰（例如「1 1mh 8 ...」）。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:212
+msgid "B<SECTIONS> is accepted as an alternative name for this directive."
+msgstr "B<SECTIONS> 被接受為此指示詞的替代名稱。"
+
+#. type: TP
+#: ../../man/man5/manpath.man5:213
+#, no-wrap
+msgid "B<MINCATWIDTH>I<\\ width>"
+msgstr "B<MINCATWIDTH>I<\\ width>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:219
+msgid ""
+"If the terminal width is less than I<width>, cat pages will not be created "
+"(if missing) or displayed.  The default is 80."
+msgstr ""
+"如果終端寬度小於 I<width>，則不會建立（如果遺失）或顯示 cat 頁面。預設值為 "
+"80。"
+
+#. type: TP
+#: ../../man/man5/manpath.man5:219
+#, no-wrap
+msgid "B<MAXCATWIDTH>I<\\ width>"
+msgstr "B<MAXCATWIDTH>I<\\ width>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:225
+msgid ""
+"If the terminal width is greater than I<width>, cat pages will not be "
+"created (if missing) or displayed.  The default is 80."
+msgstr ""
+"如果終端寬度大於 I<width>，則不會建立（如果遺失）或顯示 cat 頁面。預設值為 "
+"80。"
+
+#. type: TP
+#: ../../man/man5/manpath.man5:225
+#, no-wrap
+msgid "B<CATWIDTH>I<\\ width>"
+msgstr "B<CATWIDTH>I<\\ width>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:235
+msgid ""
+"If I<width> is non-zero, cat pages will always be formatted for a terminal "
+"of the given width, regardless of the width of the terminal actually being "
+"used.  This overrides B<MINCATWIDTH> and B<MAXCATWIDTH>."
+msgstr ""
+"如果 I<width> 非零，則 cat 頁面一律會針對指定寬度的終端進行格式化，不管實際使"
+"用的終端寬度為何。這會覆寫 B<MINCATWIDTH> 和 B<MAXCATWIDTH>。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:240
+msgid "This flag prevents B<%man%>(1)  from creating cat pages automatically."
+msgstr "此旗標防止 B<%man%>(1) 自動建立 cat 頁面。"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:244
+msgid ""
+"Unless the rules above are followed and observed precisely, the manual pager "
+"utilities will not function as desired.  The rules are overly complicated."
+msgstr ""
+"除非精確遵循和遵守上述規則，否則手動分頁工具將無法按預期運作。這些規則過於複"
+"雜。"
+
+#. type: Plain text
+#: ../../man/man8/accessdb.man8:16
+msgid ""
+"accessdb - dumps the content of a man-db database in a human readable format"
+msgstr "accessdb - 以可讀格式傾印 man-db 資料庫的內容"
+
+#. type: Plain text
+#: ../../man/man8/accessdb.man8:20
+msgid "B</usr/sbin/accessdb> [\\|B<-d?V>\\|] [I<E<lt>index-fileE<gt>>]"
+msgstr "B</usr/sbin/accessdb> [\\|B<-d?V>\\|] [I<E<lt>index-fileE<gt>>]"
+
+#. type: Plain text
+#: ../../man/man8/accessdb.man8:27
+msgid ""
+"B<accessdb> will output the data contained within a man-db database in a "
+"human readable form.  By default, it will dump the data from B</var/cache/"
+"man/index.E<lt>db-typeE<gt>,> where E<lt>db-typeE<gt> is dependent on the "
+"database library in use."
+msgstr ""
+"B<accessdb> 將以人類可讀的格式輸出 man-db 資料庫中包含的資料。預設情況下，它"
+"將傾印 B</var/cache/man/index.E<lt>db-typeE<gt>,> 中的資料，其中 E<lt>db-"
+"typeE<gt> 取決於使用的資料庫程式庫。"
+
+#. type: Plain text
+#: ../../man/man8/accessdb.man8:29
+msgid "Supplying an argument to accessdb will override this default."
+msgstr "向 accessdb 提供引數將覆寫此預設。"
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:15
+msgid "%catman% - create or update the pre-formatted manual pages"
+msgstr "%catman% - 建立或更新預先格式化的手動分頁"
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:24
+msgid ""
+"B<%catman%> [\\|B<-d?V>\\|] [\\|B<-M> I<path>\\|] [\\|B<-C> I<file>\\|] [\\|"
+"I<section>\\|] \\&.\\|.\\|."
+msgstr ""
+"B<%catman%> [\\|B<-d?V>\\|] [\\|B<-M> I<path>\\|] [\\|B<-C> I<file>\\|] [\\|"
+"I<section>\\|] \\&.\\|.\\|."
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:32
+msgid ""
+"B<%catman%> is used to create an up to date set of pre-formatted manual "
+"pages known as cat pages.  Cat pages are generally much faster to display "
+"than the original manual pages, but require extra storage space.  The "
+"decision to support cat pages is that of the local administrator, who must "
+"provide suitable directories to contain them."
+msgstr ""
+"B<%catman%> 用於建立一組最新的預先格式化的手動分頁，稱為 cat 頁面。Cat 頁面通"
+"常比原始手動分頁顯示得快，但需要額外的儲存空間。支援 cat 頁面的決定由本機管理"
+"員做出，他們必須提供合適的目錄來容納它們。"
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:49
+msgid ""
+"The options available to B<%catman%> are the manual page hierarchies and "
+"sections to pre-format.  The default hierarchies are those specified as "
+"system hierarchies in the man-db configuration file, and the default "
+"sections are either the colon-delimited contents of the environment variable "
+"$B<MANSECT> or the standard set compiled into B<%man%> if $B<MANSECT> is "
+"undefined.  Supplying B<%catman%> with a set of whitespace-delimited section "
+"names will override both of the above."
+msgstr ""
+"B<%catman%> 可用的選項是要預先格式化的手動分頁階層和區段。預設階層是 man-db "
+"設定檔中指定的系統階層，預設區段則是環境變數 $B<MANSECT> 中以冒號分隔的內容，"
+"或者如果 $B<MANSECT> 未定義，則是內建到 B<%man%> 中的標準集。向 B<%catman%> "
+"提供一組以空白分隔的區段名稱將覆寫上述兩者。"
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:55
+msgid ""
+"B<%catman%> makes use of the B<index> database cache associated with each "
+"hierarchy to determine which files need to be formatted."
+msgstr ""
+"B<%catman%> 利用與每個階層相關的 B<index> 資料庫快取來判斷哪些檔案需要格式"
+"化。"
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:64
+msgid ""
+"Specify an alternate colon-delimited manual page hierarchy search path.  By "
+"default, this is all paths indicated as system hierarchies in the man-db "
+"configuration file."
+msgstr ""
+"指定替代的以冒號分隔的手動分頁階層搜尋路徑。預設情況下，這是 man-db 設定檔中"
+"指示為系統階層的所有路徑。"
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:116 ../../man/man8/mandb.man8:207
+msgid "An alternate or FSSTND compliant global I<index> database cache."
+msgstr "替代或符合 FSSTND 的全域 I<index> 資料庫快取。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:17
+msgid "%mandb% - create or update the manual page index caches"
+msgstr "%mandb% - 建立或更新手動分頁索引快取"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:23
+msgid ""
+"B<%mandb%> [\\|B<-dqsucpt?V>\\|] [\\|B<-C> I<file>\\|] [\\|I<manpath>\\|]"
+msgstr ""
+"B<%mandb%> [\\|B<-dqsucpt?V>\\|] [\\|B<-C> I<file>\\|] [\\|I<manpath>\\|]"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:30
+msgid ""
+"B<%mandb%> [\\|B<-dqsut>\\|] [\\|B<-C> I<file>\\|] B<-f> I<filename>\\ .\\|."
+"\\|."
+msgstr ""
+"B<%mandb%> [\\|B<-dqsut>\\|] [\\|B<-C> I<file>\\|] B<-f> I<filename>\\ .\\|."
+"\\|."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:38
+msgid ""
+"B<%mandb%> is used to initialise or manually update B<index> database "
+"caches.  The caches contain information relevant to the current state of the "
+"manual page system and the information stored within them is used by the man-"
+"db utilities to enhance their speed and functionality."
+msgstr ""
+"B<%mandb%> 用於初始化或手動更新 B<index> 資料庫快取。快取包含與手動分頁系統目"
+"前狀態相關的資訊，其中儲存的資訊供 man-db 工具用來增強其速度和功能。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:46
+msgid ""
+"When creating or updating an B<index>, B<%mandb%> will warn of bad ROFF .so "
+"requests, bogus manual page filenames and manual pages from which the "
+"B<whatis> cannot be parsed."
+msgstr ""
+"在建立或更新 B<index> 時，B<%mandb%> 會警告不良的 ROFF .so 要求、偽造的手動分"
+"頁檔案名稱以及無法剖析 B<whatis> 的手動分頁。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:52
+msgid ""
+"Supplying B<%mandb%> with an optional colon-delimited path will override the "
+"internal system manual page hierarchy search path, determined from "
+"information found within the man-db configuration file."
+msgstr ""
+"向 B<%mandb%> 提供可選的以冒號分隔的路徑將覆寫內部系統手動分頁階層搜尋路徑，"
+"這是從 man-db 設定檔中找到的資訊判斷的。"
+
+#. type: SH
+#: ../../man/man8/mandb.man8:52
+#, no-wrap
+msgid "DATABASE CACHES"
+msgstr "資料庫快取"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:55
+msgid ""
+"B<%mandb%> can be compiled with support for any one of the following "
+"database types."
+msgstr "B<%mandb%> 可以編譯以支援以下任何一種資料庫類型。"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:59
+#, no-wrap
+msgid "Name"
+msgstr "名稱"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:59
+#, no-wrap
+msgid "Async"
+msgstr "非同步"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:59
+#, no-wrap
+msgid "Filename"
+msgstr "檔案名稱"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:61
+#, no-wrap
+msgid "Berkeley db"
+msgstr "Berkeley db"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:61 ../../man/man8/mandb.man8:62
+#, no-wrap
+msgid "Yes"
+msgstr "是"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:61
+#, no-wrap
+msgid "I<index.bt>"
+msgstr "I<index.bt>"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:62
+#, no-wrap
+msgid "GNU gdbm"
+msgstr "GNU gdbm"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:62
+#, no-wrap
+msgid "I<index.db>"
+msgstr "I<index.db>"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:63
+#, no-wrap
+msgid "UNIX ndbm"
+msgstr "UNIX ndbm"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:63
+#, no-wrap
+msgid "No"
+msgstr "否"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:63
+#, no-wrap
+msgid "I<index.(dir|pag)>"
+msgstr "I<index.(dir|pag)>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:74
+msgid ""
+"Those database types that support asynchronous updates provide enhanced "
+"speed at the cost of possible corruption in the event of unusual "
+"termination.  In an unusual case where this has occurred, it may be "
+"necessary to rerun B<%mandb%> with the B<-c> option to re-create the "
+"databases from scratch."
+msgstr ""
+"支援非同步更新的資料庫類型提供了增強的速度，代價是在不正常終止的情況下可能發"
+"生在不正常終止的情況下可能發生毀損。在不正常的情況下，可能需要重新執行 "
+"B<%mandb%> 並使用 B<-c> 選項從頭重新建立資料庫。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:81
+msgid "Produce no warnings."
+msgstr "不產生警告。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:85
+msgid ""
+"Do not spend time looking for or adding information to the databases "
+"regarding stray cats."
+msgstr "不要浪費時間尋找或新增有關流浪貓的資訊到資料庫。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:89
+msgid ""
+"Do not spend time checking for deleted manual pages and purging them from "
+"the databases."
+msgstr "不要浪費時間檢查已刪除的手動分頁並從資料庫中清除它們。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:101
+msgid ""
+"By default, B<%mandb%> will try to update any previously created databases.  "
+"If a database does not exist, it will create it.  This option forces "
+"B<%mandb%> to delete previous databases and re-create them from scratch, and "
+"implies B<--no-purge.> This may be necessary if a database becomes corrupt "
+"or if a new database storage scheme is introduced in the future."
+msgstr ""
+"預設情況下，B<%mandb%> 會嘗試更新任何先前建立的資料庫。如果資料庫不存在，它會"
+"建立一個。此選項強制 B<%mandb%> 刪除先前的資料庫並從頭重新建立，並暗示 B<--"
+"no-purge.> 如果資料庫毀損或未來引入新的資料庫儲存方案，這可能是必要的。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:105
+msgid ""
+"Create user databases only, even with write permissions necessary to create "
+"system databases."
+msgstr "只建立使用者資料庫，即使具有寫入權限以建立系統資料庫。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:111
+msgid ""
+"Perform correctness checks on manual pages in the hierarchy search path.  "
+"With this option, B<%mandb%> will not alter existing databases."
+msgstr ""
+"對階層搜尋路徑中的手動分頁執行正確性檢查。使用此選項時，B<%mandb%> 將不會更改"
+"現有資料庫。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:125
+msgid ""
+"Update only the entries for the given filename.  This option is not for "
+"general use; it is used internally by B<%man%> when it has been compiled "
+"with the B<MAN_DB_UPDATES> option and finds that a page is out of date.  It "
+"implies B<-p> and disables B<-c> and B<-s>."
+msgstr ""
+"只更新指定檔案名稱的項目。此選項不供一般使用；它在 B<%man%> 以 "
+"B<MAN_DB_UPDATES> 選項編譯時使用，並行現頁面過期時。它暗示 B<-p> 並停用 B<-"
+"c> 和 B<-s>。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:132
+msgid "Show the usage message, then exit."
+msgstr "顯示用法訊息，然後退出。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:138
+msgid "Show the version, then exit."
+msgstr "顯示版本，然後退出。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:145
+msgid "Usage, syntax, or configuration file error."
+msgstr "用法、語法或設定檔錯誤。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:151
+msgid "A child process failed."
+msgstr "子處理程序失敗。"
+
+#. type: SH
+#: ../../man/man8/mandb.man8:151
+#, no-wrap
+msgid "DIAGNOSTICS"
+msgstr "診斷"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:153
+msgid "The following warning messages can be emitted during database building."
+msgstr "在資料庫建置期間可能發出以下警告訊息。"
+
+#. type: TP
+#: ../../man/man8/mandb.man8:153
+#, no-wrap
+msgid "B<E<lt>filenameE<gt>: whatis parse for page(sec) failed>"
+msgstr "B<E<lt>filenameE<gt>: whatis parse for page(sec) failed>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:164
+msgid ""
+"An attempt to extract whatis line(s) from the given E<lt>filenameE<gt> "
+"failed.  This is usually due to a poorly written manual page, but if many "
+"such messages are emitted it is likely that the system contains non-standard "
+"manual pages which are incompatible with the man-db whatis parser.  See the "
+"B<WHATIS PARSING> section in B<lexgrog>(1)  for more information."
+msgstr ""
+"嘗試從指定的 E<lt>filenameE<gt> 擷取 whatis 行失敗。這通常是由於撰寫不佳的手"
+"動分頁，但如果發出許多此類訊息，則系統可能包含與 man-db whatis 剖析器不相容的"
+"非標準手動分頁。請參閱 B<lexgrog>(1) 中的 B<WHATIS PARSING> 區段以取得更多資"
+"訊。"
+
+#. type: TP
+#: ../../man/man8/mandb.man8:164
+#, no-wrap
+msgid "B<E<lt>filenameE<gt>: is a dangling symlink>"
+msgstr "B<E<lt>filenameE<gt>: is a dangling symlink>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:169
+msgid ""
+"E<lt>filenameE<gt> does not exist but is referenced by a symbolic link.  "
+"Further diagnostics are usually emitted to identify the E<lt>filenameE<gt> "
+"of the offending link."
+msgstr ""
+"E<lt>filenameE<gt> 不存在但被符號連結參考。通常會發出進一步的診斷以識別有問題"
+"的連結的 E<lt>filenameE<gt>。"
+
+#. type: TP
+#: ../../man/man8/mandb.man8:169
+#, no-wrap
+msgid "B<E<lt>filenameE<gt>: bad symlink or ROFF `.so' request>"
+msgstr "B<E<lt>filenameE<gt>: bad symlink or ROFF `.so' request>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:173
+msgid ""
+"E<lt>filenameE<gt> is either a symbolic link to, or contains a ROFF include "
+"request to, a non existent file."
+msgstr ""
+"E<lt>filenameE<gt> 要不是符號連結，就是包含對不存在檔案的 ROFF 引入要求。"
+
+#. type: TP
+#: ../../man/man8/mandb.man8:173
+#, no-wrap
+msgid "B<E<lt>filenameE<gt>: ignoring bogus filename>"
+msgstr "B<E<lt>filenameE<gt>: ignoring bogus filename>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:179
+msgid ""
+"The E<lt>filenameE<gt> may or may not be a valid manual page but its name is "
+"invalid.  This is usually due to a manual page with sectional extension "
+"E<lt>xE<gt> being put in manual page section E<lt>yE<gt>."
+msgstr ""
+"E<lt>filenameE<gt> 可能是也可能不是有效的手動分頁，但其名稱無效。這通常是由於"
+"將包含區段延伸 E<lt>xE<gt> 的手動分頁放入手動分頁區段 E<lt>yE<gt> 中。"
+
+#. type: TP
+#: ../../man/man8/mandb.man8:179
+#, no-wrap
+msgid "B<E<lt>filename_maskE<gt>: competing extensions>"
+msgstr "B<E<lt>filename_maskE<gt>: competing extensions>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:185
+msgid ""
+"The wildcard E<lt>filename_maskE<gt> is not unique.  This is usually caused "
+"by the existence of both a compressed and uncompressed version of the same "
+"manual page.  All but the most recent are ignored."
+msgstr ""
+"萬用字元 E<lt>filename_maskE<gt> 不是唯一的。這通常是由於同時存在相同手動分頁"
+"的壓縮和非壓縮版本。除最近以外的所有版本都會被忽略。"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:196
+msgid "Older locations for the database cache included:"
+msgstr "資料庫快取的舊位置包括："
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:217
+msgid ""
+"The B<WHATIS PARSING> section formerly in this manual page is now part of "
+"B<lexgrog>(1)."
+msgstr ""
+"原先在手動分頁中的 B<WHATIS PARSING> 區段現在是 B<lexgrog>(1) 的一部分。"

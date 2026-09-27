@@ -36,7 +36,8 @@ POFILES = \
 	po/sv.po \
 	po/tr.po \
 	po/uk.po \
-	po/zh_CN.po
+	po/zh_CN.po \
+	po/zh_TW.po
 
 EXTRA_DIST = po4a.cfg Locale/Po4a/Manext.pm po/$(DOMAIN).pot $(POFILES)
 

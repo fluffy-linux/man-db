@@ -551,6 +551,7 @@ AC_CONFIG_FILES([Makefile
 	man/tr/Makefile
 	man/uk/Makefile
 	man/zh_CN/Makefile
+	man/zh_TW/Makefile
 	manual/Makefile
 	libdb/Makefile
 	docs/Makefile
