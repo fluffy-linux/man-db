@@ -94,10 +94,6 @@ static MYDBM_FILE dbf_close_post_fork;
 static char *manp;
 static const char **sections;
 
-const char *argp_program_version = "catman " PACKAGE_VERSION;
-const char *argp_program_bug_address = PACKAGE_BUGREPORT;
-error_t argp_err_exit_status = FAIL;
-
 static const char args_doc[] = N_ ("[SECTION...]");
 
 static struct argp_option options[] = {
@@ -360,6 +356,9 @@ int main (int argc, char *argv[])
 	const char **sp;
 
 	set_program_name (argv[0]);
+	argp_program_version = "catman " PACKAGE_VERSION;
+	argp_program_bug_address = PACKAGE_BUGREPORT;
+	argp_err_exit_status = FAIL;
 
 	init_debug ();
 	pipeline_install_post_fork (post_fork);

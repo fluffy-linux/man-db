@@ -54,10 +54,6 @@ static const char *cat_root;
 
 static char *database;
 
-const char *argp_program_version = "accessdb " PACKAGE_VERSION;
-const char *argp_program_bug_address = PACKAGE_BUGREPORT;
-error_t argp_err_exit_status = FAIL;
-
 static const char args_doc[] = N_ ("[MAN DATABASE]");
 static const char doc[] = "\v" N_ ("The man database defaults to %s%s.");
 
@@ -116,6 +112,9 @@ int main (int argc, char *argv[])
 	int ret = OK;
 
 	set_program_name (argv[0]);
+	argp_program_version = "accessdb " PACKAGE_VERSION;
+	argp_program_bug_address = PACKAGE_BUGREPORT;
+	argp_err_exit_status = FAIL;
 
 	init_debug ();
 	init_locale ();

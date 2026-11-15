@@ -50,10 +50,6 @@ static bool regex_opt = false;
 static bool wildcard = false;
 static char **remaining_args;
 
-const char *argp_program_version = "globbing " PACKAGE_VERSION;
-const char *argp_program_bug_address = PACKAGE_BUGREPORT;
-error_t argp_err_exit_status = FAIL;
-
 static const char args_doc[] = N_ ("PATH SECTION NAME");
 
 static struct argp_option options[] = {
@@ -112,6 +108,9 @@ int main (int argc, char **argv)
 	int i;
 
 	set_program_name (argv[0]);
+	argp_program_version = "globbing " PACKAGE_VERSION;
+	argp_program_bug_address = PACKAGE_BUGREPORT;
+	argp_err_exit_status = FAIL;
 
 	init_debug ();
 	init_locale ();

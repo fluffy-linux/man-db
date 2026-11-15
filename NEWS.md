@@ -6,6 +6,8 @@ Fixes:
  * `man -T` no longer implies `-t` if the given device is suitable for use
    with `nroff`.
  * Fix test failures with groff 1.25.0.
+ * Fix test failures with `-fsanitize=address` and
+   `ASAN_OPTIONS=detect_leaks=0`.
 
 man-db 2.13.1 (2 May 2025)
 ==========================

@@ -67,10 +67,6 @@ static const char *encoding = NULL;
 static char **files;
 static int num_files;
 
-const char *argp_program_version = "lexgrog " PACKAGE_VERSION;
-const char *argp_program_bug_address = PACKAGE_BUGREPORT;
-error_t argp_err_exit_status = FAIL;
-
 static const char args_doc[] = N_ ("FILE...");
 static const char doc[] = "\v" N_ ("The defaults are --man and --whatis.");
 
@@ -159,6 +155,9 @@ int main (int argc, char **argv)
 	bool some_failed = false;
 
 	set_program_name (argv[0]);
+	argp_program_version = "lexgrog " PACKAGE_VERSION;
+	argp_program_bug_address = PACKAGE_BUGREPORT;
+	argp_err_exit_status = FAIL;
 
 	init_debug ();
 	pipeline_install_post_fork (pop_all_cleanups);

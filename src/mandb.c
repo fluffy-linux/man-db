@@ -101,10 +101,6 @@ struct tried_catdirs_entry {
 	bool seen;
 };
 
-const char *argp_program_version = "mandb " PACKAGE_VERSION;
-const char *argp_program_bug_address = PACKAGE_BUGREPORT;
-error_t argp_err_exit_status = FAIL;
-
 static const char args_doc[] = N_ ("[MANPATH]");
 
 static struct argp_option options[] = {
@@ -855,6 +851,9 @@ int main (int argc, char *argv[])
 #endif
 
 	set_program_name (argv[0]);
+	argp_program_version = "mandb " PACKAGE_VERSION;
+	argp_program_bug_address = PACKAGE_BUGREPORT;
+	argp_err_exit_status = FAIL;
 
 	init_debug ();
 	pipeline_install_post_fork (pop_all_cleanups);

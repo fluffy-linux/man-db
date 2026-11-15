@@ -55,10 +55,6 @@ static bool cat = false;
 static bool global = false;
 static const char *alt_system = "";
 
-const char *argp_program_version = "manpath " PACKAGE_VERSION;
-const char *argp_program_bug_address = PACKAGE_BUGREPORT;
-error_t argp_err_exit_status = FAIL;
-
 static struct argp_option options[] = {
         OPT ("catpath", 'c', 0, N_ ("show relative catpaths")),
         OPT ("global", 'g', 0, N_ ("show the entire global manpath")),
@@ -111,6 +107,9 @@ int main (int argc, char *argv[])
 	char *path_string;
 
 	set_program_name (argv[0]);
+	argp_program_version = "manpath " PACKAGE_VERSION;
+	argp_program_bug_address = PACKAGE_BUGREPORT;
+	argp_err_exit_status = FAIL;
 
 	init_debug ();
 	init_locale ();

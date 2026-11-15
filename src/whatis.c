@@ -114,10 +114,6 @@ static char *multiple_locale = NULL, *internal_locale;
 
 static gl_set_t display_seen = NULL;
 
-const char *argp_program_version; /* initialised in main */
-const char *argp_program_bug_address = PACKAGE_BUGREPORT;
-error_t argp_err_exit_status = FAIL;
-
 static const char args_doc[] = N_ ("KEYWORD...");
 static const char apropos_doc[] =
         "\v" N_ ("The --regex option is enabled by default.");
@@ -864,6 +860,8 @@ int main (int argc, char *argv[])
 		}
 	}
 	free (program_base_name);
+	argp_program_bug_address = PACKAGE_BUGREPORT;
+	argp_err_exit_status = FAIL;
 
 	init_debug ();
 	pipeline_install_post_fork (pop_all_cleanups);
