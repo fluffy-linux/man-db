@@ -2780,7 +2780,7 @@ msgid ""
 "B<%manconv%> B<-f> [\\|I<from-code>\\|[:I<from-code>\\|.\\|.\\|.]\\|] B<-t> "
 "I<to-code> [\\|B<-dqhV>\\|] [\\|I<filename>\\|]"
 msgstr ""
-"B<%manconv%> B<-f> [\\]I<código-origen>\\|[:I<código-origen>\\|.\\|.\\|.]"
+"B<%manconv%> B<-f> [\\|I<código-origen>\\|[:I<código-origen>\\|.\\|.\\|.]"
 "\\|] B<-t> I<código-destino> [\\|B<-dqhV>\\|] [\\|I<nombrearchivo>\\|]"
 
 #. type: Plain text
