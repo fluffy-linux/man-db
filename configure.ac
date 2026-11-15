@@ -540,6 +540,7 @@ AC_CONFIG_FILES([Makefile
 	man/it/Makefile
 	man/ja/Makefile
 	man/ko/Makefile
+	man/lv/Makefile
 	man/nl/Makefile
 	man/pl/Makefile
 	man/pt/Makefile

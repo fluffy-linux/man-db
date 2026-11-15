@@ -1,0 +1,3802 @@
+# Latvian translation of man-db-manpages.
+# Copyright (C) 2026 Colin Watson (msgids)
+# This file is distributed under the same license as the man-db package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
+"POT-Creation-Date: 2025-04-21 18:50+0100\n"
+"PO-Revision-Date: 2026-11-10 21:33+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
+"Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
+"n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#. type: TH
+#: ../../man/man1/apropos.man1:12 ../../man/man1/lexgrog.man1:44
+#: ../../man/man1/man.man1:15 ../../man/man1/man-recode.man1:9
+#: ../../man/man1/manconv.man1:9 ../../man/man1/manpath.man1:13
+#: ../../man/man1/whatis.man1:12 ../../man/man1/zsoelim.man1:12
+#: ../../man/man8/accessdb.man8:12 ../../man/man8/catman.man8:12
+#: ../../man/man8/mandb.man8:14
+#, no-wrap
+msgid "Manual pager utils"
+msgstr "Rokasgrāmatu lapotāja rīki"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:13 ../../man/man1/lexgrog.man1:45
+#: ../../man/man1/man.man1:16 ../../man/man1/man-recode.man1:10
+#: ../../man/man1/manconv.man1:10 ../../man/man1/manpath.man1:14
+#: ../../man/man1/whatis.man1:13 ../../man/man1/zsoelim.man1:13
+#: ../../man/man5/manpath.man5:14 ../../man/man8/accessdb.man8:13
+#: ../../man/man8/catman.man8:13 ../../man/man8/mandb.man8:15
+#, no-wrap
+msgid "NAME"
+msgstr "NOSAUKUMS"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:15
+msgid "%apropos% - search the manual page names and descriptions"
+msgstr "%apropos% - meklēt rokasgrāmatas lapu nosaukumos un aprakstos"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:15 ../../man/man1/lexgrog.man1:47
+#: ../../man/man1/man.man1:18 ../../man/man1/man-recode.man1:12
+#: ../../man/man1/manconv.man1:12 ../../man/man1/manpath.man1:16
+#: ../../man/man1/whatis.man1:15 ../../man/man1/zsoelim.man1:15
+#: ../../man/man8/accessdb.man8:16 ../../man/man8/catman.man8:15
+#: ../../man/man8/mandb.man8:17
+#, no-wrap
+msgid "SYNOPSIS"
+msgstr "KOPSAVILKUMS"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:32
+msgid ""
+"B<%apropos%> [\\|B<-dalv?V>\\|] [\\|B<-e>\\||\\|B<-w>\\||\\|B<-r>\\|] [\\|B<-"
+"s> I<list>\\|] [\\|B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|] [\\|B<-M> "
+"I<path>\\|] [\\|B<-L> I<locale>\\|] [\\|B<-C> I<file>\\|] I<keyword> \\&.\\|."
+"\\|."
+msgstr ""
+"B<%apropos%> [\\|B<-dalv?V>\\|] [\\|B<-e>\\||\\|B<-w>\\||\\|B<-r>\\|] [\\|B<-"
+"s> I<saraksts>\\|] [\\|B<-m> I<sistēma>\\|[\\|,.\\|.\\|.\\|]\\|] [\\|B<-M> "
+"I<ceļš>\\|] [\\|B<-L> I<lokāle>\\|] [\\|B<-C> I<fails>\\|] I<atslēgvārds> "
+"\\&.\\|.\\|."
+
+#. type: SH
+#: ../../man/man1/apropos.man1:32 ../../man/man1/lexgrog.man1:55
+#: ../../man/man1/man.man1:60 ../../man/man1/man-recode.man1:20
+#: ../../man/man1/manconv.man1:20 ../../man/man1/manpath.man1:23
+#: ../../man/man1/whatis.man1:32 ../../man/man1/zsoelim.man1:20
+#: ../../man/man5/manpath.man5:16 ../../man/man8/accessdb.man8:20
+#: ../../man/man8/catman.man8:24 ../../man/man8/mandb.man8:30
+#, no-wrap
+msgid "DESCRIPTION"
+msgstr "APRAKSTS"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:37
+msgid ""
+"Each manual page has a short description available within it.  B<%apropos%> "
+"searches the descriptions for instances of I<keyword>."
+msgstr ""
+"Katrā rokasgrāmatas lapā ir pieejams īss apraksts.  B<%apropos%> meklē "
+"aprakstos I<atslēgvārda> gadījumus."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:50
+msgid ""
+"I<keyword> is usually a regular expression, as if (B<-r>)  was used, or may "
+"contain wildcards (B<-w>), or match the exact keyword (B<-e>).  Using these "
+"options, it may be necessary to quote the I<keyword> or escape (\\e) the "
+"special characters to stop the shell from interpreting them."
+msgstr ""
+"I<atslēgvārds> parasti ir regulārā izteiksme, it kā būtu izmantots (B<-r>), "
+"vai var saturēt aizstājējzīmes (B<-w>), vai atbilst precīzam atslēgvārdam "
+"(B<-e>).  Izmantojot šīs opcijas, var būt nepieciešams I<atslēgvārdu> likt "
+"pēdiņās vai īpašajām rakstzīmēm likt priekšā atpakaļvērsto slīpsvītru (\\e), "
+"lai čaula tās neinterpretētu."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:53
+msgid ""
+"The standard matching rules allow matches to be made against the page name "
+"and word boundaries in the description."
+msgstr ""
+"Standarta atbilstības kārtulas ļauj meklēt atbilstību lapas nosaukumā un "
+"apraksta vārdu robežās."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:61
+msgid ""
+"The database searched by B<%apropos%> is updated by the B<%mandb%> program.  "
+"Depending on your installation, this may be run by a periodic cron job, or "
+"may need to be run manually after new manual pages have been installed."
+msgstr ""
+"B<%apropos%> pārmeklēto datubāzi atjaunina programma B<%mandb%>.  Atkarībā "
+"no jūsu instalācijas to var palaist periodisks cron uzdevums, vai arī tā "
+"jāpalaiž manuāli pēc jaunu rokasgrāmatas lapu instalēšanas."
+
+#. type: SH
+#: ../../man/man1/apropos.man1:61 ../../man/man1/lexgrog.man1:80
+#: ../../man/man1/man.man1:406 ../../man/man1/man-recode.man1:52
+#: ../../man/man1/manconv.man1:50 ../../man/man1/manpath.man1:38
+#: ../../man/man1/whatis.man1:71 ../../man/man1/zsoelim.man1:55
+#: ../../man/man8/accessdb.man8:29 ../../man/man8/catman.man8:55
+#: ../../man/man8/mandb.man8:74
+#, no-wrap
+msgid "OPTIONS"
+msgstr "OPCIJAS"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:65 ../../man/man1/lexgrog.man1:84
+#: ../../man/man1/man.man1:420 ../../man/man1/man-recode.man1:72
+#: ../../man/man1/manconv.man1:67 ../../man/man1/manpath.man1:45
+#: ../../man/man1/whatis.man1:75 ../../man/man8/accessdb.man8:33
+#: ../../man/man8/catman.man8:59 ../../man/man8/mandb.man8:78
+msgid "Print debugging information."
+msgstr "Izvadīt atkļūdošanas informāciju."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:68 ../../man/man1/whatis.man1:78
+msgid "Print verbose warning messages."
+msgstr "Izvadīt detalizētus brīdinājuma ziņojumus."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:76
+msgid ""
+"Interpret each keyword as a regular expression.  This is the default "
+"behaviour.  Each keyword will be matched against the page names and the "
+"descriptions independently.  It can match any part of either.  The match is "
+"not limited to word boundaries."
+msgstr ""
+"Interpretēt katru atslēgvārdu kā regulāro izteiksmi.  Tā ir noklusējuma "
+"uzvedība.  Katrs atslēgvārds tiks salīdzināts ar lapu nosaukumiem un "
+"aprakstiem neatkarīgi.  Tas var atbilst jebkurai daļai no jebkura no tiem.  "
+"Atbilstība neaprobežojas ar vārdu robežām."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:88
+msgid ""
+"Interpret each keyword as a pattern containing shell style wildcards.  Each "
+"keyword will be matched against the page names and the descriptions "
+"independently.  If B<--exact> is also used, a match will only be found if an "
+"expanded keyword matches an entire description or page name.  Otherwise the "
+"keyword is also allowed to match on word boundaries in the description."
+msgstr ""
+"Interpretēt katru atslēgvārdu kā šablonu ar čaulas stila aizstājējzīmēm.  "
+"Katrs atslēgvārds tiks salīdzināts ar lapu nosaukumiem un aprakstiem "
+"neatkarīgi.  Ja izmantota arī opcija B<--exact>, atbilstība tiks atrasta "
+"tikai tad, ja izvērstais atslēgvārds atbilst visam aprakstam vai lapas "
+"nosaukumam.  Pretējā gadījumā atslēgvārds var atbilst arī apraksta vārdu "
+"robežās."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:92
+msgid ""
+"Each keyword will be exactly matched against the page names and the "
+"descriptions."
+msgstr ""
+"Katrs atslēgvārds tiks precīzi salīdzināts ar lapu nosaukumiem un aprakstiem."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:96
+msgid ""
+"Only display items that match all the supplied keywords.  The default is to "
+"display items that match any keyword."
+msgstr ""
+"Rādīt tikai tos vienumus, kas atbilst visiem norādītajiem atslēgvārdiem.  "
+"Pēc noklusējuma tiek rādīti vienumi, kas atbilst jebkuram atslēgvārdam."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:103 ../../man/man1/whatis.man1:107
+msgid ""
+"Do not trim output to the terminal width.  Normally, output will be "
+"truncated to the terminal width to avoid ugly results from poorly-written "
+"B<NAME> sections."
+msgstr ""
+"Neapgriezt izvadi līdz termināļa platumam.  Parasti izvade tiek apgriezta "
+"līdz termināļa platumam, lai izvairītos no neglītiem rezultātiem slikti "
+"uzrakstītu B<NAME> sadaļu dēļ."
+
+#. type: TP
+#: ../../man/man1/apropos.man1:103 ../../man/man1/whatis.man1:107
+#, no-wrap
+msgid "B<-s> I<list\\/>, B<--sections=>I<list\\/>, B<--section=>I<list>"
+msgstr "B<-s> I<saraksts\\/>, B<--sections=>I<saraksts\\/>, B<--section=>I<saraksts>"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:118 ../../man/man1/whatis.man1:122
+msgid ""
+"Search only the given manual sections.  I<list> is a colon- or comma-"
+"separated list of sections.  If an entry in I<list> is a simple section, for "
+"example \"3\", then the displayed list of descriptions will include pages in "
+"sections \"3\", \"3perl\", \"3x\", and so on; while if an entry in I<list> "
+"has an extension, for example \"3perl\", then the list will only include "
+"pages in that exact part of the manual section."
+msgstr ""
+"Meklēt tikai norādītajās rokasgrāmatas sadaļās.  I<saraksts> ir ar koliem "
+"vai komatiem atdalīts sadaļu saraksts.  Ja kāds I<saraksta> ieraksts ir "
+"vienkārša sadaļa, piemēram, \"3\", tad parādītajā aprakstu sarakstā būs "
+"lapas no sadaļām \"3\", \"3perl\", \"3x\" utt.; savukārt, ja I<saraksta> "
+"ierakstam ir paplašinājums, piemēram, \"3perl\", sarakstā būs tikai lapas no "
+"šīs konkrētās rokasgrāmatas sadaļas daļas."
+
+#. type: TP
+#: ../../man/man1/apropos.man1:118 ../../man/man1/man.man1:571
+#: ../../man/man1/manpath.man1:54 ../../man/man1/whatis.man1:122
+#, no-wrap
+msgid "B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|, B<--systems=>I<system>\\|[\\|,.\\|.\\|.\\|]"
+msgstr "B<-m> I<sistēma>\\|[\\|,.\\|.\\|.\\|]\\|, B<--systems=>I<sistēma>\\|[\\|,.\\|.\\|.\\|]"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:126
+msgid ""
+"If this system has access to other operating systems' manual page "
+"descriptions, they can be searched using this option.  To search NewOS's "
+"manual page descriptions, use the option B<-m> B<NewOS>."
+msgstr ""
+"Ja šai sistēmai ir piekļuve citu operētājsistēmu rokasgrāmatas lapu "
+"aprakstiem, tos var meklēt ar šo opciju.  Lai meklētu NewOS rokasgrāmatas "
+"lapu aprakstos, izmantojiet opciju B<-m> B<NewOS>."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:138
+msgid ""
+"The I<system> specified can be a combination of comma-delimited operating "
+"system names.  To include a search of the native operating system's "
+"B<whatis> descriptions, include the system name B<man> in the argument "
+"string.  This option will override the $B<SYSTEM> environment variable."
+msgstr ""
+"Norādītā I<sistēma> var būt ar komatiem atdalītu operētājsistēmu nosaukumu "
+"kombinācija.  Lai iekļautu meklēšanu vietējās operētājsistēmas B<whatis> "
+"aprakstos, iekļaujiet argumentu virknē sistēmas nosaukumu B<man>.  Šī opcija "
+"ignorē vides mainīgo $B<SYSTEM>."
+
+#. type: TP
+#: ../../man/man1/apropos.man1:138 ../../man/man1/man.man1:591
+#: ../../man/man1/whatis.man1:142 ../../man/man8/catman.man8:59
+#, no-wrap
+msgid "B<-M\\ >I<path>,\\ B<--manpath=>I<path>"
+msgstr "B<-M\\ >I<ceļš>,\\ B<--manpath=>I<ceļš>"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:152 ../../man/man1/whatis.man1:156
+msgid ""
+"Specify an alternate set of colon-delimited manual page hierarchies to "
+"search.  By default, B<%program%> uses the $B<MANPATH> environment variable, "
+"unless it is empty or unset, in which case it will determine an appropriate "
+"manpath based on your $B<PATH> environment variable.  This option overrides "
+"the contents of $B<MANPATH>."
+msgstr ""
+"Norādīt alternatīvu ar koliem atdalītu rokasgrāmatas lapu hierarhiju kopu, "
+"kurā meklēt.  Pēc noklusējuma B<%program%> izmanto vides mainīgo "
+"$B<MANPATH>, ja vien tas nav tukšs vai iestatīts; tādā gadījumā tā noteiks "
+"piemērotu manpath, pamatojoties uz jūsu vides mainīgo $B<PATH>.  Šī opcija "
+"ignorē $B<MANPATH> saturu."
+
+#. type: TP
+#: ../../man/man1/apropos.man1:152 ../../man/man1/man.man1:554
+#: ../../man/man1/whatis.man1:156
+#, no-wrap
+msgid "B<-L\\ >I<locale>,\\ B<--locale=>I<locale>"
+msgstr "B<-L\\ >I<lokāle>,\\ B<--locale=>I<lokāle>"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:169 ../../man/man1/man.man1:571
+#: ../../man/man1/whatis.man1:173
+msgid ""
+"B<%program%> will normally determine your current locale by a call to the C "
+"function B<setlocale>(3)  which interrogates various environment variables, "
+"possibly including $B<LC_MESSAGES> and $B<LANG>.  To temporarily override "
+"the determined value, use this option to supply a I<locale> string directly "
+"to B<%program%>.  Note that it will not take effect until the search for "
+"pages actually begins.  Output such as the help message will always be "
+"displayed in the initially determined locale."
+msgstr ""
+"B<%program%> parasti nosaka jūsu pašreizējo lokāli, izsaucot C funkciju "
+"B<setlocale>(3), kas vaicā dažādus vides mainīgos, iespējams, arī "
+"$B<LC_MESSAGES> un $B<LANG>.  Lai uz laiku ignorētu noteikto vērtību, "
+"izmantojiet šo opciju, lai B<%program%> tieši padotu I<lokāles> virkni.  "
+"Ņemiet vērā, ka tā stāsies spēkā tikai tad, kad faktiski sāksies lapu "
+"meklēšana.  Tāda izvade kā palīdzības ziņojums vienmēr tiks rādīta sākotnēji "
+"noteiktajā lokālē."
+
+#. type: TP
+#: ../../man/man1/apropos.man1:169 ../../man/man1/man.man1:413
+#: ../../man/man1/manpath.man1:74 ../../man/man1/whatis.man1:173
+#: ../../man/man8/catman.man8:64 ../../man/man8/mandb.man8:125
+#, no-wrap
+msgid "B<-C\\ >I<file>,\\ B<--config-file=>I<file>"
+msgstr "B<-C\\ >I<fails>,\\ B<--config-file=>I<fails>"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:173 ../../man/man1/man.man1:417
+#: ../../man/man1/manpath.man1:78 ../../man/man1/whatis.man1:177
+#: ../../man/man8/catman.man8:68 ../../man/man8/mandb.man8:129
+msgid ""
+"Use this user configuration file rather than the default of I<\\"
+"(ti/.manpath>."
+msgstr ""
+"Izmantot šo lietotāja konfigurācijas failu noklusējuma I<\\(ti/.manpath> "
+"vietā."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:176 ../../man/man1/lexgrog.man1:124
+#: ../../man/man1/man.man1:1048 ../../man/man1/man-recode.man1:75
+#: ../../man/man1/manconv.man1:70 ../../man/man1/manpath.man1:81
+#: ../../man/man1/whatis.man1:180 ../../man/man1/zsoelim.man1:67
+#: ../../man/man8/accessdb.man8:36 ../../man/man8/catman.man8:71
+msgid "Print a help message and exit."
+msgstr "Izvadīt palīdzības ziņojumu un iziet."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:179 ../../man/man1/lexgrog.man1:127
+#: ../../man/man1/man.man1:1051 ../../man/man1/manpath.man1:84
+#: ../../man/man1/whatis.man1:183 ../../man/man8/accessdb.man8:39
+#: ../../man/man8/catman.man8:74 ../../man/man8/mandb.man8:135
+msgid "Print a short usage message and exit."
+msgstr "Izvadīt īsu lietošanas ziņojumu un iziet."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:182 ../../man/man1/lexgrog.man1:130
+#: ../../man/man1/man.man1:1054 ../../man/man1/man-recode.man1:78
+#: ../../man/man1/manconv.man1:73 ../../man/man1/manpath.man1:87
+#: ../../man/man1/whatis.man1:186 ../../man/man1/zsoelim.man1:70
+#: ../../man/man8/accessdb.man8:42 ../../man/man8/catman.man8:77
+msgid "Display version information."
+msgstr "Parādīt versijas informāciju."
+
+#. type: SH
+#: ../../man/man1/apropos.man1:182 ../../man/man1/lexgrog.man1:130
+#: ../../man/man1/man.man1:1054 ../../man/man1/whatis.man1:186
+#: ../../man/man8/mandb.man8:138
+#, no-wrap
+msgid "EXIT STATUS"
+msgstr "IZPILDES STATUSS"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:186 ../../man/man1/lexgrog.man1:134
+#: ../../man/man1/man.man1:1058 ../../man/man1/whatis.man1:190
+#: ../../man/man8/mandb.man8:142
+msgid "Successful program execution."
+msgstr "Veiksmīga programmas izpilde."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:189 ../../man/man1/man.man1:1061
+#: ../../man/man1/whatis.man1:193
+msgid "Usage, syntax or configuration file error."
+msgstr "Lietošanas, sintakses vai konfigurācijas faila kļūda."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:192 ../../man/man1/man.man1:1064
+#: ../../man/man1/whatis.man1:196 ../../man/man8/mandb.man8:148
+msgid "Operational error."
+msgstr "Darbības kļūda."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:195 ../../man/man1/whatis.man1:199
+msgid "Nothing was found that matched the criteria specified."
+msgstr "Netika atrasts nekas, kas atbilstu norādītajiem kritērijiem."
+
+#. type: SH
+#: ../../man/man1/apropos.man1:195 ../../man/man1/man.man1:1070
+#: ../../man/man1/manpath.man1:87 ../../man/man1/whatis.man1:199
+#: ../../man/man8/catman.man8:77
+#, no-wrap
+msgid "ENVIRONMENT"
+msgstr "VIDE"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:204 ../../man/man1/man.man1:1186
+#: ../../man/man1/manpath.man1:110 ../../man/man1/whatis.man1:208
+msgid ""
+"If $B<SYSTEM> is set, it will have the same effect as if it had been "
+"specified as the argument to the B<-m> option."
+msgstr ""
+"Ja $B<SYSTEM> ir iestatīts, tam būs tāda pati ietekme, it kā tas būtu "
+"norādīts kā opcijas B<-m> arguments."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:210 ../../man/man1/whatis.man1:214
+#: ../../man/man8/catman.man8:94
+msgid ""
+"If $B<MANPATH> is set, its value is interpreted as the colon-delimited "
+"manual page hierarchy search path to use."
+msgstr ""
+"Ja $B<MANPATH> ir iestatīts, tā vērtība tiek interpretēta kā izmantojamais "
+"ar koliem atdalītais rokasgrāmatas lapu hierarhiju meklēšanas ceļš."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:217 ../../man/man1/man.man1:1084
+#: ../../man/man1/manpath.man1:102 ../../man/man1/whatis.man1:221
+#: ../../man/man8/catman.man8:101
+msgid ""
+"See the B<SEARCH PATH> section of B<manpath>(5)  for the default behaviour "
+"and details of how this environment variable is handled."
+msgstr ""
+"Noklusējuma uzvedību un sīkāku informāciju par to, kā tiek apstrādāts šis "
+"vides mainīgais, skatiet B<manpath>(5) sadaļā B<MEKLĒŠANAS CEĻŠ>."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:229 ../../man/man1/whatis.man1:233
+msgid ""
+"If $B<MANWIDTH> is set, its value is used as the terminal width (see the B<--"
+"long> option).  If it is not set, the terminal width will be calculated "
+"using the value of $B<COLUMNS>, and B<ioctl>(2)  if available, or falling "
+"back to 80 characters if all else fails."
+msgstr ""
+"Ja $B<MANWIDTH> ir iestatīts, tā vērtība tiek izmantota kā termināļa platums "
+"(skatiet opciju B<--long>).  Ja tas nav iestatīts, termināļa platums tiks "
+"aprēķināts, izmantojot $B<COLUMNS> vērtību un B<ioctl>(2), ja pieejams, vai, "
+"ja nekas cits neizdodas, tiks izmantotas 80 rakstzīmes."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:238
+msgid ""
+"If $B<POSIXLY_CORRECT> is set, even to a null value, the default "
+"B<%apropos%> search will be as an extended regex (B<-r>).  Nowadays, this is "
+"the default behaviour anyway."
+msgstr ""
+"Ja $B<POSIXLY_CORRECT> ir iestatīts, pat uz tukšu vērtību, noklusējuma "
+"B<%apropos%> meklēšana būs kā paplašinātā regulārā izteiksme (B<-r>).  "
+"Mūsdienās tā jebkurā gadījumā ir noklusējuma uzvedība."
+
+#. type: SH
+#: ../../man/man1/apropos.man1:238 ../../man/man1/man.man1:1271
+#: ../../man/man1/manpath.man1:110 ../../man/man1/whatis.man1:233
+#: ../../man/man8/catman.man8:101 ../../man/man8/mandb.man8:185
+#, no-wrap
+msgid "FILES"
+msgstr "FAILI"
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:244 ../../man/man1/whatis.man1:239
+#: ../../man/man8/catman.man8:110 ../../man/man8/mandb.man8:201
+msgid "A traditional global I<index> database cache."
+msgstr "Tradicionāla globāla I<index> datubāzes kešatmiņa."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:250 ../../man/man1/whatis.man1:245
+#: ../../man/man8/mandb.man8:194
+msgid "An FHS compliant global I<index> database cache."
+msgstr "FHS atbilstoša globāla I<index> datubāzes kešatmiņa."
+
+#. type: Plain text
+#: ../../man/man1/apropos.man1:255 ../../man/man1/whatis.man1:250
+msgid "A traditional B<whatis> text database."
+msgstr "Tradicionāla B<whatis> teksta datubāze."
+
+#. type: SH
+#: ../../man/man1/apropos.man1:255 ../../man/man1/lexgrog.man1:226
+#: ../../man/man1/man.man1:1280 ../../man/man1/man-recode.man1:78
+#: ../../man/man1/manconv.man1:73 ../../man/man1/manpath.man1:114
+#: ../../man/man1/whatis.man1:250 ../../man/man1/zsoelim.man1:70
+#: ../../man/man8/catman.man8:116 ../../man/man8/mandb.man8:207
+#, no-wrap
+msgid "SEE ALSO"
+msgstr "SKATĪT ARĪ"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:259 ../../man/man1/lexgrog.man1:236
+#: ../../man/man1/man-recode.man1:86 ../../man/man1/manconv.man1:77
+#: ../../man/man1/manpath.man1:118 ../../man/man1/whatis.man1:254
+#: ../../man/man1/zsoelim.man1:75 ../../man/man8/accessdb.man8:42
+#: ../../man/man8/catman.man8:120 ../../man/man8/mandb.man8:217
+#, no-wrap
+msgid "AUTHOR"
+msgstr "AUTORS"
+
+#. type: SH
+#: ../../man/man1/apropos.man1:265 ../../man/man1/lexgrog.man1:249
+#: ../../man/man1/man.man1:1313 ../../man/man1/man-recode.man1:82
+#: ../../man/man1/manconv.man1:81 ../../man/man1/manpath.man1:124
+#: ../../man/man1/whatis.man1:260 ../../man/man1/zsoelim.man1:81
+#: ../../man/man5/manpath.man5:240 ../../man/man8/accessdb.man8:48
+#: ../../man/man8/catman.man8:126 ../../man/man8/mandb.man8:223
+#, no-wrap
+msgid "BUGS"
+msgstr "KĻŪDAS"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:47
+msgid "lexgrog - parse header information in man pages"
+msgstr "lexgrog - parsēt galvenes informāciju man lapās"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:55
+msgid ""
+"B<lexgrog> [\\|B<-m>\\||\\|B<-c>\\|] [\\|B<-dfw?V>\\|] [\\|B<-E> "
+"I<encoding>\\|] I<file> \\&.\\|.\\|."
+msgstr ""
+"B<lexgrog> [\\|B<-m>\\||\\|B<-c>\\|] [\\|B<-dfw?V>\\|] [\\|B<-E> "
+"I<kodējums>\\|] I<fails> \\&.\\|.\\|."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:71
+msgid ""
+"B<lexgrog> is an implementation of the traditional \\(lqgroff guess\\(rq "
+"utility in B<lex>.  It reads the list of files on its command line as either "
+"man page source files or preformatted \\(lqcat\\(rq pages, and displays "
+"their name and description as used by B<apropos> and B<whatis>, the list of "
+"preprocessing filters required by the man page before it is passed to "
+"B<nroff> or B<troff>, or both."
+msgstr ""
+"B<lexgrog> ir tradicionālās \\(lqgroff guess\\(rq utilītas realizācija "
+"B<lex> valodā.  Tā nolasa komandrindā norādīto failu sarakstu kā man lapu "
+"avota failus vai iepriekš formatētas \\(lqcat\\(rq lapas un parāda to "
+"nosaukumu un aprakstu, kā tos izmanto B<apropos> un B<whatis>, vai "
+"priekšapstrādes filtru sarakstu, kas man lapai nepieciešami, pirms tā tiek "
+"nodota B<nroff> vai B<troff>, vai abus."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:80
+msgid ""
+"If its input is badly formatted, B<lexgrog> will print \\(lqparse failed\\"
+"(rq; this may be useful for external programs that need to check man pages "
+"for correctness.  If one of B<lexgrog>'s input files is \\(lq-\\(rq, it will "
+"read from standard input; if any input file is compressed, a decompressed "
+"version will be read automatically."
+msgstr ""
+"Ja ievade ir slikti formatēta, B<lexgrog> izvadīs \\(lqparse failed\\(rq; "
+"tas var noderēt ārējām programmām, kurām jāpārbauda man lapu pareizība.  Ja "
+"kāds no B<lexgrog> ievades failiem ir \\(lq-\\(rq, tā lasīs no standarta "
+"ievades; ja kāds ievades fails ir saspiests, automātiski tiks nolasīta tā "
+"atspiestā versija."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:92
+msgid ""
+"Parse input as man page source files.  This is the default if neither B<--"
+"man> nor B<--cat> is given."
+msgstr ""
+"Parsēt ievadi kā man lapu avota failus.  Tas ir noklusējums, ja nav norādīts "
+"ne B<--man>, ne B<--cat>."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:99
+msgid ""
+"Parse input as preformatted man pages (\\(lqcat pages\\(rq).  B<--man> and "
+"B<--cat> may not be given simultaneously."
+msgstr ""
+"Parsēt ievadi kā iepriekš formatētas man lapas (\\(lqcat lapas\\(rq).  B<--"
+"man> un B<--cat> nedrīkst norādīt vienlaikus."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:110
+msgid ""
+"Display the name and description from the man page's header, as used by "
+"B<apropos> and B<whatis>.  This is the default if neither B<--whatis> nor "
+"B<--filters> is given."
+msgstr ""
+"Parādīt nosaukumu un aprakstu no man lapas galvenes, kā tos izmanto "
+"B<apropos> un B<whatis>.  Tas ir noklusējums, ja nav norādīts ne B<--"
+"whatis>, ne B<--filters>."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:117
+msgid ""
+"Display the list of filters needed to preprocess the man page before "
+"formatting with B<nroff> or B<troff>."
+msgstr ""
+"Parādīt filtru sarakstu, kas nepieciešami man lapas priekšapstrādei pirms "
+"formatēšanas ar B<nroff> vai B<troff>."
+
+#. type: TP
+#: ../../man/man1/lexgrog.man1:117
+#, no-wrap
+msgid "B<-E> I<encoding>, B<--encoding> I<encoding>"
+msgstr "B<-E> I<kodējums>, B<--encoding> I<kodējums>"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:121
+msgid "Override the guessed character set for the page to I<encoding>."
+msgstr "Aizstāt lapai uzminēto rakstzīmju kopu ar I<kodējumu>."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:137
+msgid "Usage error."
+msgstr "Lietošanas kļūda."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:141
+msgid "B<lexgrog> failed to parse one or more of its input files."
+msgstr "B<lexgrog> neizdevās parsēt vienu vai vairākus ievades failus."
+
+#. type: SH
+#: ../../man/man1/lexgrog.man1:141 ../../man/man1/man.man1:187
+#, no-wrap
+msgid "EXAMPLES"
+msgstr "PIEMĒRI"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:151
+#, no-wrap
+msgid ""
+"  $ lexgrog man.1\n"
+"  man.1: \"man - an interface to the system reference manuals\"\n"
+"  $ lexgrog -fw man.1\n"
+"  man.1 (t): \"man - an interface to the system reference manuals\"\n"
+"  $ lexgrog -c whatis.cat1\n"
+"  whatis.cat1: \"whatis - display manual page descriptions\"\n"
+"  $ lexgrog broken.1\n"
+"  broken.1: parse failed\n"
+msgstr ""
+"  $ lexgrog man.1\n"
+"  man.1: \"man - an interface to the system reference manuals\"\n"
+"  $ lexgrog -fw man.1\n"
+"  man.1 (t): \"man - an interface to the system reference manuals\"\n"
+"  $ lexgrog -c whatis.cat1\n"
+"  whatis.cat1: \"whatis - display manual page descriptions\"\n"
+"  $ lexgrog broken.1\n"
+"  broken.1: parse failed\n"
+
+#. type: SH
+#: ../../man/man1/lexgrog.man1:152
+#, no-wrap
+msgid "WHATIS PARSING"
+msgstr "WHATIS PARSĒŠANA"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:163
+msgid ""
+"B<%mandb%> (which uses the same code as B<lexgrog>)  parses the B<NAME> "
+"section at the top of each manual page looking for names and descriptions of "
+"the features documented in each.  While the parser is quite tolerant, as it "
+"has to cope with a number of different forms that have historically been "
+"used, it may sometimes fail to extract the required information."
+msgstr ""
+"B<%mandb%> (kas izmanto to pašu kodu, ko B<lexgrog>) parsē B<NAME> sadaļu "
+"katras rokasgrāmatas lapas sākumā, meklējot katrā dokumentēto līdzekļu "
+"nosaukumus un aprakstus.  Lai gan parsētājs ir diezgan iecietīgs, jo tam "
+"jātiek galā ar vairākām vēsturiski lietotām formām, dažreiz tam var "
+"neizdoties izgūt vajadzīgo informāciju."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:169
+msgid ""
+"When using the traditional I<man> macro set, a correct B<NAME> section looks "
+"something like this:"
+msgstr ""
+"Izmantojot tradicionālo I<man> makro kopu, pareiza B<NAME> sadaļa izskatās "
+"apmēram šādi:"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:174
+#, no-wrap
+msgid ""
+"\\&.SH NAME\n"
+"foo \\e- program to do something\n"
+msgstr ""
+"\\&.SH NAME\n"
+"foo \\e- program to do something\n"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:181
+msgid ""
+"Some manual pagers require the \\(oq\\e-\\(cq to be exactly as shown; "
+"B<%mandb%> is more tolerant, but for compatibility with other systems it is "
+"nevertheless a good idea to retain the backslash."
+msgstr ""
+"Dažiem rokasgrāmatu lapotājiem nepieciešams, lai \\(oq\\e-\\(cq būtu tieši "
+"tāds, kā parādīts; B<%mandb%> ir iecietīgāka, tomēr saderībai ar citām "
+"sistēmām ir ieteicams saglabāt atpakaļvērsto slīpsvītru."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:191
+msgid ""
+"On the left-hand side, there may be several names, separated by commas.  "
+"Names containing whitespace will be ignored to avoid pathological behaviour "
+"on certain ill-formed B<NAME> sections.  The text on the right-hand side is "
+"free-form, and may be spread over multiple lines.  If several features with "
+"different descriptions are being documented in the same manual page, the "
+"following form is therefore used:"
+msgstr ""
+"Kreisajā pusē var būt vairāki nosaukumi, atdalīti ar komatiem.  Nosaukumi, "
+"kas satur atstarpes, tiks ignorēti, lai izvairītos no patoloģiskas uzvedības "
+"dažās nepareizi veidotās B<NAME> sadaļās.  Teksts labajā pusē ir brīvas "
+"formas un var aizņemt vairākas rindas.  Ja vienā rokasgrāmatas lapā tiek "
+"dokumentēti vairāki līdzekļi ar dažādiem aprakstiem, tāpēc tiek izmantota "
+"šāda forma:"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:198
+#, no-wrap
+msgid ""
+"\\&.SH NAME\n"
+"foo, bar \\e- programs to do something\n"
+"\\&.br\n"
+"baz \\e- program to do nothing\n"
+msgstr ""
+"\\&.SH NAME\n"
+"foo, bar \\e- programs to do something\n"
+"\\&.br\n"
+"baz \\e- program to do nothing\n"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:203
+msgid ""
+"(A macro which starts a new paragraph, like B<.PP>, may be used instead of "
+"the break macro B<.br>.)"
+msgstr ""
+"(Pārtraukuma makro B<.br> vietā var izmantot makro, kas sāk jaunu rindkopu, "
+"piemēram, B<.PP>.)"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:209
+msgid ""
+"When using the BSD-derived I<mdoc> macro set, a correct B<NAME> section "
+"looks something like this:"
+msgstr ""
+"Izmantojot no BSD atvasināto I<mdoc> makro kopu, pareiza B<NAME> sadaļa "
+"izskatās apmēram šādi:"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:215
+#, no-wrap
+msgid ""
+"\\&.Sh NAME\n"
+"\\&.Nm foo\n"
+"\\&.Nd program to do something\n"
+msgstr ""
+"\\&.Sh NAME\n"
+"\\&.Nm foo\n"
+"\\&.Nd program to do something\n"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:226
+msgid ""
+"There are several common reasons why whatis parsing fails.  Sometimes "
+"authors of manual pages replace \\(oq.SH NAME\\(cq with \\(oq.SH MYPROGRAM\\"
+"(cq, and then B<%mandb%> cannot find the section from which to extract the "
+"information it needs.  Sometimes authors include a NAME section, but place "
+"free-form text there rather than \\(oqname \\e- description\\(cq.  However, "
+"any syntax resembling the above should be accepted."
+msgstr ""
+"Ir vairāki bieži sastopami iemesli, kāpēc whatis parsēšana neizdodas.  "
+"Dažreiz rokasgrāmatas lapu autori aizstāj \\(oq.SH NAME\\(cq ar \\(oq.SH "
+"MYPROGRAM\\(cq, un tad B<%mandb%> nevar atrast sadaļu, no kuras izgūt "
+"vajadzīgo informāciju.  Dažreiz autori iekļauj NAME sadaļu, bet tajā ievieto "
+"brīvas formas tekstu, nevis \\(oqnosaukums \\e- apraksts\\(cq.  Tomēr "
+"jebkurai sintaksei, kas līdzinās iepriekš minētajai, vajadzētu tikt "
+"pieņemtai."
+
+#. type: SH
+#: ../../man/man1/lexgrog.man1:231
+#, no-wrap
+msgid "NOTES"
+msgstr "PIEZĪMES"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:236
+msgid ""
+"B<lexgrog> attempts to parse files containing .so requests, but will only be "
+"able to do so correctly if the files are properly installed in a manual page "
+"hierarchy."
+msgstr ""
+"B<lexgrog> mēģina parsēt failus, kas satur .so pieprasījumus, taču spēs to "
+"izdarīt pareizi tikai tad, ja faili ir pareizi instalēti rokasgrāmatas lapu "
+"hierarhijā."
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:240
+msgid "The code used by B<lexgrog> to scan man pages was written by:"
+msgstr "Kodu, ko B<lexgrog> izmanto man lapu skenēšanai, uzrakstīja:"
+
+#. type: Plain text
+#: ../../man/man1/lexgrog.man1:249
+msgid ""
+"Colin Watson wrote the current incarnation of the command-line front-end, as "
+"well as this man page."
+msgstr ""
+"Colin Watson uzrakstīja pašreizējo komandrindas saskarnes versiju, kā arī šo "
+"man lapu."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:18
+msgid "%man% - an interface to the system reference manuals"
+msgstr "%man% - sistēmas uzziņu rokasgrāmatu saskarne"
+
+#.  The general command line
+#.  The apropos command line
+#. type: Plain text
+#: ../../man/man1/man.man1:25
+msgid ""
+"B<%man%> [\\|I<man options>\\|] [\\|[\\|I<section>\\|] I<page>\\ \\|.\\|.\\|."
+"\\|]\\ .\\|.\\|.\\&"
+msgstr ""
+"B<%man%> [\\|I<man_opcijas>\\|] [\\|[\\|I<sadaļa>\\|] I<lapa>\\ \\|.\\|.\\|."
+"\\|]\\ .\\|.\\|.\\&"
+
+#.  The --global-apropos command line
+#. type: Plain text
+#: ../../man/man1/man.man1:32
+msgid "B<%man%> B<-k> [\\|I<apropos options>\\|] I<regexp> \\&.\\|.\\|.\\&"
+msgstr "B<%man%> B<-k> [\\|I<apropos_opcijas>\\|] I<regizt> \\&.\\|.\\|.\\&"
+
+#.  The whatis command line
+#. type: Plain text
+#: ../../man/man1/man.man1:39
+msgid ""
+"B<%man%> B<-K> [\\|I<man options>\\|] [\\|I<section>\\|] I<term>\\ .\\|.\\|."
+"\\&"
+msgstr ""
+"B<%man%> B<-K> [\\|I<man_opcijas>\\|] [\\|I<sadaļa>\\|] I<termins>\\ .\\|."
+"\\|.\\&"
+
+#.  The --local command line
+#. type: Plain text
+#: ../../man/man1/man.man1:47
+msgid "B<%man%> B<-f> [\\|I<whatis> I<options>\\|] I<page> \\&.\\|.\\|.\\&"
+msgstr "B<%man%> B<-f> [\\|I<whatis> I<opcijas>\\|] I<lapa> \\&.\\|.\\|.\\&"
+
+#.  The --where/--where-cat command line
+#. type: Plain text
+#: ../../man/man1/man.man1:54
+msgid "B<%man%> B<-l> [\\|I<man options>\\|] I<file> \\&.\\|.\\|.\\&"
+msgstr "B<%man%> B<-l> [\\|I<man_opcijas>\\|] I<fails> \\&.\\|.\\|.\\&"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:60
+msgid ""
+"B<%man%> B<-w>\\||\\|B<-W> [\\|I<man options>\\|] I<page> \\&.\\|.\\|.\\&"
+msgstr ""
+"B<%man%> B<-w>\\||\\|B<-W> [\\|I<man_opcijas>\\|] I<lapa> \\&.\\|.\\|.\\&"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:88
+msgid ""
+"B<%man%> is the system's manual pager.  Each I<page> argument given to "
+"B<%man%> is normally the name of a program, utility or function.  The "
+"I<manual page> associated with each of these arguments is then found and "
+"displayed.  A I<section>, if provided, will direct B<%man%> to look only in "
+"that I<section> of the manual.  The default action is to search in all of "
+"the available I<sections> following a pre-defined order (see B<DEFAULTS>), "
+"and to show only the first I<page> found, even if I<page> exists in several "
+"I<sections>."
+msgstr ""
+"B<%man%> ir sistēmas rokasgrāmatu lapotājs.  Katrs B<%man%> padotais "
+"I<lapas> arguments parasti ir programmas, utilītas vai funkcijas nosaukums.  "
+"Pēc tam tiek atrasta un parādīta katram no šiem argumentiem atbilstošā "
+"I<rokasgrāmatas lapa>.  Ja norādīta I<sadaļa>, B<%man%> meklēs tikai šajā "
+"rokasgrāmatas I<sadaļā>.  Noklusējuma darbība ir meklēt visās pieejamajās "
+"I<sadaļās> iepriekš noteiktā secībā (skatiet B<NOKLUSĒJUMI>) un rādīt tikai "
+"pirmo atrasto I<lapu>, pat ja I<lapa> eksistē vairākās I<sadaļās>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:92
+msgid ""
+"The table below shows the I<section> numbers of the manual followed by the "
+"types of pages they contain."
+msgstr ""
+"Zemāk esošajā tabulā parādīti rokasgrāmatas I<sadaļu> numuri un tajās "
+"ietverto lapu tipi."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:98
+#, no-wrap
+msgid "Executable programs or shell commands"
+msgstr "Izpildāmās programmas vai čaulas komandas"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:101
+#, no-wrap
+msgid "System calls (functions provided by the kernel)"
+msgstr "Sistēmas izsaukumi (kodola nodrošinātas funkcijas)"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:104
+#, no-wrap
+msgid "Library calls (functions within program libraries)"
+msgstr "Bibliotēku izsaukumi (programmu bibliotēku funkcijas)"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:107
+#, no-wrap
+msgid "Special files (usually found in I</dev\\/>)"
+msgstr "Īpašie faili (parasti atrodami I</dev\\/>)"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:110
+#, no-wrap
+msgid "File formats and conventions, e.g.\\& I</etc/passwd>"
+msgstr "Failu formāti un konvencijas, piem.,\\& I</etc/passwd>"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:113
+#, no-wrap
+msgid "Games"
+msgstr "Spēles"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:117
+#, no-wrap
+msgid ""
+"Miscellaneous (including macro packages and conventions),\n"
+"e.g.\\& B<man>(7), B<groff>(7), B<man-pages>(7)"
+msgstr ""
+"Dažādi (ieskaitot makro pakotnes un konvencijas),\n"
+"piem.,\\& B<man>(7), B<groff>(7), B<man-pages>(7)"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:120
+#, no-wrap
+msgid "System administration commands (usually only for root)"
+msgstr "Sistēmas administrēšanas komandas (parasti tikai root)"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:123
+#, no-wrap
+msgid "Kernel routines [\\|Non standard\\|]"
+msgstr "Kodola rutīnas [\\|Nestandarta\\|]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:129
+msgid "A manual I<page> consists of several sections."
+msgstr "Rokasgrāmatas I<lapa> sastāv no vairākām sadaļām."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:149
+msgid ""
+"Conventional section names include B<NAME>, B<SYNOPSIS>, B<CONFIGURATION>, "
+"B<DESCRIPTION>, B<OPTIONS>, B<EXIT\\ STATUS>, B<RETURN\\ VALUE>, B<ERRORS>, "
+"B<ENVIRONMENT>, B<FILES>, B<VERSIONS>, B<STANDARDS>, B<NOTES>, B<BUGS>, "
+"B<EXAMPLE>, B<AUTHORS>, and B<SEE\\ ALSO>."
+msgstr ""
+"Ierastie sadaļu nosaukumi ir B<NAME>, B<SYNOPSIS>, B<CONFIGURATION>, "
+"B<DESCRIPTION>, B<OPTIONS>, B<EXIT\\ STATUS>, B<RETURN\\ VALUE>, B<ERRORS>, "
+"B<ENVIRONMENT>, B<FILES>, B<VERSIONS>, B<STANDARDS>, B<NOTES>, B<BUGS>, "
+"B<EXAMPLE>, B<AUTHORS> un B<SEE\\ ALSO>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:153
+msgid ""
+"The following conventions apply to the B<SYNOPSIS> section and can be used "
+"as a guide in other sections."
+msgstr ""
+"Šīs konvencijas attiecas uz sadaļu B<KOPSAVILKUMS>, un tās var izmantot kā "
+"vadlīnijas arī citās sadaļās."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:157
+#, no-wrap
+msgid "B<bold text>"
+msgstr "B<treknraksts>"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:159
+#, no-wrap
+msgid "type exactly as shown."
+msgstr "rakstīt tieši tā, kā parādīts."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:160
+#, no-wrap
+msgid "I<italic text>"
+msgstr "I<kursīvs>"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:162
+#, no-wrap
+msgid "replace with appropriate argument."
+msgstr "aizstāt ar atbilstošu argumentu."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:163
+#, no-wrap
+msgid "[\\|B<-abc>\\|]"
+msgstr "[\\|B<-abc>\\|]"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:165
+#, no-wrap
+msgid "any or all arguments within [ ] are optional."
+msgstr "visi vai jebkuri argumenti [ ] iekšpusē nav obligāti."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:166
+#, no-wrap
+msgid "B<-a\\|>|\\|B<-b>"
+msgstr "B<-a\\|>|\\|B<-b>"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:168
+#, no-wrap
+msgid "options delimited by | cannot be used together."
+msgstr "ar | atdalītas opcijas nevar izmantot kopā."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:169
+#, no-wrap
+msgid "I<argument> .\\|.\\|."
+msgstr "I<arguments> .\\|.\\|."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:171
+#, no-wrap
+msgid "I<argument> is repeatable."
+msgstr "I<argumentu> var atkārtot."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:172
+#, no-wrap
+msgid "[\\|I<expression>\\|] .\\|.\\|."
+msgstr "[\\|I<izteiksme>\\|] .\\|.\\|."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:174
+#, no-wrap
+msgid "entire I<expression>\\ within [ ] is repeatable."
+msgstr "visu I<izteiksmi>\\ [ ] iekšpusē var atkārtot."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:180
+msgid ""
+"Exact rendering may vary depending on the output device.  For instance, man "
+"will usually not be able to render italics when running in a terminal, and "
+"will typically use underlined or coloured text instead."
+msgstr ""
+"Precīzs attēlojums var atšķirties atkarībā no izvades ierīces.  Piemēram, "
+"darbojoties terminālī, man parasti nespēs attēlot kursīvu un tā vietā "
+"parasti izmantos pasvītrotu vai krāsainu tekstu."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:187
+msgid ""
+"The command or function illustration is a pattern that should match all "
+"possible invocations.  In some cases it is advisable to illustrate several "
+"exclusive invocations as is shown in the B<SYNOPSIS> section of this manual "
+"page."
+msgstr ""
+"Komandas vai funkcijas ilustrācija ir šablons, kam jāatbilst visiem "
+"iespējamiem izsaukumiem.  Dažos gadījumos ieteicams ilustrēt vairākus "
+"savstarpēji izslēdzošus izsaukumus, kā parādīts šīs rokasgrāmatas lapas "
+"sadaļā B<KOPSAVILKUMS>."
+
+#. type: TP
+#: ../../man/man1/man.man1:188
+#, no-wrap
+msgid "B<%man%>I<\\ ls>"
+msgstr "B<%man%>I<\\ ls>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:194
+msgid "Display the manual page for the I<item> (program)  I<ls>."
+msgstr "Parādīt rokasgrāmatas lapu I<vienumam> (programmai) I<ls>."
+
+#. type: TP
+#: ../../man/man1/man.man1:194
+#, no-wrap
+msgid "B<%man%> I<man>.I<7>"
+msgstr "B<%man%> I<man>.I<7>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:202
+msgid ""
+"Display the manual page for macro package I<man> from section I<7>.  (This "
+"is an alternative spelling of \"B<%man%> I<7 man>\".)"
+msgstr ""
+"Parādīt makro pakotnes I<man> rokasgrāmatas lapu no sadaļas I<7>.  (Tas ir "
+"alternatīvs pieraksts komandai \"B<%man%> I<7 man>\".)"
+
+#. type: TP
+#: ../../man/man1/man.man1:202
+#, no-wrap
+msgid "B<%man% '>I<man>(I<7>)B<'>"
+msgstr "B<%man% '>I<man>(I<7>)B<'>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:214
+msgid ""
+"Display the manual page for macro package I<man> from section I<7>.  (This "
+"is another alternative spelling of \"B<%man%> I<7 man>\".  It may be more "
+"convenient when copying and pasting cross-references to manual pages.  Note "
+"that the parentheses must normally be quoted to protect them from the shell.)"
+msgstr ""
+"Parādīt makro pakotnes I<man> rokasgrāmatas lapu no sadaļas I<7>.  (Tas ir "
+"vēl viens alternatīvs pieraksts komandai \"B<%man%> I<7 man>\".  Tas var būt "
+"ērtāks, kopējot un ielīmējot atsauces uz rokasgrāmatas lapām.  Ņemiet vērā, "
+"ka iekavas parasti jāliek pēdiņās, lai pasargātu tās no čaulas.)"
+
+#. type: TP
+#: ../../man/man1/man.man1:214
+#, no-wrap
+msgid "B<%man%\\ -a>I<\\ intro>"
+msgstr "B<%man%\\ -a>I<\\ intro>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:220
+msgid ""
+"Display, in succession, all of the available I<intro> manual pages contained "
+"within the manual.  It is possible to quit between successive displays or "
+"skip any of them."
+msgstr ""
+"Parādīt pēc kārtas visas rokasgrāmatā esošās pieejamās I<intro> "
+"rokasgrāmatas lapas.  Starp secīgām parādīšanām var iziet vai izlaist "
+"jebkuru no tām."
+
+#. type: TP
+#: ../../man/man1/man.man1:220
+#, no-wrap
+msgid "B<%man% -t >I<bash >|I< lpr -Pps>"
+msgstr "B<%man% -t >I<bash >|I< lpr -Pps>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:237
+msgid ""
+"Format the manual page for I<bash> into the default B<troff> or B<groff> "
+"format and pipe it to the printer named I<ps>.  The default output for "
+"B<groff> is usually PostScript.  B<%man% --help> should advise as to which "
+"processor is bound to the B<-t> option."
+msgstr ""
+"Formatēt I<bash> rokasgrāmatas lapu noklusējuma B<troff> vai B<groff> "
+"formātā un novadīt to uz printeri ar nosaukumu I<ps>.  B<groff> noklusējuma "
+"izvade parasti ir PostScript.  B<%man% --help> vajadzētu norādīt, kurš "
+"procesors ir piesaistīts opcijai B<-t>."
+
+#. type: TP
+#: ../../man/man1/man.man1:237
+#, no-wrap
+msgid "B<%man% -l -T>I<dvi ./foo.1x.gz>B< E<gt> >I<./foo.1x.dvi>"
+msgstr "B<%man% -l -T>I<dvi ./foo.1x.gz>B< E<gt> >I<./foo.1x.dvi>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:253
+msgid ""
+"This command will decompress and format the nroff source manual page I<./"
+"foo.1x.gz> into a B<device independent (dvi)> file.  The redirection is "
+"necessary as the B<-T> flag causes output to be directed to B<stdout> with "
+"no pager.  The output could be viewed with a program such as B<xdvi> or "
+"further processed into PostScript using a program such as B<dvips>."
+msgstr ""
+"Šī komanda atspiedīs un formatēs nroff avota rokasgrāmatas lapu I<./"
+"foo.1x.gz> B<no ierīces neatkarīgā (dvi)> failā.  Novirzīšana ir "
+"nepieciešama, jo karogs B<-T> liek izvadi novirzīt uz B<stdout> bez "
+"lapotāja.  Izvadi var skatīt ar tādu programmu kā B<xdvi> vai tālāk "
+"apstrādāt uz PostScript ar tādu programmu kā B<dvips>."
+
+#. type: TP
+#: ../../man/man1/man.man1:253
+#, no-wrap
+msgid "B<%man%\\ -k>I<\\ printf>"
+msgstr "B<%man%\\ -k>I<\\ printf>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:261
+msgid ""
+"Search the short descriptions and manual page names for the keyword "
+"I<printf> as regular expression.  Print out any matches.  Equivalent to "
+"B<%apropos%>I<\\ printf>B<.>"
+msgstr ""
+"Meklēt īsajos aprakstos un rokasgrāmatas lapu nosaukumos atslēgvārdu "
+"I<printf> kā regulāro izteiksmi.  Izvadīt visas atbilstības.  Līdzvērtīgs "
+"B<%apropos%>I<\\ printf>B<.>"
+
+#. type: TP
+#: ../../man/man1/man.man1:261
+#, no-wrap
+msgid "B<%man%\\ -f>I<\\ smail>"
+msgstr "B<%man%\\ -f>I<\\ smail>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:268
+msgid ""
+"Lookup the manual pages referenced by I<smail> and print out the short "
+"descriptions of any found.  Equivalent to B<%whatis%>I<\\ smail>B<.>"
+msgstr ""
+"Uzmeklēt rokasgrāmatas lapas, uz kurām atsaucas I<smail>, un izvadīt visu "
+"atrasto īsos aprakstus.  Līdzvērtīgs B<%whatis%>I<\\ smail>B<.>"
+
+#. type: SH
+#: ../../man/man1/man.man1:268
+#, no-wrap
+msgid "OVERVIEW"
+msgstr "PĀRSKATS"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:274
+msgid ""
+"Many options are available to B<%man%> in order to give as much flexibility "
+"as possible to the user.  Changes can be made to the search path, section "
+"order, output processor, and other behaviours and operations detailed below."
+msgstr ""
+"B<%man%> ir pieejamas daudzas opcijas, lai lietotājam nodrošinātu pēc "
+"iespējas lielāku elastību.  Var mainīt meklēšanas ceļu, sadaļu secību, "
+"izvades procesoru un citas tālāk aprakstītās uzvedības un darbības."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:296
+msgid ""
+"If set, various environment variables are interrogated to determine the "
+"operation of B<%man%>.  It is possible to set the \"catch-all\" variable "
+"$B<MANOPT> to any string in command line format, with the exception that any "
+"spaces used as part of an option's argument must be escaped (preceded by a "
+"backslash).  B<%man%> will parse $B<MANOPT> prior to parsing its own command "
+"line.  Those options requiring an argument will be overridden by the same "
+"options found on the command line.  To reset all of the options set in "
+"$B<MANOPT>, B<-D> can be specified as the initial command line option.  This "
+"will allow %man% to \"forget\" about the options specified in $B<MANOPT>, "
+"although they must still have been valid."
+msgstr ""
+"Ja iestatīti, tiek vaicāti dažādi vides mainīgie, lai noteiktu B<%man%> "
+"darbību.  „Visaptverošo” mainīgo $B<MANOPT> var iestatīt uz jebkuru virkni "
+"komandrindas formātā, ar izņēmumu, ka visām atstarpēm, kas ir daļa no "
+"opcijas argumenta, jāliek priekšā atpakaļvērstā slīpsvītra.  B<%man%> parsēs "
+"$B<MANOPT> pirms savas komandrindas parsēšanas.  Opcijas, kurām nepieciešams "
+"arguments, tiks ignorētas par labu tām pašām komandrindā atrastajām "
+"opcijām.  Lai atiestatītu visas $B<MANOPT> iestatītās opcijas, kā pirmo "
+"komandrindas opciju var norādīt B<-D>.  Tas ļaus %man% „aizmirst” par "
+"$B<MANOPT> norādītajām opcijām, lai gan tām tomēr jābūt bijušām derīgām."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:307
+msgid ""
+"Manual pages are normally stored in B<nroff>(1)  format under a directory "
+"such as I</usr/share/man>.  In some installations, there may also be "
+"preformatted I<cat pages> to improve performance.  See B<manpath>(5)  for "
+"details of where these files are stored."
+msgstr ""
+"Rokasgrāmatas lapas parasti glabā B<nroff>(1) formātā tādā direktorijā kā I</"
+"usr/share/man>.  Dažās instalācijās var būt arī iepriekš formatētas I<cat "
+"lapas>, lai uzlabotu veiktspēju.  Kur šie faili tiek glabāti, sīkāk skatiet "
+"B<manpath>(5)."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:318
+msgid ""
+"This package supports manual pages in multiple languages, controlled by your "
+"I<locale>.  If your system did not set this up for you automatically, then "
+"you may need to set $B<LC_MESSAGES>, $B<LANG>, or another system-dependent "
+"environment variable to indicate your preferred locale, usually specified in "
+"the B<POSIX> format:"
+msgstr ""
+"Šī pakotne atbalsta rokasgrāmatas lapas vairākās valodās, ko nosaka jūsu "
+"I<lokāle>.  Ja jūsu sistēma to neiestatīja automātiski, jums var būt "
+"jāiestata $B<LC_MESSAGES>, $B<LANG> vai cits no sistēmas atkarīgs vides "
+"mainīgais, lai norādītu vēlamo lokāli, parasti B<POSIX> formātā:"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:323
+msgid ""
+"E<lt>I<language>E<gt>[\\|B<_>E<lt>I<territory>E<gt>\\|[\\|"
+"B<.>E<lt>I<character-set>E<gt>\\|[\\|B<,>E<lt>I<version>E<gt>\\|]\\|]\\|]"
+msgstr ""
+"E<lt>I<valoda>E<gt>[\\|B<_>E<lt>I<teritorija>E<gt>\\|[\\|"
+"B<.>E<lt>I<rakstzīmju_kopa>E<gt>\\|[\\|B<,>E<lt>I<versija>E<gt>\\|]\\|]\\|]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:328
+msgid ""
+"If the desired page is available in your I<locale>, it will be displayed in "
+"lieu of the standard (usually American English) page."
+msgstr ""
+"Ja vēlamā lapa ir pieejama jūsu I<lokālē>, tā tiks parādīta standarta "
+"(parasti amerikāņu angļu valodas) lapas vietā."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:332
+msgid ""
+"If you find that the translations supplied with this package are not "
+"available in your native language and you would like to supply them, please "
+"contact the maintainer who will be coordinating such activity."
+msgstr ""
+"Ja konstatējat, ka šīs pakotnes tulkojumi nav pieejami jūsu dzimtajā valodā, "
+"un vēlaties tos nodrošināt, lūdzu, sazinieties ar uzturētāju, kas koordinēs "
+"šādu darbību."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:338
+msgid ""
+"Individual manual pages are normally written and maintained by the "
+"maintainers of the program, function, or other topic that they document, and "
+"are not included with this package.  If you find that a manual page is "
+"missing or inadequate, please report that to the maintainers of the package "
+"in question."
+msgstr ""
+"Atsevišķas rokasgrāmatas lapas parasti raksta un uztur to programmu, "
+"funkciju vai citu tēmu uzturētāji, kuras tās dokumentē, un tās nav iekļautas "
+"šajā pakotnē.  Ja konstatējat, ka kādas rokasgrāmatas lapas trūkst vai tā ir "
+"nepietiekama, lūdzu, ziņojiet par to attiecīgās pakotnes uzturētājiem."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:341
+msgid ""
+"For information regarding other features and extensions available with this "
+"manual pager, please read the documents supplied with the package."
+msgstr ""
+"Informāciju par citām šī rokasgrāmatu lapotāja funkcijām un paplašinājumiem "
+"lūdzu lasiet pakotnei pievienotajos dokumentos."
+
+#. type: SH
+#: ../../man/man1/man.man1:341
+#, no-wrap
+msgid "DEFAULTS"
+msgstr "NOKLUSĒJUMI"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:350
+msgid ""
+"The order of sections to search may be overridden by the environment "
+"variable $B<MANSECT> or by the B<SECTION> directive in "
+"I<%manpath_config_file%>.  By default it is as follows:"
+msgstr ""
+"Meklējamo sadaļu secību var mainīt ar vides mainīgo $B<MANSECT> vai ar "
+"direktīvu B<SECTION> failā I<%manpath_config_file%>.  Pēc noklusējuma tā ir "
+"šāda:"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:361
+msgid ""
+"The formatted manual page is displayed using a I<pager>.  This can be "
+"specified in a number of ways, or else will fall back to a default (see "
+"option B<-P> for details)."
+msgstr ""
+"Formatētā rokasgrāmatas lapa tiek parādīta, izmantojot I<lapotāju>.  To var "
+"norādīt vairākos veidos, pretējā gadījumā tiek izmantots noklusējums (sīkāk "
+"skatiet opciju B<-P>)."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:373
+msgid ""
+"The filters are deciphered by a number of means.  Firstly, the command line "
+"option B<-p> or the environment variable $B<MANROFFSEQ> is interrogated.  If "
+"B<-p> was not used and the environment variable was not set, the initial "
+"line of the nroff file is parsed for a preprocessor string.  To contain a "
+"valid preprocessor string, the first line must resemble"
+msgstr ""
+"Filtrus nosaka vairākos veidos.  Vispirms tiek vaicāta komandrindas opcija "
+"B<-p> vai vides mainīgais $B<MANROFFSEQ>.  Ja B<-p> netika izmantota un "
+"vides mainīgais nav iestatīts, nroff faila pirmajā rindā tiek meklēta "
+"priekšapstrādātāju virkne.  Lai saturētu derīgu priekšapstrādātāju virkni, "
+"pirmajai rindai jāizskatās šādi"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:376
+msgid "B<'\\e\"> E<lt>B<string>E<gt>"
+msgstr "B<'\\e\"> E<lt>B<virkne>E<gt>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:382
+msgid ""
+"where B<string> can be any combination of letters described by option B<-p> "
+"below."
+msgstr ""
+"kur B<virkne> var būt jebkura tālāk pie opcijas B<-p> aprakstīto burtu "
+"kombinācija."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:385
+msgid ""
+"If none of the above methods provide any filter information, a default set "
+"is used."
+msgstr ""
+"Ja neviena no iepriekš minētajām metodēm nesniedz informāciju par filtriem, "
+"tiek izmantota noklusējuma kopa."
+
+#.  ********************************************************************
+#. type: Plain text
+#: ../../man/man1/man.man1:406
+msgid ""
+"A formatting pipeline is formed from the filters and the primary formatter "
+"(B<nroff> or [B<tg>]B<roff> with B<-t>)  and executed.  Alternatively, if an "
+"executable program I<mandb_nfmt> (or I<mandb_tfmt> with B<-t>)  exists in "
+"the man tree root, it is executed instead.  It gets passed the manual source "
+"file, the preprocessor string, and optionally the device specified with B<-"
+"T> or B<-E> as arguments."
+msgstr ""
+"No filtriem un primārā formatētāja (B<nroff> vai [B<tg>]B<roff> ar B<-t>) "
+"tiek izveidots un izpildīts formatēšanas konveijers.  Alternatīvi, ja man "
+"koka saknē eksistē izpildāma programma I<mandb_nfmt> (vai I<mandb_tfmt> ar "
+"B<-t>), tiek izpildīta tā.  Tai kā argumenti tiek padots rokasgrāmatas avota "
+"fails, priekšapstrādātāju virkne un, pēc izvēles, ar B<-T> vai B<-E> "
+"norādītā ierīce."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:412
+msgid ""
+"Non-argument options that are duplicated either on the command line, in "
+"$B<MANOPT>, or both, are not harmful.  For options that require an argument, "
+"each duplication will override the previous argument value."
+msgstr ""
+"Bez argumentu opcijas, kas dublētas komandrindā, $B<MANOPT> vai abos, "
+"nekaitē.  Opcijām, kurām nepieciešams arguments, katrs dublikāts ignorē "
+"iepriekšējā argumenta vērtību."
+
+#. type: SS
+#: ../../man/man1/man.man1:412
+#, no-wrap
+msgid "General options"
+msgstr "Vispārīgās opcijas"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:430
+msgid ""
+"This option is normally issued as the very first option and resets "
+"B<%man%'s> behaviour to its default.  Its use is to reset those options that "
+"may have been set in $B<MANOPT>.  Any options that follow B<-D> will have "
+"their usual effect."
+msgstr ""
+"Šo opciju parasti norāda kā pašu pirmo opciju, un tā atiestata B<%man%> "
+"uzvedību uz noklusējumu.  Tā paredzēta, lai atiestatītu opcijas, kas, "
+"iespējams, iestatītas $B<MANOPT>.  Visām opcijām, kas seko B<-D>, būs "
+"parastā ietekme."
+
+#. type: TP
+#: ../../man/man1/man.man1:430
+#, no-wrap
+msgid "B<--warnings>[=I<warnings\\/>]"
+msgstr "B<--warnings>[=I<brīdinājumi\\/>]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:448
+msgid ""
+"Enable warnings from I<groff>.  This may be used to perform sanity checks on "
+"the source text of manual pages.  I<warnings> is a comma-separated list of "
+"warning names; if it is not supplied, the default is \"mac\".  To disable a "
+"I<groff> warning, prefix it with \"!\": for example, B<--warnings=mac,!"
+"break> enables warnings in the \"mac\" category and disables warnings in the "
+"\"break\" category.  See the \\(lqWarnings\\(rq node in B<info groff> for a "
+"list of available warning names."
+msgstr ""
+"Iespējot I<groff> brīdinājumus.  To var izmantot rokasgrāmatas lapu avota "
+"teksta saprātīguma pārbaudēm.  I<brīdinājumi> ir ar komatiem atdalīts "
+"brīdinājumu nosaukumu saraksts; ja tas nav norādīts, noklusējums ir "
+"\"mac\".  Lai atspējotu I<groff> brīdinājumu, pievienojiet tam priedēkli \"!"
+"\": piemēram, B<--warnings=mac,!break> iespējo brīdinājumus kategorijā "
+"\"mac\" un atspējo brīdinājumus kategorijā \"break\".  Pieejamo brīdinājumu "
+"nosaukumu sarakstu skatiet B<info groff> mezglā \\(lqWarnings\\(rq."
+
+#. type: SS
+#: ../../man/man1/man.man1:448
+#, no-wrap
+msgid "Main modes of operation"
+msgstr "Galvenie darbības režīmi"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:457
+msgid ""
+"Approximately equivalent to B<%whatis%>.  Display a short description from "
+"the manual page, if available.  See B<%whatis%>(1)  for details."
+msgstr ""
+"Aptuveni līdzvērtīgs B<%whatis%>.  Parādīt īso aprakstu no rokasgrāmatas "
+"lapas, ja pieejams.  Sīkāk skatiet B<%whatis%>(1)."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:466
+msgid ""
+"Approximately equivalent to B<%apropos%>.  Search the short manual page "
+"descriptions for keywords and display any matches.  See B<%apropos%>(1)  for "
+"details."
+msgstr ""
+"Aptuveni līdzvērtīgs B<%apropos%>.  Meklēt atslēgvārdus rokasgrāmatas lapu "
+"īsajos aprakstos un parādīt visas atbilstības.  Sīkāk skatiet "
+"B<%apropos%>(1)."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:476
+msgid ""
+"Search for text in all manual pages.  This is a brute-force search, and is "
+"likely to take some time; if you can, you should specify a section to reduce "
+"the number of pages that need to be searched.  Search terms may be simple "
+"strings (the default), or regular expressions if the B<--regex> option is "
+"used."
+msgstr ""
+"Meklēt tekstu visās rokasgrāmatas lapās.  Tā ir pilnās pārlases meklēšana, "
+"un tā, visticamāk, aizņems kādu laiku; ja iespējams, norādiet sadaļu, lai "
+"samazinātu pārmeklējamo lapu skaitu.  Meklēšanas termini var būt vienkāršas "
+"virknes (noklusējums) vai regulārās izteiksmes, ja izmantota opcija B<--"
+"regex>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:483
+msgid ""
+"Note that this searches the I<sources> of the manual pages, not the rendered "
+"text, and so may include false positives due to things like comments in "
+"source files, or false negatives due to things like hyphens being written as "
+"\"\\e-\" in source files.  Searching the rendered text would be much slower."
+msgstr ""
+"Ņemiet vērā, ka tiek pārmeklēti rokasgrāmatas lapu I<avoti>, nevis "
+"atveidotais teksts, tāpēc var būt kļūdaini pozitīvi rezultāti, piemēram, "
+"avota failu komentāru dēļ, vai kļūdaini negatīvi rezultāti, piemēram, tāpēc, "
+"ka avota failos defises rakstītas kā \"\\e-\".  Atveidotā teksta "
+"pārmeklēšana būtu daudz lēnāka."
+
+#.  Compressed nroff source files with a supported compression
+#.  extension will be decompressed by man prior to being displaying via the
+#.  usual filters.
+#. type: Plain text
+#: ../../man/man1/man.man1:495
+msgid ""
+"Activate \"local\" mode.  Format and display local manual files instead of "
+"searching through the system's manual collection.  Each manual page argument "
+"will be interpreted as an nroff source file in the correct format.  No cat "
+"file is produced.  If '-' is listed as one of the arguments, input will be "
+"taken from stdin."
+msgstr ""
+"Aktivizēt „lokālo” režīmu.  Formatēt un parādīt lokālus rokasgrāmatas "
+"failus, nevis meklēt sistēmas rokasgrāmatu kolekcijā.  Katrs rokasgrāmatas "
+"lapas arguments tiks interpretēts kā pareizā formātā esošs nroff avota "
+"fails.  Cat fails netiek veidots.  Ja kā viens no argumentiem norādīts '-', "
+"ievade tiks ņemta no stdin."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:501
+msgid ""
+"If this option is not used, then B<%man%> will also fall back to "
+"interpreting manual page arguments as local file names if the argument "
+"contains a \"/\" character, since that is a good indication that the "
+"argument refers to a path on the file system."
+msgstr ""
+"Ja šī opcija netiek izmantota, B<%man%> tāpat interpretēs rokasgrāmatas "
+"lapas argumentus kā lokālu failu nosaukumus, ja arguments satur rakstzīmi \"/"
+"\", jo tā ir laba norāde, ka arguments attiecas uz ceļu failu sistēmā."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:509
+msgid ""
+"Don't actually display the manual page, but do print the location of the "
+"source nroff file that would be formatted.  If the B<-a> option is also "
+"used, then print the locations of all source files that match the search "
+"criteria."
+msgstr ""
+"Faktiski neparādīt rokasgrāmatas lapu, bet izvadīt tā nroff avota faila "
+"atrašanās vietu, kas tiktu formatēts.  Ja izmantota arī opcija B<-a>, "
+"izvadīt visu meklēšanas kritērijiem atbilstošo avota failu atrašanās vietas."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:517
+msgid ""
+"Don't actually display the manual page, but do print the location of the "
+"preformatted cat file that would be displayed.  If the B<-a> option is also "
+"used, then print the locations of all preformatted cat files that match the "
+"search criteria."
+msgstr ""
+"Faktiski neparādīt rokasgrāmatas lapu, bet izvadīt tā iepriekš formatētā cat "
+"faila atrašanās vietu, kas tiktu parādīts.  Ja izmantota arī opcija B<-a>, "
+"izvadīt visu meklēšanas kritērijiem atbilstošo iepriekš formatēto cat failu "
+"atrašanās vietas."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:531
+msgid ""
+"If B<-w> and B<-W> are both used, then print both source file and cat file "
+"separated by a space.  If all of B<-w>, B<-W>, and B<-a> are used, then do "
+"this for each possible match."
+msgstr ""
+"Ja izmantotas gan B<-w>, gan B<-W>, izvadīt gan avota failu, gan cat failu, "
+"atdalītus ar atstarpi.  Ja izmantotas visas B<-w>, B<-W> un B<-a>, darīt to "
+"katrai iespējamai atbilstībai."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:536
+msgid ""
+"This option is not for general use and should only be used by the "
+"B<%catman%> program."
+msgstr ""
+"Šī opcija nav paredzēta vispārējai lietošanai, un to drīkst izmantot tikai "
+"programma B<%catman%>."
+
+#. type: TP
+#: ../../man/man1/man.man1:536
+#, no-wrap
+msgid "B<-R\\ >I<encoding>,\\ B<--recode>=I<encoding>"
+msgstr "B<-R\\ >I<kodējums>,\\ B<--recode>=I<kodējums>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:548
+msgid ""
+"Instead of formatting the manual page in the usual way, output its source "
+"converted to the specified I<encoding>.  If you already know the encoding of "
+"the source file, you can also use B<%manconv%>(1)  directly.  However, this "
+"option allows you to convert several manual pages to a single encoding "
+"without having to explicitly state the encoding of each, provided that they "
+"were already installed in a structure similar to a manual page hierarchy."
+msgstr ""
+"Tā vietā, lai formatētu rokasgrāmatas lapu parastajā veidā, izvadīt tās "
+"avotu, pārveidotu norādītajā I<kodējumā>.  Ja jau zināt avota faila "
+"kodējumu, varat arī tieši izmantot B<%manconv%>(1).  Taču šī opcija ļauj "
+"pārveidot vairākas rokasgrāmatas lapas vienā kodējumā, nenorādot katras "
+"kodējumu, ja vien tās jau ir instalētas rokasgrāmatas lapu hierarhijai "
+"līdzīgā struktūrā."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:553
+msgid ""
+"Consider using B<%man_recode%>(1)  instead for converting multiple manual "
+"pages, since it has an interface designed for bulk conversion and so can be "
+"much faster."
+msgstr ""
+"Vairāku rokasgrāmatas lapu pārveidošanai apsveriet B<%man_recode%>(1) "
+"izmantošanu, jo tās saskarne ir paredzēta masveida pārveidei, tāpēc tā var "
+"būt daudz ātrāka."
+
+#. type: SS
+#: ../../man/man1/man.man1:553
+#, no-wrap
+msgid "Finding manual pages"
+msgstr "Rokasgrāmatas lapu meklēšana"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:580
+msgid ""
+"If this system has access to other operating systems' manual pages, they can "
+"be accessed using this option.  To search for a manual page from NewOS's "
+"manual page collection, use the option B<-m> B<NewOS>."
+msgstr ""
+"Ja šai sistēmai ir piekļuve citu operētājsistēmu rokasgrāmatas lapām, tām "
+"var piekļūt ar šo opciju.  Lai meklētu rokasgrāmatas lapu NewOS "
+"rokasgrāmatas lapu kolekcijā, izmantojiet opciju B<-m> B<NewOS>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:591
+msgid ""
+"The I<system> specified can be a combination of comma delimited operating "
+"system names.  To include a search of the native operating system's manual "
+"pages, include the system name B<man> in the argument string.  This option "
+"will override the $B<SYSTEM> environment variable."
+msgstr ""
+"Norādītā I<sistēma> var būt ar komatiem atdalītu operētājsistēmu nosaukumu "
+"kombinācija.  Lai iekļautu meklēšanu vietējās operētājsistēmas rokasgrāmatas "
+"lapās, iekļaujiet argumentu virknē sistēmas nosaukumu B<man>.  Šī opcija "
+"ignorē vides mainīgo $B<SYSTEM>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:604
+msgid ""
+"Specify an alternate manpath to use.  By default, B<%man%> uses B<%manpath%> "
+"derived code to determine the path to search.  This option overrides the "
+"$B<MANPATH> environment variable and causes option B<-m> to be ignored."
+msgstr ""
+"Norādīt alternatīvu izmantojamo manpath.  Pēc noklusējuma B<%man%> izmanto "
+"no B<%manpath%> atvasinātu kodu, lai noteiktu meklēšanas ceļu.  Šī opcija "
+"ignorē vides mainīgo $B<MANPATH> un liek ignorēt opciju B<-m>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:611
+msgid ""
+"A path specified as a manpath must be the root of a manual page hierarchy "
+"structured into sections as described in the man-db manual (under \"The "
+"manual page system\").  To view manual pages outside such hierarchies, see "
+"the B<-l> option."
+msgstr ""
+"Ceļam, kas norādīts kā manpath, jābūt sadaļās strukturētas rokasgrāmatas "
+"lapu hierarhijas saknei, kā aprakstīts man-db rokasgrāmatā (nodaļā \"The "
+"manual page system\").  Lai skatītu rokasgrāmatas lapas ārpus šādām "
+"hierarhijām, skatiet opciju B<-l>."
+
+#. type: TP
+#: ../../man/man1/man.man1:611
+#, no-wrap
+msgid "B<-S> I<list\\/>, B<-s> I<list\\/>, B<--sections=>I<list\\/>"
+msgstr "B<-S> I<saraksts\\/>, B<-s> I<saraksts\\/>, B<--sections=>I<saraksts\\/>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:625
+msgid ""
+"The given I<list> is a colon- or comma-separated list of sections, used to "
+"determine which manual sections to search and in what order.  This option "
+"overrides the $B<MANSECT> environment variable.  (The B<-s> spelling is for "
+"compatibility with System V.)"
+msgstr ""
+"Norādītais I<saraksts> ir ar koliem vai komatiem atdalīts sadaļu saraksts, "
+"ko izmanto, lai noteiktu, kurās rokasgrāmatas sadaļās un kādā secībā "
+"meklēt.  Šī opcija ignorē vides mainīgo $B<MANSECT>.  (Pieraksts B<-s> ir "
+"saderībai ar System V.)"
+
+#. type: TP
+#: ../../man/man1/man.man1:625
+#, no-wrap
+msgid "B<-e\\ >I<sub-extension>,\\ B<--extension=>I<sub-extension>"
+msgstr "B<-e\\ >I<apakšpaplašinājums>,\\ B<--extension=>I<apakšpaplašinājums>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:659
+msgid ""
+"Some systems incorporate large packages of manual pages, such as those that "
+"accompany the B<Tcl> package, into the main manual page hierarchy.  To get "
+"around the problem of having two manual pages with the same name such as "
+"B<exit>(3), the B<Tcl> pages were usually all assigned to section B<l>.  As "
+"this is unfortunate, it is now possible to put the pages in the correct "
+"section, and to assign a specific \"extension\" to them, in this case, "
+"B<exit>(3tcl).  Under normal operation, B<%man%> will display B<exit>(3)  in "
+"preference to B<exit>(3tcl).  To negotiate this situation and to avoid "
+"having to know which section the page you require resides in, it is now "
+"possible to give B<%man%> a I<sub-extension> string indicating which package "
+"the page must belong to.  Using the above example, supplying the option B<-"
+"e\\ tcl> to B<%man%> will restrict the search to pages having an extension "
+"of B<*tcl>."
+msgstr ""
+"Dažas sistēmas galvenajā rokasgrāmatas lapu hierarhijā iekļauj lielas "
+"rokasgrāmatas lapu pakotnes, piemēram, tās, kas pievienotas pakotnei "
+"B<Tcl>.  Lai apietu problēmu, ka ir divas rokasgrāmatas lapas ar vienādu "
+"nosaukumu, piemēram, B<exit>(3), B<Tcl> lapas parasti visas tika iedalītas "
+"sadaļā B<l>.  Tā kā tas nav vēlams, tagad lapas ir iespējams ievietot "
+"pareizajā sadaļā un piešķirt tām noteiktu „paplašinājumu”, šajā gadījumā "
+"B<exit>(3tcl).  Parastā darbībā B<%man%> priekšroku dos B<exit>(3), nevis "
+"B<exit>(3tcl).  Lai tiktu galā ar šo situāciju un nebūtu jāzina, kurā sadaļā "
+"atrodas vajadzīgā lapa, tagad B<%man%> ir iespējams padot "
+"I<apakšpaplašinājuma> virkni, kas norāda, kurai pakotnei lapai jāpieder.  "
+"Izmantojot iepriekšējo piemēru, opcija B<-e\\ tcl> ierobežos B<%man%> "
+"meklēšanu ar lapām, kuru paplašinājums ir B<*tcl>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:663
+msgid "Ignore case when searching for manual pages.  This is the default."
+msgstr "Meklējot rokasgrāmatas lapas, ignorēt reģistru.  Tas ir noklusējums."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:666
+msgid "Search for manual pages case-sensitively."
+msgstr "Meklēt rokasgrāmatas lapas, šķirojot reģistru."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:676
+msgid ""
+"Show all pages with any part of either their names or their descriptions "
+"matching each I<page> argument as a regular expression, as with "
+"B<apropos>(1).  Since there is usually no reasonable way to pick a \"best\" "
+"page when searching for a regular expression, this option implies B<-a>."
+msgstr ""
+"Rādīt visas lapas, kuru nosaukuma vai apraksta jebkura daļa atbilst katram "
+"I<lapas> argumentam kā regulārajai izteiksmei, kā B<apropos>(1).  Tā kā, "
+"meklējot regulāro izteiksmi, parasti nav saprātīga veida izvēlēties „labāko” "
+"lapu, šī opcija ietver B<-a>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:691
+msgid ""
+"Show all pages with any part of either their names or their descriptions "
+"matching each I<page> argument using shell-style wildcards, as with "
+"B<apropos>(1)  B<--wildcard>.  The I<page> argument must match the entire "
+"name or description, or match on word boundaries in the description.  Since "
+"there is usually no reasonable way to pick a \"best\" page when searching "
+"for a wildcard, this option implies B<-a>."
+msgstr ""
+"Rādīt visas lapas, kuru nosaukuma vai apraksta jebkura daļa atbilst katram "
+"I<lapas> argumentam, izmantojot čaulas stila aizstājējzīmes, kā "
+"B<apropos>(1) B<--wildcard>.  I<Lapas> argumentam jāatbilst visam nosaukumam "
+"vai aprakstam vai jāatbilst apraksta vārdu robežās.  Tā kā, meklējot ar "
+"aizstājējzīmēm, parasti nav saprātīga veida izvēlēties „labāko” lapu, šī "
+"opcija ietver B<-a>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:700
+msgid ""
+"If the B<--regex> or B<--wildcard> option is used, match only page names, "
+"not page descriptions, as with B<whatis>(1).  Otherwise, no effect."
+msgstr ""
+"Ja izmantota opcija B<--regex> vai B<--wildcard>, salīdzināt tikai ar lapu "
+"nosaukumiem, nevis lapu aprakstiem, kā B<whatis>(1).  Pretējā gadījumā bez "
+"ietekmes."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:708
+msgid ""
+"By default, B<%man%> will exit after displaying the most suitable manual "
+"page it finds.  Using this option forces B<%man%> to display all the manual "
+"pages with names that match the search criteria."
+msgstr ""
+"Pēc noklusējuma B<%man%> iziet pēc piemērotākās atrastās rokasgrāmatas lapas "
+"parādīšanas.  Šī opcija liek B<%man%> parādīt visas rokasgrāmatas lapas, "
+"kuru nosaukumi atbilst meklēšanas kritērijiem."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:716
+msgid ""
+"This option causes B<%man%> to update its database caches of installed "
+"manual pages.  This is only needed in rare situations, and it is normally "
+"better to run B<%mandb%>(8)  instead."
+msgstr ""
+"Šī opcija liek B<%man%> atjaunināt instalēto rokasgrāmatas lapu datubāzu "
+"kešatmiņas.  Tas vajadzīgs tikai retos gadījumos, un parasti labāk ir "
+"palaist B<%mandb%>(8)."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:728
+msgid ""
+"By default, B<%man%> will try to interpret pairs of manual page names given "
+"on the command line as equivalent to a single manual page name containing a "
+"hyphen or an underscore.  This supports the common pattern of programs that "
+"implement a number of subcommands, allowing them to provide manual pages for "
+"each that can be accessed using similar syntax as would be used to invoke "
+"the subcommands themselves.  For example:"
+msgstr ""
+"Pēc noklusējuma B<%man%> mēģinās interpretēt komandrindā norādītus "
+"rokasgrāmatas lapu nosaukumu pārus kā līdzvērtīgus vienam rokasgrāmatas "
+"lapas nosaukumam, kas satur defisi vai pasvītru.  Tas atbalsta izplatīto "
+"programmu modeli, kas realizē vairākas apakškomandas, ļaujot tām nodrošināt "
+"rokasgrāmatas lapas katrai no tām, kurām var piekļūt ar līdzīgu sintaksi, "
+"kādu izmantotu pašu apakškomandu izsaukšanai.  Piemēram:"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:737
+msgid "To disable this behaviour, use the B<--no-subpages> option."
+msgstr "Lai atspējotu šo uzvedību, izmantojiet opciju B<--no-subpages>."
+
+#. type: SS
+#: ../../man/man1/man.man1:744
+#, no-wrap
+msgid "Controlling formatted output"
+msgstr "Formatētās izvades vadība"
+
+#. type: TP
+#: ../../man/man1/man.man1:745
+#, no-wrap
+msgid "B<-P\\ >I<pager>,\\ B<--pager=>I<pager>"
+msgstr "B<-P\\ >I<lapotājs>,\\ B<--pager=>I<lapotājs>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:766
+msgid ""
+"Specify which output pager to use.  By default, B<%man%> uses B<%pager%>, "
+"falling back to B<%cat%> if B<%pager%> is not found or is not executable.  "
+"This option overrides the $B<MANPAGER> environment variable, which in turn "
+"overrides the $B<PAGER> environment variable.  It is not used in conjunction "
+"with B<-f> or B<-k>."
+msgstr ""
+"Norādīt, kuru izvades lapotāju izmantot.  Pēc noklusējuma B<%man%> izmanto "
+"B<%pager%>, bet, ja B<%pager%> nav atrasts vai nav izpildāms, izmanto "
+"B<%cat%>.  Šī opcija ignorē vides mainīgo $B<MANPAGER>, kas savukārt ignorē "
+"vides mainīgo $B<PAGER>.  To neizmanto kopā ar B<-f> vai B<-k>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:772 ../../man/man1/man.man1:1143
+msgid ""
+"The value may be a simple command name or a command with arguments, and may "
+"use shell quoting (backslashes, single quotes, or double quotes).  It may "
+"not use pipes to connect multiple commands; if you need that, use a wrapper "
+"script, which may take the file to display either as an argument or on "
+"standard input."
+msgstr ""
+"Vērtība var būt vienkāršs komandas nosaukums vai komanda ar argumentiem, un "
+"tajā var izmantot čaulas pēdiņas (atpakaļvērstās slīpsvītras, vienpēdiņas "
+"vai dubultpēdiņas).  Tajā nevar izmantot cauruļvadus vairāku komandu "
+"savienošanai; ja tas nepieciešams, izmantojiet ietinējskriptu, kas parādāmo "
+"failu var saņemt kā argumentu vai standarta ievadē."
+
+#. type: TP
+#: ../../man/man1/man.man1:772
+#, no-wrap
+msgid "B<-r\\ >I<prompt>,\\ B<--prompt=>I<prompt>"
+msgstr "B<-r\\ >I<uzvedne>,\\ B<--prompt=>I<uzvedne>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:780
+msgid ""
+"If a recent version of B<less> is used as the pager, B<%man%> will attempt "
+"to set its prompt and some sensible options.  The default prompt looks like"
+msgstr ""
+"Ja kā lapotājs tiek izmantota jauna B<less> versija, B<%man%> mēģinās "
+"iestatīt tā uzvedni un dažas saprātīgas opcijas.  Noklusējuma uzvedne "
+"izskatās šādi"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:782
+msgid "B< Manual page>I< name>B<(>I<sec>B<) line>I< x>"
+msgstr "B< Rokasgrāmatas lapa>I< nosaukums>B<(>I<sad>B<) line>I< x>"
+
+#. The default options are
+#. .BR \-six8 .
+#. The actual default will depend on your chosen
+#. .BR locale .
+#. type: Plain text
+#: ../../man/man1/man.man1:797
+msgid ""
+"where I<name> denotes the manual page name, I<sec> denotes the section it "
+"was found under and I<x> the current line number.  This is achieved by using "
+"the $B<LESS> environment variable."
+msgstr ""
+"kur I<nosaukums> apzīmē rokasgrāmatas lapas nosaukumu, I<sad> — sadaļu, kurā "
+"tā atrasta, un I<x> — pašreizējās rindas numuru.  To panāk, izmantojot vides "
+"mainīgo $B<LESS>."
+
+#. You may need to do this if your
+#. version of
+#. .B less
+#. rejects the default options or if you prefer a different prompt.
+#. type: Plain text
+#: ../../man/man1/man.man1:810
+msgid ""
+"Supplying B<-r> with a string will override this default.  The string may "
+"contain the text B<$MAN_PN> which will be expanded to the name of the "
+"current manual page and its section name surrounded by \"(\" and \")\".  The "
+"string used to produce the default could be expressed as"
+msgstr ""
+"Norādot B<-r> ar virkni, šis noklusējums tiks ignorēts.  Virkne var saturēt "
+"tekstu B<$MAN_PN>, kas tiks izvērsts par pašreizējās rokasgrāmatas lapas "
+"nosaukumu un tās sadaļas nosaukumu, ieskautu \"(\" un \")\".  Noklusējuma "
+"vērtības iegūšanai izmantoto virkni varētu izteikt šādi"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:812
+msgid "B<\\e\\ Manual\\e\\ page\\e\\ \\e$MAN_PN\\e\\ ?ltline\\e\\ %lt?L/%L.:>"
+msgstr ""
+"B<\\e\\ Rokasgrāmatas\\e\\ lapa\\e\\ \\e$MAN_PN\\e\\ ?ltline\\e\\ %lt?L/%L.:>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:814
+msgid "B<byte\\e\\ %bB?s/%s..?\\e\\ (END):?pB\\e\\ %pB\\e\\e%..>"
+msgstr "B<byte\\e\\ %bB?s/%s..?\\e\\ (END):?pB\\e\\ %pB\\e\\e%..>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:816
+msgid "B<(press h for help or q to quit)>"
+msgstr "B<(press h for help or q to quit)>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:831
+msgid ""
+"It is broken into three lines here for the sake of readability only.  For "
+"its meaning see the B<less>(1)  manual page.  The prompt string is first "
+"evaluated by the shell.  All double quotes, back-quotes and backslashes in "
+"the prompt must be escaped by a preceding backslash.  The prompt string may "
+"end in an escaped $ which may be followed by further options for less.  By "
+"default B<%man%> sets the B<-ix8> options."
+msgstr ""
+"Šeit tā ir sadalīta trīs rindās tikai lasāmības labad.  Tās nozīmi skatiet "
+"B<less>(1) rokasgrāmatas lapā.  Uzvednes virkni vispirms izvērtē čaula.  "
+"Visām dubultpēdiņām, atpakaļpēdiņām un atpakaļvērstajām slīpsvītrām uzvednē "
+"jāliek priekšā atpakaļvērstā slīpsvītra.  Uzvednes virkne var beigties ar $, "
+"kam priekšā ir atpakaļvērstā slīpsvītra, un aiz tā var sekot citas less "
+"opcijas.  Pēc noklusējuma B<%man%> iestata opcijas B<-ix8>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:836
+msgid ""
+"The $B<MANLESS> environment variable described below may be used to set a "
+"default prompt string if none is supplied on the command line."
+msgstr ""
+"Tālāk aprakstīto vides mainīgo $B<MANLESS> var izmantot, lai iestatītu "
+"noklusējuma uzvednes virkni, ja komandrindā tā nav norādīta."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:862
+msgid ""
+"When viewing a pure I<ascii>(7)  manual page on a 7 bit terminal or terminal "
+"emulator, some characters may not display correctly when using the "
+"I<latin1>(7)  device description with B<GNU> B<nroff>.  This option allows "
+"pure I<ascii> manual pages to be displayed in I<ascii> with the I<latin1> "
+"device.  It will not translate any I<latin1> text.  The following table "
+"shows the translations performed: some parts of it may only be displayed "
+"properly when using B<GNU> B<nroff>'s I<latin1>(7)  device."
+msgstr ""
+"Skatot tīru I<ascii>(7) rokasgrāmatas lapu 7 bitu terminālī vai termināļa "
+"emulatorā, dažas rakstzīmes var netikt parādītas pareizi, izmantojot "
+"I<latin1>(7) ierīces aprakstu ar B<GNU> B<nroff>.  Šī opcija ļauj tīras "
+"I<ascii> rokasgrāmatas lapas ar I<latin1> ierīci parādīt I<ascii> kodējumā.  "
+"Tā nepārveidos nekādu I<latin1> tekstu.  Šajā tabulā parādīti veiktie "
+"pārveidojumi: dažas tās daļas var tikt pareizi parādītas tikai, izmantojot "
+"B<GNU> B<nroff> I<latin1>(7) ierīci."
+
+#. type: tbl table
+#: ../../man/man1/man.man1:871
+#, no-wrap
+msgid "Description"
+msgstr "Apraksts"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:871
+#, no-wrap
+msgid "Octal"
+msgstr "Astotnieku"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:873
+#, no-wrap
+msgid "continuation hyphen"
+msgstr "turpinājuma defise"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:874
+#, no-wrap
+msgid "bullet (middle dot)"
+msgstr "aizzīme (vidējais punkts)"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:875
+#, no-wrap
+msgid "acute accent"
+msgstr "akūta akcents"
+
+#. type: tbl table
+#: ../../man/man1/man.man1:876
+#, no-wrap
+msgid "multiplication sign"
+msgstr "reizināšanas zīme"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:897
+msgid ""
+"If the I<latin1> column displays correctly, your terminal may be set up for "
+"I<latin1> characters and this option is not necessary.  If the I<latin1> and "
+"I<ascii> columns are identical, you are reading this page using this option "
+"or B<%man%> did not format this page using the I<latin1> device "
+"description.  If the I<latin1> column is missing or corrupt, you may need to "
+"view manual pages with this option."
+msgstr ""
+"Ja I<latin1> kolonna tiek parādīta pareizi, jūsu terminālis, iespējams, ir "
+"iestatīts I<latin1> rakstzīmēm, un šī opcija nav nepieciešama.  Ja I<latin1> "
+"un I<ascii> kolonnas ir identiskas, jūs lasāt šo lapu, izmantojot šo opciju, "
+"vai arī B<%man%> šo lapu neformatēja, izmantojot I<latin1> ierīces "
+"aprakstu.  Ja I<latin1> kolonnas trūkst vai tā ir bojāta, jums, iespējams, "
+"jāskata rokasgrāmatas lapas ar šo opciju."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:908
+msgid ""
+"This option is ignored when using options B<-t>, B<-H>, B<-T>, or B<-Z> and "
+"may be useless for B<nroff> other than B<GNU's>."
+msgstr ""
+"Šī opcija tiek ignorēta, izmantojot opcijas B<-t>, B<-H>, B<-T> vai B<-Z>, "
+"un var būt nelietderīga citām B<nroff> versijām, kas nav B<GNU>."
+
+#. type: TP
+#: ../../man/man1/man.man1:908
+#, no-wrap
+msgid "B<-E\\ >I<encoding>,\\ B<--encoding>=I<encoding>"
+msgstr "B<-E\\ >I<kodējums>,\\ B<--encoding>=I<kodējums>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:919
+msgid ""
+"Generate output for a character encoding other than the default.  For "
+"backward compatibility, I<encoding> may be an B<nroff> device such as "
+"B<ascii>, B<latin1>, or B<utf8> as well as a true character encoding such as "
+"B<UTF-8>."
+msgstr ""
+"Ģenerēt izvadi rakstzīmju kodējumam, kas atšķiras no noklusējuma.  "
+"Atpakaļsaderības dēļ I<kodējums> var būt B<nroff> ierīce, piemēram, "
+"B<ascii>, B<latin1> vai B<utf8>, kā arī īsts rakstzīmju kodējums, piemēram, "
+"B<UTF-8>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:928
+msgid ""
+"Normally, B<nroff> will automatically hyphenate text at line breaks even in "
+"words that do not contain hyphens, if it is necessary to do so to lay out "
+"words on a line without excessive spacing.  This option disables automatic "
+"hyphenation, so words will only be hyphenated if they already contain "
+"hyphens."
+msgstr ""
+"Parasti B<nroff> rindu pārnesumos automātiski dala vārdus pat tad, ja tie "
+"nesatur defises, ja tas nepieciešams, lai izkārtotu vārdus rindā bez "
+"pārmērīgām atstarpēm.  Šī opcija atspējo automātisko vārdu dalīšanu, tāpēc "
+"vārdi tiks dalīti tikai tad, ja tie jau satur defises."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:937
+msgid ""
+"If you are writing a manual page and simply want to prevent B<nroff> from "
+"hyphenating a word at an inappropriate point, do not use this option, but "
+"consult the B<nroff> documentation instead; for instance, you can put \"\\e%"
+"\" inside a word to indicate that it may be hyphenated at that point, or put "
+"\"\\e%\" at the start of a word to prevent it from being hyphenated."
+msgstr ""
+"Ja rakstāt rokasgrāmatas lapu un vienkārši vēlaties neļaut B<nroff> dalīt "
+"vārdu nepiemērotā vietā, neizmantojiet šo opciju, bet skatiet B<nroff> "
+"dokumentāciju; piemēram, varat ievietot vārdā \"\\e%\", lai norādītu, ka "
+"tajā vietā to drīkst dalīt, vai ievietot \"\\e%\" vārda sākumā, lai to "
+"nedalītu vispār."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:944
+msgid ""
+"Normally, B<nroff> will automatically justify text to both margins.  This "
+"option disables full justification, leaving justified only to the left "
+"margin, sometimes called \"ragged-right\" text."
+msgstr ""
+"Parasti B<nroff> automātiski izlīdzina tekstu pie abām malām.  Šī opcija "
+"atspējo pilno izlīdzināšanu, atstājot tekstu izlīdzinātu tikai pie kreisās "
+"malas — to dažreiz sauc par tekstu ar „robotu labo malu”."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:951
+msgid ""
+"If you are writing a manual page and simply want to prevent B<nroff> from "
+"justifying certain paragraphs, do not use this option, but consult the "
+"B<nroff> documentation instead; for instance, you can use the \".na\", "
+"\".nf\", \".fi\", and \".ad\" requests to temporarily disable adjusting and "
+"filling."
+msgstr ""
+"Ja rakstāt rokasgrāmatas lapu un vienkārši vēlaties neļaut B<nroff> "
+"izlīdzināt noteiktas rindkopas, neizmantojiet šo opciju, bet skatiet "
+"B<nroff> dokumentāciju; piemēram, varat izmantot pieprasījumus \".na\", "
+"\".nf\", \".fi\" un \".ad\", lai uz laiku atspējotu izlīdzināšanu un "
+"aizpildīšanu."
+
+#. type: TP
+#: ../../man/man1/man.man1:951
+#, no-wrap
+msgid "B<-p\\ >I<string>,\\ B<--preprocessor=>I<string>"
+msgstr "B<-p\\ >I<virkne>,\\ B<--preprocessor=>I<virkne>"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:970
+msgid ""
+"Specify the sequence of preprocessors to run before B<nroff> or B<troff>/"
+"B<groff>.  Not all installations will have a full set of preprocessors.  "
+"Some of the preprocessors and the letters used to designate them are: B<eqn> "
+"(B<e>), B<grap> (B<g>), B<pic> (B<p>), B<tbl> (B<t>), B<vgrind> (B<v>), "
+"B<refer> (B<r>).  This option overrides the $B<MANROFFSEQ> environment "
+"variable.  B<%zsoelim%> is always run as the very first preprocessor."
+msgstr ""
+"Norādīt priekšapstrādātāju secību, kas jāpalaiž pirms B<nroff> vai B<troff>/"
+"B<groff>.  Ne visās instalācijās būs pilna priekšapstrādātāju kopa.  Daži "
+"priekšapstrādātāji un burti, ar ko tos apzīmē: B<eqn> (B<e>), B<grap> "
+"(B<g>), B<pic> (B<p>), B<tbl> (B<t>), B<vgrind> (B<v>), B<refer> (B<r>).  Šī "
+"opcija ignorē vides mainīgo $B<MANROFFSEQ>.  B<%zsoelim%> vienmēr tiek "
+"palaists kā pats pirmais priekšapstrādātājs."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:980
+msgid ""
+"Use I<%troff%> to format the manual page to stdout.  This option is not "
+"required in conjunction with B<-H>, B<-T>, or B<-Z>."
+msgstr ""
+"Izmantot I<%troff%>, lai formatētu rokasgrāmatas lapu uz stdout.  Šī opcija "
+"nav nepieciešama kopā ar B<-H>, B<-T> vai B<-Z>."
+
+#. type: TP
+#: ../../man/man1/man.man1:980
+#, no-wrap
+msgid "B<-T>[I<device\\/>], B<--troff-device>[=I<device\\/>]"
+msgstr "B<-T>[I<ierīce\\/>], B<--troff-device>[=I<ierīce\\/>]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:998
+msgid ""
+"This option is used to change B<groff> (or possibly B<troff's>)  output to "
+"be suitable for a device other than the default.  It implies B<-t>.  "
+"Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
+"B<utf8>, B<X75> and B<X100>."
+msgstr ""
+"Šo opciju izmanto, lai mainītu B<groff> (vai, iespējams, B<troff>) izvadi, "
+"lai tā būtu piemērota ierīcei, kas nav noklusējuma ierīce.  Tā ietver B<-"
+"t>.  Piemēri (groff 1.23.0 versijā) ir B<dvi>, B<latin1>, B<pdf>, B<ps>, "
+"B<utf8>, B<X75> un B<X100>."
+
+#. type: TP
+#: ../../man/man1/man.man1:998
+#, no-wrap
+msgid "B<-H>[I<browser\\/>], B<--html>[=I<browser\\/>]"
+msgstr "B<-H>[I<pārlūks\\/>], B<--html>[=I<pārlūks\\/>]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1014
+msgid ""
+"This option will cause B<groff> to produce HTML output, and will display "
+"that output in a web browser.  The choice of browser is determined by the "
+"optional I<browser> argument if one is provided, by the $B<BROWSER> "
+"environment variable, or by a compile-time default if that is unset (usually "
+"B<lynx>).  This option implies B<-t>, and will only work with B<GNU> "
+"B<troff>."
+msgstr ""
+"Šī opcija liks B<groff> veidot HTML izvadi un parādīs šo izvadi tīmekļa "
+"pārlūkā.  Pārlūku nosaka neobligātais arguments I<pārlūks>, ja tas norādīts, "
+"vides mainīgais $B<BROWSER> vai, ja tas nav iestatīts, kompilēšanas laikā "
+"noteikts noklusējums (parasti B<lynx>).  Šī opcija ietver B<-t> un darbosies "
+"tikai ar B<GNU> B<troff>."
+
+#. type: TP
+#: ../../man/man1/man.man1:1014
+#, no-wrap
+msgid "B<-X>[I<dpi\\/>], B<--gxditview>[=I<dpi\\/>]"
+msgstr "B<-X>[I<dpi\\/>], B<--gxditview>[=I<dpi\\/>]"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1028
+msgid ""
+"This option displays the output of B<groff> in a graphical window using the "
+"B<gxditview> program.  The I<dpi> (dots per inch) may be 75, 75-12, 100, or "
+"100-12, defaulting to 75; the -12 variants use a 12-point base font.  This "
+"option implies B<-T> with the X75, X75-12, X100, or X100-12 device "
+"respectively."
+msgstr ""
+"Šī opcija parāda B<groff> izvadi grafiskā logā, izmantojot programmu "
+"B<gxditview>.  I<dpi> (punkti collā) var būt 75, 75-12, 100 vai 100-12, "
+"noklusējums ir 75; -12 varianti izmanto 12 punktu bāzes fontu.  Šī opcija "
+"ietver B<-T> ar attiecīgi ierīci X75, X75-12, X100 vai X100-12."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1044
+msgid ""
+"B<groff> will run B<troff> and then use an appropriate post-processor to "
+"produce output suitable for the chosen device.  If I<%troff%> is B<groff>, "
+"this option is passed to B<groff> and will suppress the use of a post-"
+"processor.  It implies B<-t>."
+msgstr ""
+"B<groff> palaidīs B<troff> un pēc tam izmantos atbilstošu pēcapstrādātāju, "
+"lai veidotu izvēlētajai ierīcei piemērotu izvadi.  Ja I<%troff%> ir "
+"B<groff>, šī opcija tiek nodota B<groff> un novērsīs pēcapstrādātāja "
+"izmantošanu.  Tā ietver B<-t>."
+
+#. type: SS
+#: ../../man/man1/man.man1:1044
+#, no-wrap
+msgid "Getting help"
+msgstr "Palīdzības saņemšana"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1067
+msgid "A child process returned a non-zero exit status."
+msgstr "Bērnprocess atgrieza izejas statusu, kas nav nulle."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1070
+msgid ""
+"At least one of the pages/files/keywords didn't exist or wasn't matched."
+msgstr ""
+"Vismaz viena no lapām/failiem/atslēgvārdiem neeksistēja vai netika atrasta "
+"atbilstība."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1077
+msgid ""
+"If $B<MANPATH> is set, its value is used as the path to search for manual "
+"pages."
+msgstr ""
+"Ja $B<MANPATH> ir iestatīts, tā vērtība tiek izmantota kā rokasgrāmatas lapu "
+"meklēšanas ceļš."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1096
+msgid ""
+"Every time B<man> invokes the formatter (B<nroff>, B<troff>, or B<groff>), "
+"it adds the contents of $B<MANROFFOPT> to the formatter's command line."
+msgstr ""
+"Ikreiz, kad B<man> izsauc formatētāju (B<nroff>, B<troff> vai B<groff>), tā "
+"pievieno $B<MANROFFOPT> saturu formatētāja komandrindai."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1101
+msgid ""
+"For example, B<MANROFFOPT=-P-i> tells the formatter to use italic text "
+"(which is only supported by some terminals) rather than underlined text."
+msgstr ""
+"Piemēram, B<MANROFFOPT=-P-i> liek formatētājam izmantot kursīvu (ko atbalsta "
+"tikai daži termināļi), nevis pasvītrotu tekstu."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1108
+msgid ""
+"If $B<MANROFFSEQ> is set, its value is used to determine the set of "
+"preprocessors to pass each manual page through.  The default preprocessor "
+"list is system dependent."
+msgstr ""
+"Ja $B<MANROFFSEQ> ir iestatīts, tā vērtība tiek izmantota, lai noteiktu "
+"priekšapstrādātāju kopu, caur kuru izlaist katru rokasgrāmatas lapu.  "
+"Noklusējuma priekšapstrādātāju saraksts ir atkarīgs no sistēmas."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1120 ../../man/man8/catman.man8:88
+msgid ""
+"If $B<MANSECT> is set, its value is a colon-delimited list of sections and "
+"it is used to determine which manual sections to search and in what order.  "
+"The default is \"%sections%\", unless overridden by the B<SECTION> directive "
+"in I<%manpath_config_file%>."
+msgstr ""
+"Ja $B<MANSECT> ir iestatīts, tā vērtība ir ar koliem atdalīts sadaļu "
+"saraksts, ko izmanto, lai noteiktu, kurās rokasgrāmatas sadaļās un kādā "
+"secībā meklēt.  Noklusējums ir \"%sections%\", ja vien to neignorē direktīva "
+"B<SECTION> failā I<%manpath_config_file%>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1137
+msgid ""
+"If $B<MANPAGER> or $B<PAGER> is set ($B<MANPAGER> is used in preference), "
+"its value is used as the name of the program used to display the manual "
+"page.  By default, B<%pager%> is used, falling back to B<%cat%> if "
+"B<%pager%> is not found or is not executable."
+msgstr ""
+"Ja $B<MANPAGER> vai $B<PAGER> ir iestatīts (priekšroka tiek dota "
+"$B<MANPAGER>), tā vērtība tiek izmantota kā rokasgrāmatas lapas parādīšanai "
+"izmantotās programmas nosaukums.  Pēc noklusējuma tiek izmantots B<%pager%>, "
+"bet, ja B<%pager%> nav atrasts vai nav izpildāms, tiek izmantots B<%cat%>."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1162
+msgid ""
+"If $B<MANLESS> is set, its value will be used as the default prompt string "
+"for the B<less> pager, as if it had been passed using the B<-r> option (so "
+"any occurrences of the text B<$MAN_PN> will be expanded in the same way).  "
+"For example, if you want to set the prompt string unconditionally to \\(lqmy "
+"prompt string\\(rq, set $B<MANLESS> to \\(oqB<-Psmy\\ prompt\\ string>\\"
+"(cq.  Using the B<-r> option overrides this environment variable."
+msgstr ""
+"Ja $B<MANLESS> ir iestatīts, tā vērtība tiks izmantota kā lapotāja B<less> "
+"noklusējuma uzvednes virkne, it kā tā būtu padota ar opciju B<-r> (tātad "
+"visi teksta B<$MAN_PN> gadījumi tiks izvērsti tāpat).  Piemēram, ja vēlaties "
+"beznosacījuma kārtā iestatīt uzvednes virkni uz \\(lqmana uzvednes virkne\\"
+"(rq, iestatiet $B<MANLESS> uz \\(oqB<-Psmana\\ uzvednes\\ virkne>\\(cq.  "
+"Opcijas B<-r> izmantošana ignorē šo vides mainīgo."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1178
+msgid ""
+"If $B<BROWSER> is set, its value is a colon-delimited list of commands, each "
+"of which in turn is used to try to start a web browser for B<man> B<--"
+"html>.  In each command, I<%s> is replaced by a filename containing the HTML "
+"output from B<groff>, I<%%> is replaced by a single percent sign (%), and "
+"I<%c> is replaced by a colon (:)."
+msgstr ""
+"Ja $B<BROWSER> ir iestatīts, tā vērtība ir ar koliem atdalīts komandu "
+"saraksts, no kurām katru pēc kārtas izmanto, lai mēģinātu palaist tīmekļa "
+"pārlūku komandai B<man> B<--html>.  Katrā komandā I<%s> tiek aizstāts ar "
+"faila nosaukumu, kas satur B<groff> HTML izvadi, I<%%> tiek aizstāts ar "
+"vienu procentu zīmi (%), un I<%c> tiek aizstāts ar kolu (:)."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1201
+msgid ""
+"If $B<MANOPT> is set, it will be parsed prior to B<%man%'s> command line and "
+"is expected to be in a similar format.  As all of the other B<%man%> "
+"specific environment variables can be expressed as command line options, and "
+"are thus candidates for being included in $B<MANOPT> it is expected that "
+"they will become obsolete.  N.B.  All spaces that should be interpreted as "
+"part of an option's argument must be escaped."
+msgstr ""
+"Ja $B<MANOPT> ir iestatīts, tas tiks parsēts pirms B<%man%> komandrindas, un "
+"tiek sagaidīts, ka tam būs līdzīgs formāts.  Tā kā visus pārējos B<%man%> "
+"specifiskos vides mainīgos var izteikt kā komandrindas opcijas un tātad tie "
+"ir kandidāti iekļaušanai $B<MANOPT>, sagaidāms, ka tie kļūs novecojuši.  "
+"N.B.  Visām atstarpēm, kas jāinterpretē kā daļa no opcijas argumenta, jāliek "
+"priekšā atpakaļvērstā slīpsvītra."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1215
+msgid ""
+"If $B<MANWIDTH> is set, its value is used as the line length for which "
+"manual pages should be formatted.  If it is not set, manual pages will be "
+"formatted with a line length appropriate to the current terminal (using the "
+"value of $B<COLUMNS>, and B<ioctl>(2)  if available, or falling back to 80 "
+"characters if neither is available).  Cat pages will only be saved when the "
+"default formatting can be used, that is when the terminal line length is "
+"between 66 and 80 characters."
+msgstr ""
+"Ja $B<MANWIDTH> ir iestatīts, tā vērtība tiek izmantota kā rindas garums, "
+"kādam jāformatē rokasgrāmatas lapas.  Ja tas nav iestatīts, rokasgrāmatas "
+"lapas tiks formatētas ar pašreizējam terminālim atbilstošu rindas garumu "
+"(izmantojot $B<COLUMNS> vērtību un B<ioctl>(2), ja pieejams, vai 80 "
+"rakstzīmes, ja neviens no tiem nav pieejams).  Cat lapas tiks saglabātas "
+"tikai tad, ja var izmantot noklusējuma formatējumu, t. i., ja termināļa "
+"rindas garums ir no 66 līdz 80 rakstzīmēm."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1226
+msgid ""
+"Normally, when output is not being directed to a terminal (such as to a file "
+"or a pipe), formatting characters are discarded to make it easier to read "
+"the result without special tools.  However, if $B<MAN_KEEP_FORMATTING> is "
+"set to any non-empty value, these formatting characters are retained.  This "
+"may be useful for wrappers around B<%man%> that can interpret formatting "
+"characters."
+msgstr ""
+"Parasti, ja izvade netiek novirzīta uz termināli (piemēram, uz failu vai "
+"cauruļvadu), formatēšanas rakstzīmes tiek atmestas, lai rezultātu būtu "
+"vieglāk lasīt bez īpašiem rīkiem.  Taču, ja $B<MAN_KEEP_FORMATTING> ir "
+"iestatīts uz jebkuru netukšu vērtību, šīs formatēšanas rakstzīmes tiek "
+"saglabātas.  Tas var noderēt B<%man%> ietinējiem, kas spēj interpretēt "
+"formatēšanas rakstzīmes."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1239
+msgid ""
+"Normally, when output is being directed to a terminal (usually to a pager), "
+"any error output from the command used to produce formatted versions of "
+"manual pages is discarded to avoid interfering with the pager's display.  "
+"Programs such as B<groff> often produce relatively minor error messages "
+"about typographical problems such as poor alignment, which are unsightly and "
+"generally confusing when displayed along with the manual page.  However, "
+"some users want to see them anyway, so, if $B<MAN_KEEP_STDERR> is set to any "
+"non-empty value, error output will be displayed as usual."
+msgstr ""
+"Parasti, ja izvade tiek novirzīta uz termināli (parasti uz lapotāju), visa "
+"kļūdu izvade no komandas, ko izmanto rokasgrāmatas lapu formatēto versiju "
+"veidošanai, tiek atmesta, lai netraucētu lapotāja attēlojumu.  Tādas "
+"programmas kā B<groff> bieži izvada salīdzinoši nenozīmīgus kļūdu ziņojumus "
+"par tipogrāfiskām problēmām, piemēram, sliktu izlīdzinājumu, kas, parādīti "
+"kopā ar rokasgrāmatas lapu, izskatās nepievilcīgi un parasti mulsina.  Taču "
+"daži lietotāji tos tomēr vēlas redzēt, tāpēc, ja $B<MAN_KEEP_STDERR> ir "
+"iestatīts uz jebkuru netukšu vērtību, kļūdu izvade tiks rādīta kā parasti."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1251
+msgid ""
+"On Linux, B<%man%> normally confines subprocesses that handle untrusted data "
+"using a B<seccomp>(2)  sandbox.  This makes it safer to run complex parsing "
+"code over arbitrary manual pages.  If this goes wrong for some reason "
+"unrelated to the content of the page being displayed, you can set "
+"$B<MAN_DISABLE_SECCOMP> to any non-empty value to disable the sandbox."
+msgstr ""
+"Linux sistēmā B<%man%> parasti ierobežo apakšprocesus, kas apstrādā "
+"neuzticamus datus, izmantojot B<seccomp>(2) smilškasti.  Tas padara drošāku "
+"sarežģīta parsēšanas koda palaišanu patvaļīgām rokasgrāmatas lapām.  Ja kāda "
+"iemesla dēļ, kas nav saistīts ar parādāmās lapas saturu, rodas problēmas, "
+"varat iestatīt $B<MAN_DISABLE_SECCOMP> uz jebkuru netukšu vērtību, lai "
+"atspējotu smilškasti."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1259
+msgid ""
+"If the $B<PIPELINE_DEBUG> environment variable is set to \"1\", then "
+"B<%man%> will print debugging messages to standard error describing each "
+"subprocess it runs."
+msgstr ""
+"Ja vides mainīgais $B<PIPELINE_DEBUG> ir iestatīts uz \"1\", B<%man%> "
+"standarta kļūdu izvadē izvadīs atkļūdošanas ziņojumus, kas apraksta katru "
+"palaisto apakšprocesu."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1271
+msgid ""
+"Depending on system and implementation, either or both of $B<LANG> and "
+"$B<LC_MESSAGES> will be interrogated for the current message locale.  "
+"B<%man%> will display its messages in that locale (if available).  See "
+"B<setlocale>(3)  for precise details."
+msgstr ""
+"Atkarībā no sistēmas un realizācijas, lai noteiktu pašreizējo ziņojumu "
+"lokāli, tiks vaicāts $B<LANG> vai $B<LC_MESSAGES>, vai abi.  B<%man%> "
+"parādīs savus ziņojumus šajā lokālē (ja pieejami).  Precīzu informāciju "
+"skatiet B<setlocale>(3)."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1275 ../../man/man1/manpath.man1:114
+#: ../../man/man8/catman.man8:105 ../../man/man8/mandb.man8:189
+msgid "man-db configuration file."
+msgstr "man-db konfigurācijas fails."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1278
+msgid "A global manual page hierarchy."
+msgstr "Globāla rokasgrāmatas lapu hierarhija."
+
+#. type: SH
+#: ../../man/man1/man.man1:1278
+#, no-wrap
+msgid "STANDARDS"
+msgstr "STANDARTI"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1280
+msgid "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
+msgstr "POSIX.1-2001, POSIX.1-2008, POSIX.1-2017."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1297
+msgid ""
+"Documentation for some packages may be available in other formats, such as "
+"B<info>(1)  or HTML."
+msgstr ""
+"Dažu pakotņu dokumentācija var būt pieejama citos formātos, piemēram, "
+"B<info>(1) vai HTML."
+
+#. type: SH
+#: ../../man/man1/man.man1:1297
+#, no-wrap
+msgid "HISTORY"
+msgstr "VĒSTURE"
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1299
+msgid ""
+"1990, 1991 \\(en Originally written by John W.\\& Eaton (jwe@che.utexas.edu)."
+msgstr ""
+"1990, 1991 \\(en Sākotnēji uzrakstīja John W.\\& Eaton (jwe@che.utexas.edu)."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1302
+msgid ""
+"Dec 23 1992: Rik Faith (faith@cs.unc.edu) applied bug fixes supplied by "
+"Willem Kasdorp (wkasdo@nikhefk.nikef.nl)."
+msgstr ""
+"1992. gada 23. decembris: Rik Faith (faith@cs.unc.edu) piemēroja Willem "
+"Kasdorp (wkasdo@nikhefk.nikef.nl) sagatavotos kļūdu labojumus."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1306
+msgid ""
+"30th April 1994 \\(en 23rd February 2000: Wilf.\\& "
+"(G.Wilford@ee.surrey.ac.uk)  has been developing and maintaining this "
+"package with the help of a few dedicated people."
+msgstr ""
+"1994. gada 30. aprīlis \\(en 2000. gada 23. februāris: Wilf.\\& "
+"(G.Wilford@ee.surrey.ac.uk) ar dažu uzticīgu cilvēku palīdzību izstrādāja un "
+"uzturēja šo pakotni."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1310
+msgid ""
+"30th October 1996 \\(en 30th March 2001: Fabrizio Polacco "
+"E<lt>fpolacco@debian.orgE<gt> maintained and enhanced this package for the "
+"Debian project, with the help of all the community."
+msgstr ""
+"1996. gada 30. oktobris \\(en 2001. gada 30. marts: Fabrizio Polacco "
+"E<lt>fpolacco@debian.orgE<gt> ar visas kopienas palīdzību uzturēja un "
+"uzlaboja šo pakotni Debian projektam."
+
+#. type: Plain text
+#: ../../man/man1/man.man1:1313
+msgid ""
+"31st March 2001 \\(en present day: Colin Watson "
+"E<lt>cjwatson@debian.orgE<gt> is now developing and maintaining man-db."
+msgstr ""
+"2001. gada 31. marts \\(en mūsdienas: Colin Watson "
+"E<lt>cjwatson@debian.orgE<gt> tagad izstrādā un uztur man-db."
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:12
+msgid "%man_recode% - convert manual pages to another encoding"
+msgstr "%man_recode% - pārveidot rokasgrāmatas lapas citā kodējumā"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:20
+msgid ""
+"B<%man_recode%> B<-t> I<to-code> {\\|B<--suffix=>I<suffix\\/>\\||\\|B<--in-"
+"place>\\|} [\\|B<-dqhV>\\|] [\\|I<filename>\\|]"
+msgstr ""
+"B<%man_recode%> B<-t> I<uz_kodu> {\\|B<--suffix=>I<sufikss\\/>\\||\\|B<--in-"
+"place>\\|} [\\|B<-dqhV>\\|] [\\|I<faila_nosaukums>\\|]"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:32
+msgid ""
+"B<%man_recode%> converts multiple manual pages from one encoding to another, "
+"guessing the appropriate input encoding for each one.  It is useful when "
+"permanently recoding pages written in legacy character sets, or in build "
+"systems that need to recode a set of pages to a single common encoding "
+"(usually UTF-8) for installation.  When converting many manual pages, this "
+"program is much faster than running B<%man% --recode> or B<%manconv%> on "
+"each page."
+msgstr ""
+"B<%man_recode%> pārveido vairākas rokasgrāmatas lapas no viena kodējuma "
+"citā, katrai uzminot atbilstošo ievades kodējumu.  Tā noder, neatgriezeniski "
+"pārkodējot lapas, kas rakstītas novecojušās rakstzīmju kopās, vai būvēšanas "
+"sistēmās, kurām instalēšanai jāpārkodē lapu kopa vienā kopīgā kodējumā "
+"(parasti UTF-8).  Pārveidojot daudzas rokasgrāmatas lapas, šī programma ir "
+"daudz ātrāka nekā B<%man% --recode> vai B<%manconv%> palaišana katrai lapai."
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:36
+msgid ""
+"If an encoding declaration is found on the first line of a manual page, then "
+"that declaration is used as the input encoding for that page.  Failing that, "
+"the input encoding is guessed based on the file name."
+msgstr ""
+"Ja rokasgrāmatas lapas pirmajā rindā ir atrasta kodējuma deklarācija, šī "
+"deklarācija tiek izmantota kā šīs lapas ievades kodējums.  Ja tādas nav, "
+"ievades kodējums tiek uzminēts pēc faila nosaukuma."
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:38
+msgid "Encoding declarations have the following form:"
+msgstr "Kodējuma deklarācijām ir šāda forma:"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:46 ../../man/man1/manconv.man1:44
+msgid "or (if manual page preprocessors are also to be declared):"
+msgstr "vai (ja jādeklarē arī rokasgrāmatas lapas priekšapstrādātāji):"
+
+#. type: TP
+#: ../../man/man1/man-recode.man1:53
+#, no-wrap
+msgid "B<-t> I<encoding\\/>, B<--to-code=>I<encoding>"
+msgstr "B<-t> I<kodējums\\/>, B<--to-code=>I<kodējums>"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:57
+msgid "Convert manual pages to I<encoding>."
+msgstr "Pārveidot rokasgrāmatas lapas I<kodējumā>."
+
+#. type: TP
+#: ../../man/man1/man-recode.man1:57
+#, no-wrap
+msgid "B<--suffix=>I<suffix>"
+msgstr "B<--suffix=>I<sufikss>"
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:62
+msgid ""
+"Form each output file name by appending I<suffix> to the input file name, "
+"after removing any compression extension."
+msgstr ""
+"Veidot katru izvades faila nosaukumu, pievienojot ievades faila nosaukumam "
+"I<sufiksu> pēc saspiešanas paplašinājuma noņemšanas."
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:66
+msgid ""
+"Overwrite each input file with the output, after removing any compression "
+"extension."
+msgstr ""
+"Pārrakstīt katru ievades failu ar izvadi pēc saspiešanas paplašinājuma "
+"noņemšanas."
+
+#. type: Plain text
+#: ../../man/man1/man-recode.man1:69 ../../man/man1/manconv.man1:64
+msgid "Do not issue error messages when the page cannot be converted."
+msgstr "Neizdot kļūdu ziņojumus, ja lapu nevar pārveidot."
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:12
+msgid "%manconv% - convert manual page from one encoding to another"
+msgstr "%manconv% - pārveidot rokasgrāmatas lapu no viena kodējuma citā"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:20
+msgid ""
+"B<%manconv%> B<-f> [\\|I<from-code>\\|[:I<from-code>\\|.\\|.\\|.]\\|] B<-t> "
+"I<to-code> [\\|B<-dqhV>\\|] [\\|I<filename>\\|]"
+msgstr ""
+"B<%manconv%> B<-f> [\\|I<no_koda>\\|[:I<no_koda>\\|.\\|.\\|.]\\|] B<-t> "
+"I<uz_kodu> [\\|B<-dqhV>\\|] [\\|I<faila_nosaukums>\\|]"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:30
+msgid ""
+"B<%manconv%> converts a manual page from one encoding to another, like "
+"B<iconv>.  Unlike B<iconv>, it can try multiple possible input encodings in "
+"sequence.  This is useful for manual pages installed in directories without "
+"an explicit encoding declaration, since they may be in UTF-8 or in a legacy "
+"character set."
+msgstr ""
+"B<%manconv%> pārveido rokasgrāmatas lapu no viena kodējuma citā, līdzīgi kā "
+"B<iconv>.  Atšķirībā no B<iconv> tā var pēc kārtas izmēģināt vairākus "
+"iespējamos ievades kodējumus.  Tas noder rokasgrāmatas lapām, kas instalētas "
+"direktorijās bez eksplicītas kodējuma deklarācijas, jo tās var būt UTF-8 vai "
+"novecojušā rakstzīmju kopā."
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:36
+msgid ""
+"If an encoding declaration is found on the first line of the manual page, "
+"that declaration overrides any input encodings specified on B<%manconv%>'s "
+"command line.  Encoding declarations have the following form:"
+msgstr ""
+"Ja rokasgrāmatas lapas pirmajā rindā ir atrasta kodējuma deklarācija, šī "
+"deklarācija ignorē visus B<%manconv%> komandrindā norādītos ievades "
+"kodējumus.  Kodējuma deklarācijām ir šāda forma:"
+
+#. type: TP
+#: ../../man/man1/manconv.man1:51
+#, no-wrap
+msgid "B<-f> I<encodings>, B<--from-code> I<encodings>"
+msgstr "B<-f> I<kodējumi>, B<--from-code> I<kodējumi>"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:57
+msgid ""
+"Try each of I<encodings> (a colon-separated list) in sequence as the input "
+"encoding.  The default is to guess likely input encodings based on the file "
+"name."
+msgstr ""
+"Kā ievades kodējumu pēc kārtas izmēģināt katru no I<kodējumiem> (ar koliem "
+"atdalīts saraksts).  Pēc noklusējuma iespējamie ievades kodējumi tiek "
+"uzminēti pēc faila nosaukuma."
+
+#. type: TP
+#: ../../man/man1/manconv.man1:57
+#, no-wrap
+msgid "B<-t> I<encoding>, B<--to-code> I<encoding>"
+msgstr "B<-t> I<kodējums>, B<--to-code> I<kodējums>"
+
+#. type: Plain text
+#: ../../man/man1/manconv.man1:61
+msgid "Convert the manual page to I<encoding>."
+msgstr "Pārveidot rokasgrāmatas lapu I<kodējumā>."
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:16
+msgid "%manpath% - determine search path for manual pages"
+msgstr "%manpath% - noteikt rokasgrāmatas lapu meklēšanas ceļu"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:23
+msgid ""
+"B<%manpath%> [\\|B<-qgdc?V>\\|] [\\|B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|] "
+"[\\|B<-C> I<file>\\|]"
+msgstr ""
+"B<%manpath%> [\\|B<-qgdc?V>\\|] [\\|B<-m> I<sistēma>\\|[\\|,.\\|.\\|.\\|]"
+"\\|] [\\|B<-C> I<fails>\\|]"
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:33
+msgid ""
+"If $B<MANPATH> is set, B<%manpath%> will simply display its contents and "
+"issue a warning.  If not, B<%manpath%> will determine a suitable manual page "
+"hierarchy search path and display the results."
+msgstr ""
+"Ja $B<MANPATH> ir iestatīts, B<%manpath%> vienkārši parādīs tā saturu un "
+"izdos brīdinājumu.  Ja nav, B<%manpath%> noteiks piemērotu rokasgrāmatas "
+"lapu hierarhiju meklēšanas ceļu un parādīs rezultātus."
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:38
+msgid ""
+"The colon-delimited path is determined using information gained from the man-"
+"db configuration file \\(en (I<%manpath_config_file%>)  and the user's "
+"environment."
+msgstr ""
+"Ar koliem atdalītais ceļš tiek noteikts, izmantojot informāciju no man-db "
+"konfigurācijas faila \\(en (I<%manpath_config_file%>) un lietotāja vides."
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:42
+msgid "Do not issue warnings."
+msgstr "Neizdot brīdinājumus."
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:50
+msgid ""
+"Produce a catpath as opposed to a manpath.  Once the manpath is determined, "
+"each path element is converted to its relative catpath."
+msgstr ""
+"Veidot catpath, nevis manpath.  Kad manpath ir noteikts, katrs ceļa elements "
+"tiek pārveidots par atbilstošo relatīvo catpath."
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:54
+msgid ""
+"Produce a manpath consisting of all paths named as \"global\" within the man-"
+"db configuration file."
+msgstr ""
+"Veidot manpath, kas sastāv no visiem ceļiem, kas man-db konfigurācijas failā "
+"nosaukti par „globāliem”."
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:63
+msgid ""
+"If this system has access to other operating systems' manual hierarchies, "
+"this option can be used to include them in the output of B<%manpath%>.  To "
+"include NewOS's manual page hierarchies use the option B<-m> B<NewOS>."
+msgstr ""
+"Ja šai sistēmai ir piekļuve citu operētājsistēmu rokasgrāmatu hierarhijām, "
+"ar šo opciju tās var iekļaut B<%manpath%> izvadē.  Lai iekļautu NewOS "
+"rokasgrāmatas lapu hierarhijas, izmantojiet opciju B<-m> B<NewOS>."
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:74
+msgid ""
+"The I<system> specified can be a combination of comma delimited operating "
+"system names.  To include the native operating system's manual page "
+"hierarchies, the system name B<man> must be included in the argument "
+"string.  This option will override the $B<SYSTEM> environment variable."
+msgstr ""
+"Norādītā I<sistēma> var būt ar komatiem atdalītu operētājsistēmu nosaukumu "
+"kombinācija.  Lai iekļautu vietējās operētājsistēmas rokasgrāmatas lapu "
+"hierarhijas, argumentu virknē jāiekļauj sistēmas nosaukums B<man>.  Šī "
+"opcija ignorē vides mainīgo $B<SYSTEM>."
+
+#. type: Plain text
+#: ../../man/man1/manpath.man1:95
+msgid ""
+"If $B<MANPATH> is set, B<%manpath%> displays its value rather than "
+"determining it on the fly."
+msgstr ""
+"Ja $B<MANPATH> ir iestatīts, B<%manpath%> parāda tā vērtību, nevis nosaka to "
+"darbības laikā."
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:15
+msgid "%whatis% - display one-line manual page descriptions"
+msgstr "%whatis% - parādīt rokasgrāmatas lapu vienrindas aprakstus"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:32
+msgid ""
+"B<%whatis%> [\\|B<-dlv?V>\\|] [\\|B<-r>\\||\\|B<-w>\\|] [\\|B<-s> "
+"I<list>\\|] [\\|B<-m> I<system>\\|[\\|,.\\|.\\|.\\|]\\|] [\\|B<-M> "
+"I<path>\\|] [\\|B<-L> I<locale>\\|] [\\|B<-C> I<file>\\|] I<name> \\&.\\|."
+"\\|."
+msgstr ""
+"B<%whatis%> [\\|B<-dlv?V>\\|] [\\|B<-r>\\||\\|B<-w>\\|] [\\|B<-s> "
+"I<saraksts>\\|] [\\|B<-m> I<sistēma>\\|[\\|,.\\|.\\|.\\|]\\|] [\\|B<-M> "
+"I<ceļš>\\|] [\\|B<-L> I<lokāle>\\|] [\\|B<-C> I<fails>\\|] I<nosaukums> \\&."
+"\\|.\\|."
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:39
+msgid ""
+"Each manual page has a short description available within it.  B<%whatis%> "
+"searches the manual page names and displays the manual page descriptions of "
+"any I<name> matched."
+msgstr ""
+"Katrā rokasgrāmatas lapā ir pieejams īss apraksts.  B<%whatis%> meklē "
+"rokasgrāmatas lapu nosaukumos un parāda rokasgrāmatas lapu aprakstus visiem "
+"atbilstošajiem I<nosaukumiem>."
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:49
+msgid ""
+"I<name> may contain wildcards (B<-w>)  or be a regular expression (B<-r>).  "
+"Using these options, it may be necessary to quote the I<name> or escape "
+"(\\e) the special characters to stop the shell from interpreting them."
+msgstr ""
+"I<nosaukums> var saturēt aizstājējzīmes (B<-w>) vai būt regulārā izteiksme "
+"(B<-r>).  Izmantojot šīs opcijas, var būt nepieciešams I<nosaukumu> likt "
+"pēdiņās vai īpašajām rakstzīmēm likt priekšā atpakaļvērsto slīpsvītru (\\e), "
+"lai čaula tās neinterpretētu."
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:61
+msgid ""
+"B<index> databases are used during the search, and are updated by the "
+"B<%mandb%> program.  Depending on your installation, this may be run by a "
+"periodic cron job, or may need to be run manually after new manual pages "
+"have been installed.  To produce an old style text B<whatis> database from "
+"the relative B<index> database, issue the command:"
+msgstr ""
+"Meklēšanā tiek izmantotas B<index> datubāzes, ko atjaunina programma "
+"B<%mandb%>.  Atkarībā no jūsu instalācijas to var palaist periodisks cron "
+"uzdevums, vai arī tā jāpalaiž manuāli pēc jaunu rokasgrāmatas lapu "
+"instalēšanas.  Lai no relatīvās B<index> datubāzes izveidotu vecā stila "
+"teksta B<whatis> datubāzi, izpildiet komandu:"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:66
+msgid "B<%whatis% -M> I<manpath> B<-w '*' | sort E<gt>> I<manpath/whatis>"
+msgstr "B<%whatis% -M> I<manpath> B<-w '*' | sort E<gt>> I<manpath/whatis>"
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:71
+msgid "where I<manpath> is a manual page hierarchy such as I</usr/man>."
+msgstr ""
+"kur I<manpath> ir rokasgrāmatas lapu hierarhija, piemēram, I</usr/man>."
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:89
+msgid ""
+"Interpret each I<name> as a regular expression.  If a I<name> matches any "
+"part of a page name, a match will be made.  This option causes B<%whatis%> "
+"to be somewhat slower due to the nature of database searches."
+msgstr ""
+"Interpretēt katru I<nosaukumu> kā regulāro izteiksmi.  Ja I<nosaukums> "
+"atbilst jebkurai lapas nosaukuma daļai, tiek konstatēta atbilstība.  "
+"Datubāzes meklēšanas rakstura dēļ šī opcija padara B<%whatis%> nedaudz "
+"lēnāku."
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:100
+msgid ""
+"Interpret each I<name> as a pattern containing shell style wildcards.  For a "
+"match to be made, an expanded I<name> must match the entire page name.  This "
+"option causes B<%whatis%> to be somewhat slower due to the nature of "
+"database searches."
+msgstr ""
+"Interpretēt katru I<nosaukumu> kā šablonu ar čaulas stila aizstājējzīmēm.  "
+"Lai tiktu konstatēta atbilstība, izvērstajam I<nosaukumam> jāatbilst visam "
+"lapas nosaukumam.  Datubāzes meklēšanas rakstura dēļ šī opcija padara "
+"B<%whatis%> nedaudz lēnāku."
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:131
+msgid ""
+"If this system has access to other operating systems' manual page names, "
+"they can be accessed using this option.  To search NewOS's manual page "
+"names, use the option B<-m> B<NewOS>."
+msgstr ""
+"Ja šai sistēmai ir piekļuve citu operētājsistēmu rokasgrāmatas lapu "
+"nosaukumiem, tiem var piekļūt ar šo opciju.  Lai meklētu NewOS rokasgrāmatas "
+"lapu nosaukumos, izmantojiet opciju B<-m> B<NewOS>."
+
+#. type: Plain text
+#: ../../man/man1/whatis.man1:142
+msgid ""
+"The I<system> specified can be a combination of comma delimited operating "
+"system names.  To include a search of the native operating system's manual "
+"page names, include the system name B<man> in the argument string.  This "
+"option will override the $B<SYSTEM> environment variable."
+msgstr ""
+"Norādītā I<sistēma> var būt ar komatiem atdalītu operētājsistēmu nosaukumu "
+"kombinācija.  Lai iekļautu meklēšanu vietējās operētājsistēmas rokasgrāmatas "
+"lapu nosaukumos, iekļaujiet argumentu virknē sistēmas nosaukumu B<man>.  Šī "
+"opcija ignorē vides mainīgo $B<SYSTEM>."
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:15
+msgid "%zsoelim% - satisfy .so requests in roff input"
+msgstr "%zsoelim% - izpildīt .so pieprasījumus roff ievadē"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:20
+msgid "B<%zsoelim%> [\\|B<-CVh>\\|] [\\|I<file> \\&.\\|.\\|.\\|]"
+msgstr "B<%zsoelim%> [\\|B<-CVh>\\|] [\\|I<fails> \\&.\\|.\\|.\\|]"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:26
+msgid ""
+"B<%zsoelim%> parses I<file> arguments, or if none are specified, its "
+"standard input for lines of the form:"
+msgstr ""
+"B<%zsoelim%> parsē I<faila> argumentus vai, ja tādi nav norādīti, savu "
+"standarta ievadi, meklējot šādas formas rindas:"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:29
+msgid "B<.so> E<lt>\\|I<filename>\\|E<gt>"
+msgstr "B<.so> E<lt>\\|I<faila_nosaukums>\\|E<gt>"
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:48
+msgid ""
+"These requests are replaced by the contents of the I<filename> specified.  "
+"If the request cannot be met, B<%zsoelim%> looks for I<filename.ext> where "
+"I<.ext> can be one of B<.gz>, B<.Z> or B<.z>.  Other extension types may be "
+"supported depending upon compile time options.  If the request can be met by "
+"a compressed file, this file is decompressed using an appropriate "
+"decompressor and its output is used to satisfy the request."
+msgstr ""
+"Šie pieprasījumi tiek aizstāti ar norādītā I<faila_nosaukuma> saturu.  Ja "
+"pieprasījumu nevar izpildīt, B<%zsoelim%> meklē I<faila_nosaukums.ext>, kur "
+"I<.ext> var būt B<.gz>, B<.Z> vai B<.z>.  Atkarībā no kompilēšanas laika "
+"opcijām var tikt atbalstīti arī citi paplašinājumu tipi.  Ja pieprasījumu "
+"var izpildīt ar saspiestu failu, šis fails tiek atspiests ar atbilstošu "
+"atspiedēju, un tā izvade tiek izmantota pieprasījuma izpildei."
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:55
+msgid ""
+"Traditionally, B<soelim> programs were used to allow roff preprocessors to "
+"be able to preprocess the files referred to by the requests.  This "
+"particular version was written to circumvent problems created by support for "
+"compressed manual pages."
+msgstr ""
+"Tradicionāli B<soelim> programmas tika izmantotas, lai roff "
+"priekšapstrādātāji varētu priekšapstrādāt failus, uz kuriem atsaucas "
+"pieprasījumi.  Šī konkrētā versija tika uzrakstīta, lai apietu problēmas, ko "
+"radīja saspiestu rokasgrāmatas lapu atbalsts."
+
+#. type: Plain text
+#: ../../man/man1/zsoelim.man1:64
+msgid ""
+"This flag is available for compatibility with other B<soelim> programs.  Its "
+"use is to enable .so requests followed by something other than whitespace.  "
+"As this is already the default behaviour, it is ignored."
+msgstr ""
+"Šis karogs ir pieejams saderībai ar citām B<soelim> programmām.  Tas "
+"paredzēts, lai iespējotu .so pieprasījumus, kam seko kas cits, nevis "
+"atstarpe.  Tā kā tā jau ir noklusējuma uzvedība, tas tiek ignorēts."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:16
+msgid "manpath - format of the %manpath_config_file% file"
+msgstr "manpath - faila %manpath_config_file% formāts"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:21
+msgid ""
+"The manpath configuration file is used by the manual page utilities to "
+"assess users' manpaths at run time, to indicate which manual page "
+"hierarchies (manpaths) are to be treated as system hierarchies and to assign "
+"them directories to be used for storing cat files."
+msgstr ""
+"Manpath konfigurācijas failu izmanto rokasgrāmatas lapu utilītas, lai "
+"darbības laikā novērtētu lietotāju manpath, norādītu, kuras rokasgrāmatas "
+"lapu hierarhijas (manpath) uzskatāmas par sistēmas hierarhijām, un piešķirtu "
+"tām direktorijas cat failu glabāšanai."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:26
+msgid ""
+"If the environment variable $B<MANPATH> is already set, the information "
+"contained within %manpath_config_file% will not override it."
+msgstr ""
+"Ja vides mainīgais $B<MANPATH> jau ir iestatīts, informācija no "
+"%manpath_config_file% to neignorēs."
+
+#. type: SH
+#: ../../man/man5/manpath.man5:26
+#, no-wrap
+msgid "SEARCH PATH"
+msgstr "MEKLĒŠANAS CEĻŠ"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:35
+msgid ""
+"By default, man-db examines the user's $B<PATH>.  For each I<path_element> "
+"found there, it adds I<manpath_element> to the search path."
+msgstr ""
+"Pēc noklusējuma man-db pārbauda lietotāja $B<PATH>.  Katram tur atrastajam "
+"I<ceļa_elementam> tā pievieno meklēšanas ceļam I<manpath_elementu>."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:47
+msgid ""
+"If there is no B<MANPATH_MAP> line in the configuration file for a given "
+"I<path_element>, then it adds all of I<path_element/../man>, I<path_element/"
+"man>, I<path_element/../share/man>, and I<path_element/share/man> that exist "
+"as directories to the search path."
+msgstr ""
+"Ja konfigurācijas failā konkrētajam I<ceļa_elementam> nav rindas "
+"B<MANPATH_MAP>, tad meklēšanas ceļam tiek pievienoti visi no "
+"I<ceļa_elements/../man>, I<ceļa_elements/man>, I<ceļa_elements/../share/man> "
+"un I<ceļa_elements/share/man>, kas eksistē kā direktorijas."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:51
+msgid ""
+"It then adds any B<MANDATORY_MANPATH> entries from the configuration file to "
+"the search path."
+msgstr ""
+"Pēc tam tā meklēšanas ceļam pievieno visus B<MANDATORY_MANPATH> ierakstus no "
+"konfigurācijas faila."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:73
+msgid ""
+"Finally, if the B<--systems> option is used or the $B<SYSTEM> environment "
+"variable is set, then that should consist of a sequence of operating system "
+"names separated by commas or colons.  This acts as a template, expanding the "
+"search path once more to allow access to other operating systems' manual "
+"pages: for each system name, man-db looks for that name as a subdirectory of "
+"each entry in the search path, and adds it to the final search path if it "
+"exists.  A system name of B<man> inserts the normal search path without "
+"subdirectories.  For example, if the search path would otherwise have been "
+"I</usr/share/man:/usr/local/man>, and $B<SYSTEM> is set to I<newOS:man>, "
+"then the final search path will be I</usr/share/man/newOS:\\:/usr/share/man:"
+"\\:/usr/local/man/newOS:\\:/usr/local/man>."
+msgstr ""
+"Visbeidzot, ja izmantota opcija B<--systems> vai iestatīts vides mainīgais "
+"$B<SYSTEM>, tam jāsastāv no operētājsistēmu nosaukumu virknes, atdalītu ar "
+"komatiem vai koliem.  Tas darbojas kā veidne, vēlreiz izvēršot meklēšanas "
+"ceļu, lai ļautu piekļūt citu operētājsistēmu rokasgrāmatas lapām: katram "
+"sistēmas nosaukumam man-db meklē šo nosaukumu kā apakšdirektoriju katrā "
+"meklēšanas ceļa ierakstā un, ja tā eksistē, pievieno to galīgajam meklēšanas "
+"ceļam.  Sistēmas nosaukums B<man> ievieto parasto meklēšanas ceļu bez "
+"apakšdirektorijām.  Piemēram, ja meklēšanas ceļš citādi būtu I</usr/share/"
+"man:/usr/local/man> un $B<SYSTEM> ir iestatīts uz I<newOS:man>, tad galīgais "
+"meklēšanas ceļš būs I</usr/share/man/newOS:\\:/usr/share/man:\\:/usr/local/"
+"man/newOS:\\:/usr/local/man>."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:83
+msgid ""
+"The $B<MANPATH> environment variable overrides man-db's default manual page "
+"search paths.  Most users should not need to set it.  Its syntax is similar "
+"to the $B<PATH> environment variable: it consists of a sequence of directory "
+"names separated by colons.  It overrides the default search path described "
+"above."
+msgstr ""
+"Vides mainīgais $B<MANPATH> ignorē man-db noklusējuma rokasgrāmatas lapu "
+"meklēšanas ceļus.  Lielākajai daļai lietotāju to nevajadzētu iestatīt.  Tā "
+"sintakse ir līdzīga vides mainīgajam $B<PATH>: tas sastāv no ar koliem "
+"atdalītu direktoriju nosaukumu virknes.  Tas ignorē iepriekš aprakstīto "
+"noklusējuma meklēšanas ceļu."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:96
+msgid ""
+"If the value of $B<MANPATH> starts with a colon, then the default search "
+"path is added at its start.  If the value of $B<MANPATH> ends with a colon, "
+"then the default search path is added at its end.  If the value of "
+"$B<MANPATH> contains a double colon (B<::>), then the default search path is "
+"inserted in the middle of the value, between the two colons."
+msgstr ""
+"Ja $B<MANPATH> vērtība sākas ar kolu, noklusējuma meklēšanas ceļš tiek "
+"pievienots tās sākumā.  Ja $B<MANPATH> vērtība beidzas ar kolu, noklusējuma "
+"meklēšanas ceļš tiek pievienots tās beigās.  Ja $B<MANPATH> vērtība satur "
+"dubultkolu (B<::>), noklusējuma meklēšanas ceļš tiek ievietots vērtības vidū "
+"starp abiem koliem."
+
+#. type: SH
+#: ../../man/man5/manpath.man5:96
+#, no-wrap
+msgid "FORMAT"
+msgstr "FORMĀTS"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:98
+msgid "The following field types are currently recognised:"
+msgstr "Pašlaik tiek atpazīti šādi lauku tipi:"
+
+#. type: TP
+#: ../../man/man5/manpath.man5:98
+#, no-wrap
+msgid "B<#>I<\\ comment>"
+msgstr "B<#>I<\\ komentārs>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:103
+msgid ""
+"Blank lines or those beginning with a B<#> will be treated as comments and "
+"ignored."
+msgstr ""
+"Tukšas rindas vai rindas, kas sākas ar B<#>, tiks uzskatītas par komentāriem "
+"un ignorētas."
+
+#. type: TP
+#: ../../man/man5/manpath.man5:103
+#, no-wrap
+msgid "B<MANDATORY_MANPATH>I<\\ manpath_element>"
+msgstr "B<MANDATORY_MANPATH>I<\\ manpath_elements>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:110
+msgid ""
+"Lines of this form indicate manpaths that every automatically generated "
+"$B<MANPATH> should contain.  This will typically include I</usr/man>."
+msgstr ""
+"Šādas formas rindas norāda manpath, kam jābūt katrā automātiski ģenerētajā "
+"$B<MANPATH>.  Parasti tas ietver I</usr/man>."
+
+#. type: TP
+#: ../../man/man5/manpath.man5:110
+#, no-wrap
+msgid "B<MANPATH_MAP>I<\\ path_element\\ manpath_element>"
+msgstr "B<MANPATH_MAP>I<\\ ceļa_elements\\ manpath_elements>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:124
+msgid ""
+"Lines of this form set up $B<PATH> to $B<MANPATH> mappings.  For each "
+"I<path_element> found in the user's $B<PATH>, I<manpath_element> will be "
+"added to the $B<MANPATH>."
+msgstr ""
+"Šādas formas rindas iestata $B<PATH> uz $B<MANPATH> attēlojumus.  Katram "
+"lietotāja $B<PATH> atrastajam I<ceļa_elementam> $B<MANPATH> tiks pievienots "
+"I<manpath_elements>."
+
+#. type: TP
+#: ../../man/man5/manpath.man5:124
+#, no-wrap
+msgid "B<MANDB_MAP >I<manpath_element >\\|[\\| I<catpath_element> \\|]"
+msgstr "B<MANDB_MAP >I<manpath_elements >\\|[\\| I<catpath_elements> \\|]"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:134
+msgid ""
+"Lines of this form indicate which manpaths are to be treated as system "
+"manpaths, and optionally where their cat files should be stored.  This field "
+"type is particularly important if B<man> is a setuid program, as (when in "
+"the system configuration file %manpath_config_file% rather than the per-user "
+"configuration file .manpath)  it indicates which manual page hierarchies to "
+"access as the setuid user and which as the invoking user."
+msgstr ""
+"Šādas formas rindas norāda, kuri manpath uzskatāmi par sistēmas manpath un, "
+"pēc izvēles, kur glabājami to cat faili.  Šis lauka tips ir īpaši svarīgs, "
+"ja B<man> ir setuid programma, jo (ja tas ir sistēmas konfigurācijas failā "
+"%manpath_config_file%, nevis lietotāja konfigurācijas failā .manpath) tas "
+"norāda, kurām rokasgrāmatas lapu hierarhijām piekļūt kā setuid lietotājam un "
+"kurām — kā izsaucējam lietotājam."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:142
+msgid ""
+"The system manual page hierarchies are usually those stored under I</usr> "
+"such as I</usr/man>, I</usr/local/man> and I</usr/X11R6/man>."
+msgstr ""
+"Sistēmas rokasgrāmatas lapu hierarhijas parasti ir tās, kas glabājas zem I</"
+"usr>, piemēram, I</usr/man>, I</usr/local/man> un I</usr/X11R6/man>."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:148
+msgid ""
+"If cat pages from a particular I<manpath_element> are not to be stored or "
+"are to be stored in the traditional location, I<catpath_element> may be "
+"omitted."
+msgstr ""
+"Ja cat lapas no konkrēta I<manpath_elementa> nav jāglabā vai jāglabā "
+"tradicionālajā vietā, I<catpath_elementu> var izlaist."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:157
+msgid ""
+"Traditional cat placement would be impossible for read only mounted manual "
+"page hierarchies and because of this it is possible to specify any valid "
+"directory hierarchy for their storage.  To observe the B<Linux FSSTND> the "
+"keyword B<FSSTND> can be used in place of an actual directory."
+msgstr ""
+"Tradicionālais cat izvietojums nebūtu iespējams tikai lasīšanai montētās "
+"rokasgrāmatas lapu hierarhijās, tāpēc to glabāšanai ir iespējams norādīt "
+"jebkuru derīgu direktoriju hierarhiju.  Lai ievērotu B<Linux FSSTND>, īstas "
+"direktorijas vietā var izmantot atslēgvārdu B<FSSTND>."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:166
+msgid ""
+"Unfortunately, it is necessary to specify B<all> system man tree paths, "
+"including alternate operating system paths such as I</usr/man/sun> and any "
+"B<NLS locale> paths such as I</usr/man/de_DE.88591>."
+msgstr ""
+"Diemžēl ir jānorāda B<visi> sistēmas man koka ceļi, ieskaitot alternatīvo "
+"operētājsistēmu ceļus, piemēram, I</usr/man/sun>, un visus B<NLS lokāļu> "
+"ceļus, piemēram, I</usr/man/de_DE.88591>."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:174
+msgid ""
+"As the information is parsed line by line in the order written, it is "
+"necessary for any manpath that is a sub-hierarchy of another hierarchy to be "
+"listed first, otherwise an incorrect match will be made.  An example is that "
+"I</usr/man/de_DE.88591> must come before I</usr/man>."
+msgstr ""
+"Tā kā informācija tiek parsēta rindu pa rindai rakstītajā secībā, katram "
+"manpath, kas ir citas hierarhijas apakšhierarhija, jābūt norādītam pirmajam, "
+"citādi tiks konstatēta nepareiza atbilstība.  Piemēram, I</usr/man/"
+"de_DE.88591> jābūt pirms I</usr/man>."
+
+#. type: TP
+#: ../../man/man5/manpath.man5:174
+#, no-wrap
+msgid "B<DEFINE>I<\\ key\\ value>"
+msgstr "B<DEFINE>I<\\ atslēga\\ vērtība>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:184
+msgid ""
+"Lines of this form define miscellaneous configuration variables; see the "
+"default configuration file for those variables used by the manual pager "
+"utilities.  They include default paths to various programs (such as I<grep> "
+"and I<tbl>), and default sets of arguments to those programs."
+msgstr ""
+"Šādas formas rindas definē dažādus konfigurācijas mainīgos; rokasgrāmatu "
+"lapotāja utilītu izmantotos mainīgos skatiet noklusējuma konfigurācijas "
+"failā.  Tie ietver dažādu programmu (piemēram, I<grep> un I<tbl>) "
+"noklusējuma ceļus un šo programmu noklusējuma argumentu kopas."
+
+#. type: TP
+#: ../../man/man5/manpath.man5:184
+#, no-wrap
+msgid "B<SECTION> I<section> .\\|.\\|."
+msgstr "B<SECTION> I<sadaļa> .\\|.\\|."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:192
+msgid ""
+"Lines of this form define the order in which manual sections should be "
+"searched.  If there are no B<SECTION> directives in the configuration file, "
+"the default is:"
+msgstr ""
+"Šādas formas rindas nosaka secību, kādā jāpārmeklē rokasgrāmatas sadaļas.  "
+"Ja konfigurācijas failā nav direktīvu B<SECTION>, noklusējums ir:"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:202
+msgid ""
+"If multiple B<SECTION> directives are given, their section lists will be "
+"concatenated."
+msgstr ""
+"Ja norādītas vairākas B<SECTION> direktīvas, to sadaļu saraksti tiks "
+"apvienoti."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:209
+msgid ""
+"If a particular extension is not in this list (say, 1mh) it will be "
+"displayed with the rest of the section it belongs to.  The effect of this is "
+"that you only need to explicitly list extensions if you want to force a "
+"particular order.  Sections with extensions should usually be adjacent to "
+"their main section (e.g.\\& \"1 1mh 8 ...\")."
+msgstr ""
+"Ja kāds paplašinājums nav šajā sarakstā (piemēram, 1mh), tas tiks parādīts "
+"kopā ar pārējo sadaļu, kurai tas pieder.  Tas nozīmē, ka paplašinājumi "
+"jānorāda skaidri tikai tad, ja vēlaties piespiest noteiktu secību.  Sadaļām "
+"ar paplašinājumiem parasti jābūt blakus savai galvenajai sadaļai (piem.,\\& "
+"\"1 1mh 8 ...\")."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:212
+msgid "B<SECTIONS> is accepted as an alternative name for this directive."
+msgstr "B<SECTIONS> tiek pieņemts kā alternatīvs šīs direktīvas nosaukums."
+
+#. type: TP
+#: ../../man/man5/manpath.man5:213
+#, no-wrap
+msgid "B<MINCATWIDTH>I<\\ width>"
+msgstr "B<MINCATWIDTH>I<\\ platums>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:219
+msgid ""
+"If the terminal width is less than I<width>, cat pages will not be created "
+"(if missing) or displayed.  The default is 80."
+msgstr ""
+"Ja termināļa platums ir mazāks par I<platumu>, cat lapas netiks veidotas (ja "
+"trūkst) vai rādītas.  Noklusējums ir 80."
+
+#. type: TP
+#: ../../man/man5/manpath.man5:219
+#, no-wrap
+msgid "B<MAXCATWIDTH>I<\\ width>"
+msgstr "B<MAXCATWIDTH>I<\\ platums>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:225
+msgid ""
+"If the terminal width is greater than I<width>, cat pages will not be "
+"created (if missing) or displayed.  The default is 80."
+msgstr ""
+"Ja termināļa platums ir lielāks par I<platumu>, cat lapas netiks veidotas "
+"(ja trūkst) vai rādītas.  Noklusējums ir 80."
+
+#. type: TP
+#: ../../man/man5/manpath.man5:225
+#, no-wrap
+msgid "B<CATWIDTH>I<\\ width>"
+msgstr "B<CATWIDTH>I<\\ platums>"
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:235
+msgid ""
+"If I<width> is non-zero, cat pages will always be formatted for a terminal "
+"of the given width, regardless of the width of the terminal actually being "
+"used.  This overrides B<MINCATWIDTH> and B<MAXCATWIDTH>."
+msgstr ""
+"Ja I<platums> nav nulle, cat lapas vienmēr tiks formatētas norādītā platuma "
+"terminālim neatkarīgi no faktiski izmantotā termināļa platuma.  Tas ignorē "
+"B<MINCATWIDTH> un B<MAXCATWIDTH>."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:240
+msgid "This flag prevents B<%man%>(1)  from creating cat pages automatically."
+msgstr "Šis karogs neļauj B<%man%>(1) automātiski veidot cat lapas."
+
+#. type: Plain text
+#: ../../man/man5/manpath.man5:244
+msgid ""
+"Unless the rules above are followed and observed precisely, the manual pager "
+"utilities will not function as desired.  The rules are overly complicated."
+msgstr ""
+"Ja iepriekš minētās kārtulas netiek precīzi ievērotas, rokasgrāmatu lapotāja "
+"utilītas nedarbosies, kā vēlams.  Kārtulas ir pārāk sarežģītas."
+
+#. type: Plain text
+#: ../../man/man8/accessdb.man8:16
+msgid ""
+"accessdb - dumps the content of a man-db database in a human readable format"
+msgstr "accessdb - izmest man-db datubāzes saturu cilvēkam lasāmā formātā"
+
+#. type: Plain text
+#: ../../man/man8/accessdb.man8:20
+msgid "B</usr/sbin/accessdb> [\\|B<-d?V>\\|] [I<E<lt>index-fileE<gt>>]"
+msgstr "B</usr/sbin/accessdb> [\\|B<-d?V>\\|] [I<E<lt>indeksa_failsE<gt>>]"
+
+#. type: Plain text
+#: ../../man/man8/accessdb.man8:27
+msgid ""
+"B<accessdb> will output the data contained within a man-db database in a "
+"human readable form.  By default, it will dump the data from B</var/cache/"
+"man/index.E<lt>db-typeE<gt>,> where E<lt>db-typeE<gt> is dependent on the "
+"database library in use."
+msgstr ""
+"B<accessdb> izvadīs man-db datubāzē esošos datus cilvēkam lasāmā formā.  Pēc "
+"noklusējuma tā izmetīs datus no B</var/cache/man/index.E<lt>db-typeE<gt>,>, "
+"kur E<lt>db-typeE<gt> ir atkarīgs no izmantotās datubāzes bibliotēkas."
+
+#. type: Plain text
+#: ../../man/man8/accessdb.man8:29
+msgid "Supplying an argument to accessdb will override this default."
+msgstr "Argumenta norādīšana accessdb ignorē šo noklusējumu."
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:15
+msgid "%catman% - create or update the pre-formatted manual pages"
+msgstr ""
+"%catman% - izveidot vai atjaunināt iepriekš formatētās rokasgrāmatas lapas"
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:24
+msgid ""
+"B<%catman%> [\\|B<-d?V>\\|] [\\|B<-M> I<path>\\|] [\\|B<-C> I<file>\\|] [\\|"
+"I<section>\\|] \\&.\\|.\\|."
+msgstr ""
+"B<%catman%> [\\|B<-d?V>\\|] [\\|B<-M> I<ceļš>\\|] [\\|B<-C> I<fails>\\|] [\\|"
+"I<sadaļa>\\|] \\&.\\|.\\|."
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:32
+msgid ""
+"B<%catman%> is used to create an up to date set of pre-formatted manual "
+"pages known as cat pages.  Cat pages are generally much faster to display "
+"than the original manual pages, but require extra storage space.  The "
+"decision to support cat pages is that of the local administrator, who must "
+"provide suitable directories to contain them."
+msgstr ""
+"B<%catman%> izmanto, lai izveidotu aktuālu iepriekš formatētu rokasgrāmatas "
+"lapu kopu, ko sauc par cat lapām.  Cat lapas parasti tiek parādītas daudz "
+"ātrāk nekā sākotnējās rokasgrāmatas lapas, taču tām nepieciešama papildu "
+"krātuves vieta.  Lēmumu par cat lapu atbalstu pieņem lokālais "
+"administrators, kuram jānodrošina piemērotas direktorijas to glabāšanai."
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:49
+msgid ""
+"The options available to B<%catman%> are the manual page hierarchies and "
+"sections to pre-format.  The default hierarchies are those specified as "
+"system hierarchies in the man-db configuration file, and the default "
+"sections are either the colon-delimited contents of the environment variable "
+"$B<MANSECT> or the standard set compiled into B<%man%> if $B<MANSECT> is "
+"undefined.  Supplying B<%catman%> with a set of whitespace-delimited section "
+"names will override both of the above."
+msgstr ""
+"B<%catman%> pieejamās opcijas ir iepriekš formatējamās rokasgrāmatas lapu "
+"hierarhijas un sadaļas.  Noklusējuma hierarhijas ir tās, kas man-db "
+"konfigurācijas failā norādītas kā sistēmas hierarhijas, un noklusējuma "
+"sadaļas ir vai nu vides mainīgā $B<MANSECT> ar koliem atdalītais saturs, vai "
+"B<%man%> iekompilētā standarta kopa, ja $B<MANSECT> nav definēts.  Ar "
+"atstarpēm atdalītu sadaļu nosaukumu kopas padošana B<%catman%> ignorē abus "
+"iepriekš minētos."
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:55
+msgid ""
+"B<%catman%> makes use of the B<index> database cache associated with each "
+"hierarchy to determine which files need to be formatted."
+msgstr ""
+"B<%catman%> izmanto katrai hierarhijai piesaistīto B<index> datubāzes "
+"kešatmiņu, lai noteiktu, kuri faili jāformatē."
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:64
+msgid ""
+"Specify an alternate colon-delimited manual page hierarchy search path.  By "
+"default, this is all paths indicated as system hierarchies in the man-db "
+"configuration file."
+msgstr ""
+"Norādīt alternatīvu ar koliem atdalītu rokasgrāmatas lapu hierarhiju "
+"meklēšanas ceļu.  Pēc noklusējuma tie ir visi ceļi, kas man-db "
+"konfigurācijas failā norādīti kā sistēmas hierarhijas."
+
+#. type: Plain text
+#: ../../man/man8/catman.man8:116 ../../man/man8/mandb.man8:207
+msgid "An alternate or FSSTND compliant global I<index> database cache."
+msgstr ""
+"Alternatīva vai FSSTND atbilstoša globāla I<index> datubāzes kešatmiņa."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:17
+msgid "%mandb% - create or update the manual page index caches"
+msgstr ""
+"%mandb% - izveidot vai atjaunināt rokasgrāmatas lapu indeksa kešatmiņas"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:23
+msgid ""
+"B<%mandb%> [\\|B<-dqsucpt?V>\\|] [\\|B<-C> I<file>\\|] [\\|I<manpath>\\|]"
+msgstr ""
+"B<%mandb%> [\\|B<-dqsucpt?V>\\|] [\\|B<-C> I<fails>\\|] [\\|I<manpath>\\|]"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:30
+msgid ""
+"B<%mandb%> [\\|B<-dqsut>\\|] [\\|B<-C> I<file>\\|] B<-f> I<filename>\\ .\\|."
+"\\|."
+msgstr ""
+"B<%mandb%> [\\|B<-dqsut>\\|] [\\|B<-C> I<fails>\\|] B<-f> "
+"I<faila_nosaukums>\\ .\\|.\\|."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:38
+msgid ""
+"B<%mandb%> is used to initialise or manually update B<index> database "
+"caches.  The caches contain information relevant to the current state of the "
+"manual page system and the information stored within them is used by the man-"
+"db utilities to enhance their speed and functionality."
+msgstr ""
+"B<%mandb%> izmanto, lai inicializētu vai manuāli atjauninātu B<index> "
+"datubāzu kešatmiņas.  Kešatmiņās ir informācija par rokasgrāmatas lapu "
+"sistēmas pašreizējo stāvokli, un tajās glabāto informāciju man-db utilītas "
+"izmanto, lai uzlabotu savu ātrumu un funkcionalitāti."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:46
+msgid ""
+"When creating or updating an B<index>, B<%mandb%> will warn of bad ROFF .so "
+"requests, bogus manual page filenames and manual pages from which the "
+"B<whatis> cannot be parsed."
+msgstr ""
+"Veidojot vai atjauninot B<index>, B<%mandb%> brīdinās par sliktiem ROFF .so "
+"pieprasījumiem, nepareiziem rokasgrāmatas lapu failu nosaukumiem un "
+"rokasgrāmatas lapām, no kurām nevar parsēt B<whatis>."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:52
+msgid ""
+"Supplying B<%mandb%> with an optional colon-delimited path will override the "
+"internal system manual page hierarchy search path, determined from "
+"information found within the man-db configuration file."
+msgstr ""
+"Neobligāta ar koliem atdalīta ceļa padošana B<%mandb%> ignorē iekšējo "
+"sistēmas rokasgrāmatas lapu hierarhiju meklēšanas ceļu, kas noteikts no man-"
+"db konfigurācijas faila informācijas."
+
+#. type: SH
+#: ../../man/man8/mandb.man8:52
+#, no-wrap
+msgid "DATABASE CACHES"
+msgstr "DATUBĀZU KEŠATMIŅAS"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:55
+msgid ""
+"B<%mandb%> can be compiled with support for any one of the following "
+"database types."
+msgstr ""
+"B<%mandb%> var kompilēt ar atbalstu jebkuram vienam no šiem datubāzu tipiem."
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:59
+#, no-wrap
+msgid "Name"
+msgstr "Nosaukums"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:59
+#, no-wrap
+msgid "Async"
+msgstr "Asinhr."
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:59
+#, no-wrap
+msgid "Filename"
+msgstr "Faila nosaukums"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:61
+#, no-wrap
+msgid "Berkeley db"
+msgstr "Berkeley db"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:61 ../../man/man8/mandb.man8:62
+#, no-wrap
+msgid "Yes"
+msgstr "Jā"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:61
+#, no-wrap
+msgid "I<index.bt>"
+msgstr "I<index.bt>"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:62
+#, no-wrap
+msgid "GNU gdbm"
+msgstr "GNU gdbm"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:62
+#, no-wrap
+msgid "I<index.db>"
+msgstr "I<index.db>"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:63
+#, no-wrap
+msgid "UNIX ndbm"
+msgstr "UNIX ndbm"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:63
+#, no-wrap
+msgid "No"
+msgstr "Nē"
+
+#. type: tbl table
+#: ../../man/man8/mandb.man8:63
+#, no-wrap
+msgid "I<index.(dir|pag)>"
+msgstr "I<index.(dir|pag)>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:74
+msgid ""
+"Those database types that support asynchronous updates provide enhanced "
+"speed at the cost of possible corruption in the event of unusual "
+"termination.  In an unusual case where this has occurred, it may be "
+"necessary to rerun B<%mandb%> with the B<-c> option to re-create the "
+"databases from scratch."
+msgstr ""
+"Datubāzu tipi, kas atbalsta asinhronu atjaunināšanu, nodrošina lielāku "
+"ātrumu, taču ar iespējamu bojājumu risku neparastas pārtraukšanas gadījumā.  "
+"Neparastā gadījumā, kad tas noticis, var būt nepieciešams vēlreiz palaist "
+"B<%mandb%> ar opciju B<-c>, lai izveidotu datubāzes no jauna."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:81
+msgid "Produce no warnings."
+msgstr "Neizdot brīdinājumus."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:85
+msgid ""
+"Do not spend time looking for or adding information to the databases "
+"regarding stray cats."
+msgstr ""
+"Netērēt laiku, meklējot vai pievienojot datubāzēm informāciju par "
+"klaiņojošiem cat failiem."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:89
+msgid ""
+"Do not spend time checking for deleted manual pages and purging them from "
+"the databases."
+msgstr ""
+"Netērēt laiku, pārbaudot dzēstas rokasgrāmatas lapas un iztīrot tās no "
+"datubāzēm."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:101
+msgid ""
+"By default, B<%mandb%> will try to update any previously created databases.  "
+"If a database does not exist, it will create it.  This option forces "
+"B<%mandb%> to delete previous databases and re-create them from scratch, and "
+"implies B<--no-purge.> This may be necessary if a database becomes corrupt "
+"or if a new database storage scheme is introduced in the future."
+msgstr ""
+"Pēc noklusējuma B<%mandb%> mēģinās atjaunināt visas iepriekš izveidotās "
+"datubāzes.  Ja datubāze neeksistē, tā to izveidos.  Šī opcija liek "
+"B<%mandb%> dzēst iepriekšējās datubāzes un izveidot tās no jauna, un ietver "
+"B<--no-purge.> Tas var būt nepieciešams, ja datubāze ir bojāta vai ja "
+"nākotnē tiek ieviesta jauna datubāzes glabāšanas shēma."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:105
+msgid ""
+"Create user databases only, even with write permissions necessary to create "
+"system databases."
+msgstr ""
+"Veidot tikai lietotāja datubāzes, pat ja ir rakstīšanas atļaujas, kas "
+"nepieciešamas sistēmas datubāzu izveidei."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:111
+msgid ""
+"Perform correctness checks on manual pages in the hierarchy search path.  "
+"With this option, B<%mandb%> will not alter existing databases."
+msgstr ""
+"Veikt pareizības pārbaudes rokasgrāmatas lapām hierarhiju meklēšanas ceļā.  "
+"Ar šo opciju B<%mandb%> nemainīs esošās datubāzes."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:125
+msgid ""
+"Update only the entries for the given filename.  This option is not for "
+"general use; it is used internally by B<%man%> when it has been compiled "
+"with the B<MAN_DB_UPDATES> option and finds that a page is out of date.  It "
+"implies B<-p> and disables B<-c> and B<-s>."
+msgstr ""
+"Atjaunināt tikai norādītā faila nosaukuma ierakstus.  Šī opcija nav "
+"paredzēta vispārējai lietošanai; to iekšēji izmanto B<%man%>, ja tā "
+"kompilēta ar opciju B<MAN_DB_UPDATES> un konstatē, ka lapa ir novecojusi.  "
+"Tā ietver B<-p> un atspējo B<-c> un B<-s>."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:132
+msgid "Show the usage message, then exit."
+msgstr "Parādīt lietošanas ziņojumu un iziet."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:138
+msgid "Show the version, then exit."
+msgstr "Parādīt versiju un iziet."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:145
+msgid "Usage, syntax, or configuration file error."
+msgstr "Lietošanas, sintakses vai konfigurācijas faila kļūda."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:151
+msgid "A child process failed."
+msgstr "Bērnprocess neizdevās."
+
+#. type: SH
+#: ../../man/man8/mandb.man8:151
+#, no-wrap
+msgid "DIAGNOSTICS"
+msgstr "DIAGNOSTIKA"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:153
+msgid "The following warning messages can be emitted during database building."
+msgstr "Datubāzes veidošanas laikā var tikt izdoti šādi brīdinājuma ziņojumi."
+
+#. type: TP
+#: ../../man/man8/mandb.man8:153
+#, no-wrap
+msgid "B<E<lt>filenameE<gt>: whatis parse for page(sec) failed>"
+msgstr "B<E<lt>faila_nosaukumsE<gt>: whatis parsēšana lapa(sad) neizdevās>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:164
+msgid ""
+"An attempt to extract whatis line(s) from the given E<lt>filenameE<gt> "
+"failed.  This is usually due to a poorly written manual page, but if many "
+"such messages are emitted it is likely that the system contains non-standard "
+"manual pages which are incompatible with the man-db whatis parser.  See the "
+"B<WHATIS PARSING> section in B<lexgrog>(1)  for more information."
+msgstr ""
+"Mēģinājums izgūt whatis rindu(-as) no norādītā E<lt>faila_nosaukumaE<gt> "
+"neizdevās.  Parasti tas ir slikti uzrakstītas rokasgrāmatas lapas dēļ, bet, "
+"ja tiek izdoti daudzi šādi ziņojumi, visticamāk, sistēmā ir nestandarta "
+"rokasgrāmatas lapas, kas nav saderīgas ar man-db whatis parsētāju.  Plašāku "
+"informāciju skatiet B<lexgrog>(1) sadaļā B<WHATIS PARSĒŠANA>."
+
+#. type: TP
+#: ../../man/man8/mandb.man8:164
+#, no-wrap
+msgid "B<E<lt>filenameE<gt>: is a dangling symlink>"
+msgstr "B<E<lt>faila_nosaukumsE<gt>: ir karājoša simboliskā saite>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:169
+msgid ""
+"E<lt>filenameE<gt> does not exist but is referenced by a symbolic link.  "
+"Further diagnostics are usually emitted to identify the E<lt>filenameE<gt> "
+"of the offending link."
+msgstr ""
+"E<lt>faila_nosaukumsE<gt> neeksistē, bet uz to atsaucas simboliskā saite.  "
+"Parasti tiek izdota papildu diagnostika, lai identificētu problemātiskās "
+"saites E<lt>faila_nosaukumuE<gt>."
+
+#. type: TP
+#: ../../man/man8/mandb.man8:169
+#, no-wrap
+msgid "B<E<lt>filenameE<gt>: bad symlink or ROFF `.so' request>"
+msgstr "B<E<lt>faila_nosaukumsE<gt>: slikta simboliskā saite vai ROFF `.so' pieprasījums>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:173
+msgid ""
+"E<lt>filenameE<gt> is either a symbolic link to, or contains a ROFF include "
+"request to, a non existent file."
+msgstr ""
+"E<lt>faila_nosaukumsE<gt> ir vai nu simboliskā saite uz neeksistējošu failu, "
+"vai satur ROFF iekļaušanas pieprasījumu uz neeksistējošu failu."
+
+#. type: TP
+#: ../../man/man8/mandb.man8:173
+#, no-wrap
+msgid "B<E<lt>filenameE<gt>: ignoring bogus filename>"
+msgstr "B<E<lt>faila_nosaukumsE<gt>: ignorē nepareizu faila nosaukumu>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:179
+msgid ""
+"The E<lt>filenameE<gt> may or may not be a valid manual page but its name is "
+"invalid.  This is usually due to a manual page with sectional extension "
+"E<lt>xE<gt> being put in manual page section E<lt>yE<gt>."
+msgstr ""
+"E<lt>faila_nosaukumsE<gt> var būt vai nebūt derīga rokasgrāmatas lapa, bet "
+"tās nosaukums ir nederīgs.  Parasti tas notiek, ja rokasgrāmatas lapa ar "
+"sadaļas paplašinājumu E<lt>xE<gt> ievietota rokasgrāmatas sadaļā E<lt>yE<gt>."
+
+#. type: TP
+#: ../../man/man8/mandb.man8:179
+#, no-wrap
+msgid "B<E<lt>filename_maskE<gt>: competing extensions>"
+msgstr "B<E<lt>faila_nosaukuma_maskaE<gt>: konkurējoši paplašinājumi>"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:185
+msgid ""
+"The wildcard E<lt>filename_maskE<gt> is not unique.  This is usually caused "
+"by the existence of both a compressed and uncompressed version of the same "
+"manual page.  All but the most recent are ignored."
+msgstr ""
+"Aizstājējzīmju E<lt>faila_nosaukuma_maskaE<gt> nav unikāla.  Parasti to "
+"izraisa vienas un tās pašas rokasgrāmatas lapas gan saspiestas, gan "
+"nesaspiestas versijas esamība.  Visas, izņemot jaunāko, tiek ignorētas."
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:196
+msgid "Older locations for the database cache included:"
+msgstr "Agrākās datubāzes kešatmiņas atrašanās vietas bija:"
+
+#. type: Plain text
+#: ../../man/man8/mandb.man8:217
+msgid ""
+"The B<WHATIS PARSING> section formerly in this manual page is now part of "
+"B<lexgrog>(1)."
+msgstr ""
+"Sadaļa B<WHATIS PARSĒŠANA>, kas agrāk bija šajā rokasgrāmatas lapā, tagad ir "
+"daļa no B<lexgrog>(1)."

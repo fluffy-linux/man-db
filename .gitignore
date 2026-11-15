@@ -53,6 +53,9 @@ man/ja/man8
 man/ko/man1
 man/ko/man5
 man/ko/man8
+man/lv/man1
+man/lv/man5
+man/lv/man8
 man/man1/*.1
 man/man5/*.5
 man/man8/*.8

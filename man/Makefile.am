@@ -29,6 +29,7 @@ DIST_SUBDIRS = \
 	it \
 	ja \
 	ko \
+	lv \
 	nl \
 	pl \
 	pt \
