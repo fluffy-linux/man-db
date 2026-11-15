@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: man-db 2.13.1-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2025-04-21 18:12+0000\n"
+"POT-Creation-Date: 2026-11-15 22:53+0100\n"
 "PO-Revision-Date: 2025-05-14 14:12-0600\n"
 "Last-Translator: Cristian Othón Martínez Vera <cfuga@cfuga.mx>\n"
 "Language-Team: Spanish <es@tp.org.es>\n"
@@ -20,27 +20,27 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: lib/filenames.c:50 src/straycats.c:129 src/straycats.c:149
+#: lib/filenames.c:49 src/straycats.c:128 src/straycats.c:148
 #, c-format
 msgid "warning: %s: ignoring bogus filename"
 msgstr "aviso: %s: se ignora el nombre espurio de fichero"
 
-#: lib/pathsearch.c:82 lib/pathsearch.c:132 src/manp.c:1165
+#: lib/pathsearch.c:81 lib/pathsearch.c:131 src/manp.c:1164
 #, c-format
 msgid "can't determine current directory"
 msgstr "no se puede determinar el directorio actual"
 
-#: lib/security.c:80
+#: lib/security.c:79
 #, c-format
 msgid "can't set effective uid"
 msgstr "no se puede asignar el uid efectivo"
 
-#: lib/security.c:120
+#: lib/security.c:119
 #, c-format
 msgid "the setuid man user \"%s\" does not exist"
 msgstr "el usuario man setuid «%s» no existe"
 
-#: lib/xregcomp.c:50
+#: lib/xregcomp.c:49
 #, c-format
 msgid "fatal: regex `%s': %s"
 msgstr "error fatal: regex `%s': %s"
@@ -77,7 +77,7 @@ msgstr[1] "únicamente %d campos en el contenido"
 msgid "bad fetch on multi key %s"
 msgstr "mal acceso en clave múltiple %s"
 
-#: libdb/db_lookup.c:432 src/whatis.c:709
+#: libdb/db_lookup.c:432 src/whatis.c:704
 #, c-format
 msgid "Database %s corrupted; rebuild with mandb --create"
 msgstr "Base de datos %s corrompida; reconstrúyala con mandb --create"
@@ -97,60 +97,60 @@ msgstr "aviso: %s tiene la versión %s, aunque se esperaba %s\n"
 msgid "fatal: unable to insert version identifier into %s"
 msgstr "error fatal: no se puede insertar identificador de versión en %s"
 
-#: src/accessdb.c:62
+#: src/accessdb.c:57
 msgid "[MAN DATABASE]"
 msgstr "[BASEDEDATOS DE MAN]"
 
-#: src/accessdb.c:63
+#: src/accessdb.c:58
 #, c-format
 msgid "The man database defaults to %s%s."
 msgstr "La base de datos predeterminada es %s%s."
 
-#: src/accessdb.c:66 src/catman.c:105 src/globbing_test.c:61
-#: src/lexgrog_test.c:79 src/man.c:277 src/man-recode.c:116
-#: src/manconv_main.c:100 src/mandb.c:112 src/manpath.c:66 src/whatis.c:127
-#: src/zsoelim_main.c:72
+#: src/accessdb.c:61 src/catman.c:100 src/globbing_test.c:56
+#: src/lexgrog_test.c:74 src/man.c:272 src/man-recode.c:111
+#: src/manconv_main.c:95 src/mandb.c:107 src/manpath.c:61 src/whatis.c:122
+#: src/zsoelim_main.c:67
 msgid "emit debugging messages"
 msgstr "emite mensajes de depuración"
 
-#: src/accessdb.c:138
+#: src/accessdb.c:136
 #, c-format
 msgid "can't open %s for reading"
 msgstr "no se puede abrir %s para leer"
 
-#: src/catman.c:102
+#: src/catman.c:97
 msgid "[SECTION...]"
 msgstr "[SECCIÓN...]"
 
-#: src/catman.c:106 src/man.c:306 src/whatis.c:141
+#: src/catman.c:101 src/man.c:301 src/whatis.c:136
 msgid "PATH"
 msgstr "RUTA"
 
-#: src/catman.c:107 src/man.c:307 src/whatis.c:142
+#: src/catman.c:102 src/man.c:302 src/whatis.c:137
 msgid "set search path for manual pages to PATH"
 msgstr "establece ruta de búsqueda para páginas del manual a RUTA"
 
-#: src/catman.c:108 src/man.c:275 src/mandb.c:124 src/manpath.c:68
-#: src/whatis.c:145
+#: src/catman.c:103 src/man.c:270 src/mandb.c:119 src/manpath.c:63
+#: src/whatis.c:140
 msgid "FILE"
 msgstr "FICHERO"
 
-#: src/catman.c:109 src/man.c:276 src/mandb.c:125 src/manpath.c:69
-#: src/whatis.c:146
+#: src/catman.c:104 src/man.c:271 src/mandb.c:120 src/manpath.c:64
+#: src/whatis.c:141
 msgid "use this user configuration file"
 msgstr "emplee este fichero de configuración de usuario"
 
-#: src/catman.c:200
+#: src/catman.c:195
 #, c-format
 msgid "man command failed with exit status %d"
 msgstr "orden man fallada con estado de salida %d"
 
-#: src/catman.c:276
+#: src/catman.c:271
 #, c-format
 msgid "NULL content for key: %s"
 msgstr "Contenido NULO para clave: %s"
 
-#: src/catman.c:297
+#: src/catman.c:292
 #, c-format
 msgid ""
 "\n"
@@ -159,27 +159,27 @@ msgstr ""
 "\n"
 "Actualizando los ficheros cat para la sección %s de la jerarquía de man %s\n"
 
-#: src/catman.c:350
+#: src/catman.c:345
 #, c-format
 msgid "cannot write within %s"
 msgstr "no se puede escribir en %s"
 
-#: src/catman.c:417
+#: src/catman.c:415
 #, c-format
 msgid "cannot read database %s"
 msgstr "no se puede leer la base de datos %s"
 
-#: src/catman.c:433
+#: src/catman.c:431
 #, c-format
 msgid "unable to update %s"
 msgstr "incapaz de actualizar %s"
 
-#: src/check_mandirs.c:109
+#: src/check_mandirs.c:108
 #, c-format
 msgid "warning: %s/man%s/%s.%s*: competing extensions"
 msgstr "aviso: %s/man%s/%s.%s*: extensiones en conflicto"
 
-#: src/check_mandirs.c:136
+#: src/check_mandirs.c:135
 #, c-format
 msgid "can't update index cache %s"
 msgstr "no se puede actualizar la caché de índices %s"
@@ -189,91 +189,91 @@ msgstr "no se puede actualizar la caché de índices %s"
 msgid "warning: %s: bad symlink or ROFF `.so' request"
 msgstr "aviso: %s: enlace simbólico o solicitud `.so' de ROFF defectuoso"
 
-#: src/check_mandirs.c:296
+#: src/check_mandirs.c:297
 #, c-format
 msgid "warning: %s: ignoring empty file"
 msgstr "aviso: %s: ignorando fichero vacío"
 
-#: src/check_mandirs.c:300 src/straycats.c:267
+#: src/check_mandirs.c:301 src/straycats.c:266
 #, c-format
 msgid "warning: %s: whatis parse for %s(%s) failed"
 msgstr "aviso: %s: falló la exploración de whatis para %s(%s)"
 
-#: src/check_mandirs.c:329 src/check_mandirs.c:505 src/mandb.c:952
-#: src/straycats.c:91 src/straycats.c:296 src/ult_src.c:99
+#: src/check_mandirs.c:331 src/check_mandirs.c:507 src/mandb.c:950
+#: src/straycats.c:90 src/straycats.c:295 src/ult_src.c:98
 #, c-format
 msgid "can't search directory %s"
 msgstr "no se puede buscar en el directorio %s"
 
-#: src/check_mandirs.c:378 src/man.c:1762
+#: src/check_mandirs.c:380 src/man.c:1759
 #, c-format
 msgid "can't chown %s"
 msgstr "no se puede cambiar propietario con chown %s"
 
-#: src/check_mandirs.c:398 src/check_mandirs.c:423
+#: src/check_mandirs.c:400 src/check_mandirs.c:425
 #, c-format
 msgid "warning: cannot create catdir %s"
 msgstr "aviso: no se puede crear directorio para «cat» %s"
 
-#: src/check_mandirs.c:461 src/man.c:1775 src/mandb.c:232
+#: src/check_mandirs.c:463 src/man.c:1772 src/mandb.c:227
 #, c-format
 msgid "can't chmod %s"
 msgstr "no se puede ejecutar el chmod %s"
 
-#: src/check_mandirs.c:510
+#: src/check_mandirs.c:512
 #, c-format
 msgid "can't change to directory %s"
 msgstr "no se puede cambiar al directorio %s"
 
-#: src/check_mandirs.c:558
+#: src/check_mandirs.c:560
 #, c-format
 msgid "can't create index cache %s"
 msgstr "no se puede crear la caché de índices %s"
 
-#: src/check_mandirs.c:581
+#: src/check_mandirs.c:583
 #, c-format
 msgid "Updating index cache for path `%s/%s'. Wait..."
 msgstr "Actualizando la caché de índices para la ruta `%s/%s'. Aguarde..."
 
-#: src/check_mandirs.c:608 src/check_mandirs.c:665
+#: src/check_mandirs.c:610 src/check_mandirs.c:667
 msgid "done.\n"
 msgstr "terminado.\n"
 
-#: src/check_mandirs.c:936
+#: src/check_mandirs.c:938
 #, c-format
 msgid "Purging old database entries in %s...\n"
 msgstr "Purgando entradas antiguas en la base de datos en %s...\n"
 
-#: src/descriptions_store.c:62
+#: src/descriptions_store.c:61
 #, c-format
 msgid "warning: failed to store entry for %s(%s)"
 msgstr "aviso: falló al almacenar entrada para %s(%s)"
 
-#: src/globbing_test.c:58
+#: src/globbing_test.c:53
 msgid "PATH SECTION NAME"
 msgstr "NOMBRE DE SECCIÓN DE RUTA"
 
-#: src/globbing_test.c:62 src/man.c:311
+#: src/globbing_test.c:57 src/man.c:306
 msgid "EXTENSION"
 msgstr "EXTENSIÓN"
 
-#: src/globbing_test.c:63 src/man.c:312
+#: src/globbing_test.c:58 src/man.c:307
 msgid "limit search to extension type EXTENSION"
 msgstr "búsqueda limitada para tipo de extensión EXTENSIÓN"
 
-#: src/globbing_test.c:65 src/man.c:314
+#: src/globbing_test.c:60 src/man.c:309
 msgid "look for pages case-insensitively (default)"
 msgstr "busca páginas sin distinguir mayúsculas y minúsculas (predeterminado)"
 
-#: src/globbing_test.c:66 src/man.c:315
+#: src/globbing_test.c:61 src/man.c:310
 msgid "look for pages case-sensitively"
 msgstr "busca páginas distinguiendo mayúsculas y minúsculas"
 
-#: src/globbing_test.c:67
+#: src/globbing_test.c:62
 msgid "interpret page name as a regex"
 msgstr "interpreta nombre de página como una expreg"
 
-#: src/globbing_test.c:68
+#: src/globbing_test.c:63
 msgid "the page name contains wildcards"
 msgstr "el nombre de la página contiene comodines"
 
@@ -284,194 +284,194 @@ msgid_plural "warning: whatis for %s exceeds %d bytes, truncating."
 msgstr[0] "aviso: whatis para %s excede de %d byte, truncando."
 msgstr[1] "aviso: whatis para %s excede de %d bytes, truncando."
 
-#: src/lexgrog.l:886 src/man.c:2363 src/man.c:2445 src/man.c:2541
-#: src/man-recode.c:180 src/man-recode.c:205 src/manconv_main.c:162
-#: src/straycats.c:209 src/ult_src.c:158 src/zsoelim.l:532
+#: src/lexgrog.l:886 src/man.c:2360 src/man.c:2442 src/man.c:2538
+#: src/man-recode.c:175 src/man-recode.c:200 src/manconv_main.c:161
+#: src/straycats.c:208 src/ult_src.c:157 src/zsoelim.l:531
 #, c-format
 msgid "can't open %s"
 msgstr "no se puede abrir %s"
 
-#: src/lexgrog_test.c:75 src/zsoelim_main.c:69
+#: src/lexgrog_test.c:70 src/zsoelim_main.c:64
 msgid "FILE..."
 msgstr "FICHERO..."
 
-#: src/lexgrog_test.c:76
+#: src/lexgrog_test.c:71
 msgid "The defaults are --man and --whatis."
 msgstr "Los predeterminados son --man y --whatis."
 
-#: src/lexgrog_test.c:80
+#: src/lexgrog_test.c:75
 msgid "parse as man page"
 msgstr "interpreta como página man"
 
-#: src/lexgrog_test.c:81
+#: src/lexgrog_test.c:76
 msgid "parse as cat page"
 msgstr "interpreta como página cat"
 
-#: src/lexgrog_test.c:82
+#: src/lexgrog_test.c:77
 msgid "show whatis information"
 msgstr "muestra información whatis"
 
-#: src/lexgrog_test.c:84
+#: src/lexgrog_test.c:79
 msgid "show guessed series of preprocessing filters"
 msgstr "muestra series adivinadas de filtros de preprocesado"
 
-#: src/lexgrog_test.c:85 src/man.c:298 src/man.c:336
+#: src/lexgrog_test.c:80 src/man.c:293 src/man.c:331
 msgid "ENCODING"
 msgstr "CODIFICACIÓN"
 
-#: src/lexgrog_test.c:86 src/man.c:337
+#: src/lexgrog_test.c:81 src/man.c:332
 msgid "use selected output encoding"
 msgstr "emplee la codificación de salida seleccionada"
 
-#: src/lexgrog_test.c:129 src/man.c:573 src/man.c:581
+#: src/lexgrog_test.c:124 src/man.c:568 src/man.c:576
 #, c-format
 msgid "%s: incompatible options"
 msgstr "%s: opciones incompatibles"
 
-#: src/man.c:173 src/man-recode.c:237
+#: src/man.c:172 src/man-recode.c:232
 #, c-format
 msgid "command exited with status %d: %s"
 msgstr "la orden salió con estado %d: %s"
 
-#: src/man.c:257
+#: src/man.c:252
 msgid "[SECTION] PAGE..."
 msgstr "[SECCIÓN] PÁGINA..."
 
-#: src/man.c:279
+#: src/man.c:274
 msgid "reset all options to their default values"
 msgstr "restablece todas las opciones a sus valores predeterminados"
 
-#: src/man.c:280
+#: src/man.c:275
 msgid "WARNINGS"
 msgstr "AVISOS"
 
-#: src/man.c:282
+#: src/man.c:277
 msgid "enable warnings from groff"
 msgstr "activa avisos desde groff"
 
-#: src/man.c:284
+#: src/man.c:279
 msgid "Main modes of operation:"
 msgstr "Modos principales de operación:"
 
-#: src/man.c:285
+#: src/man.c:280
 msgid "equivalent to whatis"
 msgstr "equivalente a whatis"
 
-#: src/man.c:286
+#: src/man.c:281
 msgid "equivalent to apropos"
 msgstr "equivalente a apropos"
 
-#: src/man.c:287
+#: src/man.c:282
 msgid "search for text in all pages"
 msgstr "busca texto en todas las páginas"
 
-#: src/man.c:288
+#: src/man.c:283
 msgid "print physical location of man page(s)"
 msgstr "escribe localización física de página(s) man"
 
-#: src/man.c:292
+#: src/man.c:287
 msgid "print physical location of cat file(s)"
 msgstr "escribe localización física de fichero(s) cat"
 
-#: src/man.c:295
+#: src/man.c:290
 msgid "interpret PAGE argument(s) as local filename(s)"
 msgstr "interpreta argumento(s) PÁGINA como nombre(s) de fichero(s) local(es)"
 
-#: src/man.c:297
+#: src/man.c:292
 msgid "used by catman to reformat out of date cat pages"
 msgstr "empleado por catman para reformatear páginas cat desactualizadas"
 
-#: src/man.c:299
+#: src/man.c:294
 msgid "output source page encoded in ENCODING"
 msgstr "página origen de salida codificada en CODIFICACIÓN"
 
-#: src/man.c:301
+#: src/man.c:296
 msgid "Finding manual pages:"
 msgstr "Encontrando páginas del manual:"
 
-#: src/man.c:302 src/whatis.c:143
+#: src/man.c:297 src/whatis.c:138
 msgid "LOCALE"
 msgstr "LOCALIZACIÓN"
 
-#: src/man.c:303
+#: src/man.c:298
 msgid "define the locale for this particular man search"
 msgstr "define la localización para esta búsqueda de man particular"
 
-#: src/man.c:304 src/manpath.c:70 src/whatis.c:139
+#: src/man.c:299 src/manpath.c:65 src/whatis.c:134
 msgid "SYSTEM"
 msgstr "SISTEMA"
 
-#: src/man.c:305 src/manpath.c:71 src/whatis.c:140
+#: src/man.c:300 src/manpath.c:66 src/whatis.c:135
 msgid "use manual pages from other systems"
 msgstr "emplea páginas del manual desde otros sistemas"
 
-#: src/man.c:308 src/whatis.c:136
+#: src/man.c:303 src/whatis.c:131
 msgid "LIST"
 msgstr "LISTADO"
 
-#: src/man.c:309
+#: src/man.c:304
 msgid "use colon separated section list"
 msgstr "emplea lista de secciones separadas por dos puntos"
 
-#: src/man.c:316
+#: src/man.c:311
 msgid "show all pages matching regex"
 msgstr "muestra todas las páginas coincidentes con expreg"
 
-#: src/man.c:318
+#: src/man.c:313
 msgid "show all pages matching wildcard"
 msgstr "muestra todas las páginas coincidentes con comodín"
 
-#: src/man.c:320
+#: src/man.c:315
 msgid "make --regex and --wildcard match page names only, not descriptions"
 msgstr ""
 "make --regex y --wildcard buscan coincidencia de nombres de página "
 "únicamente, no de descripciones"
 
-#: src/man.c:323
+#: src/man.c:318
 msgid "find all matching manual pages"
 msgstr "encuentra todas las páginas del manual coincidentes"
 
-#: src/man.c:324
+#: src/man.c:319
 msgid "force a cache consistency check"
 msgstr "fuerza una comprobación de consistencia de la caché"
 
-#: src/man.c:326
+#: src/man.c:321
 msgid "don't try subpages, e.g. 'man foo bar' => 'man foo-bar'"
 msgstr "no intente subpáginas, p. e. 'man foo bar' => 'man foo-bar'"
 
-#: src/man.c:329
+#: src/man.c:324
 msgid "Controlling formatted output:"
 msgstr "Controlando formateado de salida:"
 
-#: src/man.c:330
+#: src/man.c:325
 msgid "PAGER"
 msgstr "PAGINADOR"
 
-#: src/man.c:331
+#: src/man.c:326
 msgid "use program PAGER to display output"
 msgstr "emplea el programa PAGER para mostrar la salida"
 
-#: src/man.c:332 src/man.c:344
+#: src/man.c:327 src/man.c:339
 msgid "STRING"
 msgstr "CADENA DE TEXTO"
 
-#: src/man.c:333
+#: src/man.c:328
 msgid "provide the `less' pager with a prompt"
 msgstr "proporciona el paginador «less» con una petición"
 
-#: src/man.c:335
+#: src/man.c:330
 msgid "display ASCII translation of certain latin1 chars"
 msgstr "muestra la traducción a ASCII de ciertos caracteres latín1"
 
-#: src/man.c:339
+#: src/man.c:334
 msgid "turn off hyphenation"
 msgstr "apaga guión"
 
-#: src/man.c:342
+#: src/man.c:337
 msgid "turn off justification"
 msgstr "apaga justificación"
 
-#: src/man.c:345
+#: src/man.c:340
 msgid ""
 "STRING indicates which preprocessors to run:\n"
 "e - [n]eqn, p - pic, t - tbl,\n"
@@ -481,34 +481,34 @@ msgstr ""
 "e - [n]eqn, p - pic, t - tbl,\n"
 "g - grap, r - refer, v - vgrind"
 
-#: src/man.c:349
+#: src/man.c:344
 #, c-format
 msgid "use %s to format pages"
 msgstr "emplee %s para formato de páginas"
 
-#: src/man.c:350
+#: src/man.c:345
 msgid "DEVICE"
 msgstr "DISPOSITIVO"
 
-#: src/man.c:351
+#: src/man.c:346
 #, c-format
 msgid "use %s with selected device"
 msgstr "emplee %s con dispositivo seleccionado"
 
-#: src/man.c:352
+#: src/man.c:347
 msgid "BROWSER"
 msgstr "EXPLORADOR"
 
-#: src/man.c:354
+#: src/man.c:349
 #, c-format
 msgid "use %s or BROWSER to display HTML output"
 msgstr "emplea %s o EXPLORADOR para mostrar salida HTML"
 
-#: src/man.c:355
+#: src/man.c:350
 msgid "RESOLUTION"
 msgstr "RESOLUCIÓN"
 
-#: src/man.c:357
+#: src/man.c:352
 msgid ""
 "use groff and display through gxditview (X11):\n"
 "-X = -TX75, -X100 = -TX100, -X100-12 = -TX100-12"
@@ -516,87 +516,87 @@ msgstr ""
 "emplea groff y muestra a través de gxditview (X11):\n"
 "-X = -TX75, -X100 = -TX100, -X100-12 = -TX100-12"
 
-#: src/man.c:360
+#: src/man.c:355
 msgid "use groff and force it to produce ditroff"
 msgstr "utiliza groff y lo fuerza para producir ditroff"
 
-#: src/man.c:631 src/man.c:772
+#: src/man.c:626 src/man.c:767
 #, c-format
 msgid "No manual entry for %s\n"
 msgstr "Ninguna entrada del manual para %s\n"
 
-#: src/man.c:634
+#: src/man.c:629
 #, c-format
 msgid "(Alternatively, what manual page do you want from section %s?)\n"
 msgstr "(Alternativamente, ¿qué página de manual quiere desde la sección %s?\n"
 
-#: src/man.c:638
+#: src/man.c:633
 msgid "What manual page do you want?\n"
 msgstr "¿Qué página del manual desea?\n"
 
-#: src/man.c:639
+#: src/man.c:634
 msgid "For example, try 'man man'.\n"
 msgstr "Por ejemplo, pruebe 'man man'.\n"
 
-#: src/man.c:769
+#: src/man.c:764
 #, c-format
 msgid "No manual entry for %s in section %s\n"
 msgstr "Ningún registro del manual para %s en la sección %s\n"
 
-#: src/man.c:778
+#: src/man.c:773
 #, c-format
 msgid "See '%s' for help when manual pages are not available.\n"
 msgstr ""
 "Vea «%s» para obtener ayuda cuando las páginas del manual no estén "
 "disponibles.\n"
 
-#: src/man.c:1397
+#: src/man.c:1394
 #, c-format
 msgid "ignoring unknown preprocessor `%c'"
 msgstr "se ignora el preprocesador desconocido «%c»"
 
-#: src/man.c:1787 src/man-recode.c:246 src/mandb.c:223
+#: src/man.c:1784 src/man-recode.c:241 src/mandb.c:218
 #, c-format
 msgid "can't rename %s to %s"
 msgstr "no se puede renombrar %s a %s"
 
-#: src/man.c:1804
+#: src/man.c:1801
 #, c-format
 msgid "can't set times on %s"
 msgstr "no se puede establecer la hora en %s"
 
-#: src/man.c:1813 src/man.c:1850
+#: src/man.c:1810 src/man.c:1847
 #, c-format
 msgid "can't unlink %s"
 msgstr "no se puede desenlazar %s"
 
-#: src/man.c:1879
+#: src/man.c:1876
 #, c-format
 msgid "can't create temporary cat for %s"
 msgstr "no se puede crear cat temporal para %s"
 
-#: src/man.c:1994
+#: src/man.c:1991
 #, c-format
 msgid "can't create temporary directory"
 msgstr "no se puede crear directorio temporal"
 
-#: src/man.c:2005 src/man-recode.c:212
+#: src/man.c:2002 src/man-recode.c:207
 #, c-format
 msgid "can't open temporary file %s"
 msgstr "no se puede abrir el fichero temporal %s"
 
-#: src/man.c:2035 src/man.c:2066
+#: src/man.c:2032 src/man.c:2063
 #, c-format
 msgid "can't remove directory %s"
 msgstr "no se puede eliminar el directorio %s"
 
-#: src/man.c:2196
+#: src/man.c:2193
 #, c-format
 msgid "--Man-- next: %s [ view (return) | skip (Ctrl-D) | quit (Ctrl-C) ]\n"
 msgstr ""
 "--Man-- siguiente: %s [ ver (return) | saltar (Ctrl-D) | salir (Ctrl-C) ]\n"
 
-#: src/man.c:2488
+#: src/man.c:2485
 #, c-format
 msgid ""
 "\n"
@@ -605,156 +605,156 @@ msgstr ""
 "\n"
 "no se puede escribir en %s en modo catman"
 
-#: src/man.c:2567
+#: src/man.c:2564
 #, c-format
 msgid "Can't convert %s to cat name"
 msgstr "No se puede convertir %s a un nombre de tipo cat"
 
-#: src/man.c:3338
+#: src/man.c:3337
 #, c-format
 msgid "%s: relying on whatis refs is deprecated\n"
 msgstr "%s: depender de las referencias de whatis está en desuso\n"
 
-#: src/man.c:3481 src/man.c:4341
+#: src/man.c:3480 src/man.c:4343
 #, c-format
 msgid "mandb command failed with exit status %d"
 msgstr "falló la orden mandb con estado de salida %d"
 
-#: src/man.c:3680
+#: src/man.c:3679
 #, c-format
 msgid "internal error: candidate type %d out of range"
 msgstr "error interno: tipo candidato %d fuera de intervalo"
 
-#: src/man.c:4284
+#: src/man.c:4286
 msgid " Manual page "
 msgstr " Página de manual "
 
-#: src/man-recode.c:108
+#: src/man-recode.c:103
 msgid "-t CODE {--suffix SUFFIX | --in-place} FILENAME..."
 msgstr "-t CÓDIGO {--suffix SUFFIX| --in-place} NOMBREFICHERO..."
 
-#: src/man-recode.c:111 src/manconv_main.c:99
+#: src/man-recode.c:106 src/manconv_main.c:94
 msgid "CODE"
 msgstr "CÓDIGO"
 
-#: src/man-recode.c:111 src/manconv_main.c:99
+#: src/man-recode.c:106 src/manconv_main.c:94
 msgid "encoding for output"
 msgstr "codificando para salida"
 
-#: src/man-recode.c:112
+#: src/man-recode.c:107
 msgid "SUFFIX"
 msgstr "SUFIJO"
 
-#: src/man-recode.c:113
+#: src/man-recode.c:108
 msgid "suffix to append to output file name"
 msgstr "sufijo que se añadirá al nombre de fichero de salida"
 
-#: src/man-recode.c:115
+#: src/man-recode.c:110
 msgid "overwrite input files in place"
 msgstr "sobreescribe los ficheros de entrada in situ"
 
-#: src/man-recode.c:117 src/manconv_main.c:101 src/manpath.c:67
+#: src/man-recode.c:112 src/manconv_main.c:96 src/manpath.c:62
 msgid "produce fewer warnings"
 msgstr "produce menos advertencias"
 
-#: src/man-recode.c:151 src/manconv_main.c:134
+#: src/man-recode.c:146 src/manconv_main.c:129
 #, c-format
 msgid "must specify an output encoding"
 msgstr "se debe específicar una codificación de salida"
 
-#: src/man-recode.c:155
+#: src/man-recode.c:150
 #, c-format
 msgid "must use either --suffix or --in-place"
 msgstr "se debe utilizar --suffix o --in-place"
 
-#: src/man-recode.c:159
+#: src/man-recode.c:154
 #, c-format
 msgid "--suffix and --in-place are mutually exclusive"
 msgstr "--suffix y --in-place son mutuamente excluyentes"
 
-#: src/man-recode.c:252 src/mandb.c:216
+#: src/man-recode.c:247 src/mandb.c:211
 #, c-format
 msgid "can't remove %s"
 msgstr "no se puede quitar %s"
 
-#: src/manconv.c:239
+#: src/manconv.c:238
 #, c-format
 msgid "can't write to standard output"
 msgstr "no se puede escribir por salida estándard"
 
-#: src/manconv.c:467
+#: src/manconv.c:466
 msgid "iconv: incomplete character at end of buffer"
 msgstr "iconv: carácter incompleto al final del búfer"
 
-#: src/manconv_main.c:94
+#: src/manconv_main.c:89
 msgid "[-f CODE[:...]] -t CODE [FILENAME]"
 msgstr "[-f CÓDIGO[:...]] -t CÓDIGO [NOMBREFICHERO]"
 
-#: src/manconv_main.c:97
+#: src/manconv_main.c:92
 msgid "CODE[:...]"
 msgstr "CÓDIGO[:...]"
 
-#: src/manconv_main.c:98
+#: src/manconv_main.c:93
 msgid "possible encodings of original text"
 msgstr "posible codificaciones del texto original"
 
-#: src/mandb.c:109
+#: src/mandb.c:104
 msgid "[MANPATH]"
 msgstr "[MANPATH]"
 
-#: src/mandb.c:113
+#: src/mandb.c:108
 msgid "work quietly, except for 'bogus' warning"
 msgstr "funciona silenciosamente, excepto para avisos 'espurios'"
 
-#: src/mandb.c:115
+#: src/mandb.c:110
 msgid "don't look for or add stray cats to the dbs"
 msgstr "no busca ni añade cats extraviados a las bbdd"
 
-#: src/mandb.c:117
+#: src/mandb.c:112
 msgid "don't purge obsolete entries from the dbs"
 msgstr "no purgar entradas obsoletas de las bbdd"
 
-#: src/mandb.c:118
+#: src/mandb.c:113
 msgid "produce user databases only"
 msgstr "produce solo bases de datos de usuario"
 
-#: src/mandb.c:120
+#: src/mandb.c:115
 msgid "create dbs from scratch, rather than updating"
 msgstr "crea bbdd desde cero en lugar de actualizar"
 
-#: src/mandb.c:121
+#: src/mandb.c:116
 msgid "check manual pages for correctness"
 msgstr "comprueba corrección de las páginas de manual"
 
-#: src/mandb.c:122
+#: src/mandb.c:117
 msgid "FILENAME"
 msgstr "NOMBREFICHERO"
 
-#: src/mandb.c:123
+#: src/mandb.c:118
 msgid "update just the entry for this filename"
 msgstr "actualiza tan solo la entrada para este nombre de fichero"
 
-#: src/mandb.c:280
+#: src/mandb.c:275
 #, c-format
 msgid "can't write to %s"
 msgstr "no se puede escribir a %s"
 
-#: src/mandb.c:285
+#: src/mandb.c:280
 #, c-format
 msgid "can't read from %s"
 msgstr "no se puede leer desde %s"
 
-#: src/mandb.c:614
+#: src/mandb.c:609
 #, c-format
 msgid "Processing manual pages under %s...\n"
 msgstr "Procesando las páginas de manual bajo %s...\n"
 
-#: src/mandb.c:733 src/mandb.c:761
+#: src/mandb.c:728 src/mandb.c:756
 #, c-format
 msgid "Removing obsolete cat directory %s...\n"
 msgstr "Eliminando el directorio cat obsoleto %s...\n"
 
-#: src/mandb.c:896
+#: src/mandb.c:894
 #, c-format
 msgid ""
 "Only the '%s' user can create or update system-wide databases; acting as if "
@@ -764,13 +764,13 @@ msgstr ""
 "sistema; se actúa como si se hubiera especificado la opción --user-db.\n"
 
 # manpath es algo específico, debe estar presente. nl
-#: src/mandb.c:919
+#: src/mandb.c:917
 #, c-format
 msgid "warning: no MANDB_MAP directives in %s, using your manpath"
 msgstr ""
 "aviso: no hay directivas MANDB_MAP en %s, se utilizará su ruta man (manpath)"
 
-#: src/mandb.c:988
+#: src/mandb.c:986
 #, c-format
 msgid "%d man subdirectory contained newer manual pages.\n"
 msgid_plural "%d man subdirectories contained newer manual pages.\n"
@@ -779,14 +779,14 @@ msgstr[0] ""
 "\n"
 msgstr[1] "%d subdirectorios man contenían páginas de manual más recientes.\n"
 
-#: src/mandb.c:994
+#: src/mandb.c:992
 #, c-format
 msgid "%d manual page was added.\n"
 msgid_plural "%d manual pages were added.\n"
 msgstr[0] "se ha añadido %d página del manual.\n"
 msgstr[1] "se han añadido %d páginas del manual.\n"
 
-#: src/mandb.c:998
+#: src/mandb.c:996
 #, c-format
 msgid "%d stray cat was added.\n"
 msgid_plural "%d stray cats were added.\n"
@@ -795,108 +795,108 @@ msgstr[1] ""
 "se han añadido %d cat extraviados.\n"
 "\n"
 
-#: src/mandb.c:1003
+#: src/mandb.c:1001
 #, c-format
 msgid "%d old database entry was purged.\n"
 msgid_plural "%d old database entries were purged.\n"
 msgstr[0] "Se ha eliminado %d entrada antigua en la base de datos.\n"
 msgstr[1] "Se han eliminado %d entradas antiguas en la base de datos.\n"
 
-#: src/mandb.c:1022
+#: src/mandb.c:1020
 #, c-format
 msgid "No databases created."
 msgstr "No se crearon bases de datos."
 
-#: src/manp.c:325
+#: src/manp.c:322
 #, c-format
 msgid "can't make sense of the manpath configuration file %s"
 msgstr "no se puede comprender el fichero de configuración %s de rutas de man"
 
-#: src/manp.c:331
+#: src/manp.c:328
 #, c-format
 msgid "warning: %s"
 msgstr "aviso: %s"
 
-#: src/manp.c:337
+#: src/manp.c:334
 #, c-format
 msgid "warning: %s isn't a directory"
 msgstr "aviso: %s no es un directorio"
 
-#: src/manp.c:666
+#: src/manp.c:663
 #, c-format
 msgid "warning: $PATH not set"
 msgstr "aviso: $PATH sin definir"
 
-#: src/manp.c:673
+#: src/manp.c:670
 #, c-format
 msgid "warning: empty $PATH"
 msgstr "aviso: ruta $PATH vacía"
 
-#: src/manp.c:701
+#: src/manp.c:698
 #, c-format
 msgid "warning: $MANPATH set, prepending %s"
 msgstr "aviso: $MANPATH definida, se antepondrá %s"
 
-#: src/manp.c:712
+#: src/manp.c:709
 #, c-format
 msgid "warning: $MANPATH set, appending %s"
 msgstr "aviso: $MANPATH definida, agregando %s"
 
-#: src/manp.c:724
+#: src/manp.c:721
 #, c-format
 msgid "warning: $MANPATH set, inserting %s"
 msgstr "aviso: $MANPATH establecida, insertando %s"
 
-#: src/manp.c:738
+#: src/manp.c:735
 #, c-format
 msgid "warning: $MANPATH set, ignoring %s"
 msgstr "aviso: $MANPATH establecida, ignorando %s"
 
-#: src/manp.c:801
+#: src/manp.c:798
 #, c-format
 msgid "can't parse directory list `%s'"
 msgstr "no se puede interpretar la lista de directorios «%s»"
 
-#: src/manp.c:857
+#: src/manp.c:854
 #, c-format
 msgid "can't open the manpath configuration file %s"
 msgstr "no se puede abrir el fichero de configuración de rutas de man %s"
 
-#: src/manp.c:893
+#: src/manp.c:890
 #, c-format
 msgid "warning: mandatory directory %s doesn't exist"
 msgstr "aviso: el directorio obligatorio %s no existe"
 
-#: src/manp.c:1351
+#: src/manp.c:1350
 #, c-format
 msgid "warning: %s does not begin with %s"
 msgstr "aviso: %s no comienza con %s"
 
-#: src/manpath.c:64
+#: src/manpath.c:59
 msgid "show relative catpaths"
 msgstr "muestra rutas catpath relativas"
 
-#: src/manpath.c:65
+#: src/manpath.c:60
 msgid "show the entire global manpath"
 msgstr "muestra la ruta manpath global completa"
 
-#: src/manpath.c:128
+#: src/manpath.c:126
 #, c-format
 msgid "warning: no global manpaths set in config file %s"
 msgstr ""
 "aviso: no se asignaron rutas man globales en el fichero de configuración %s"
 
-#: src/straycats.c:301
+#: src/straycats.c:300
 #, c-format
 msgid "Checking for stray cats under %s...\n"
 msgstr "Comprobando si hay páginas cat extraviadas bajo %s...\n"
 
-#: src/ult_src.c:74
+#: src/ult_src.c:73
 #, c-format
 msgid "warning: %s is a dangling symlink"
 msgstr "aviso: %s es un enlace simbólico cuyo destino no existe"
 
-#: src/ult_src.c:77 src/ult_src.c:272 src/ult_src.c:372
+#: src/ult_src.c:76 src/ult_src.c:271 src/ult_src.c:372
 #, c-format
 msgid "can't resolve %s"
 msgstr "no se puede resolver %s"
@@ -906,92 +906,92 @@ msgstr "no se puede resolver %s"
 msgid "%s is self referencing"
 msgstr "%s se referencia a sí mismo"
 
-#: src/whatis.c:122
+#: src/whatis.c:117
 msgid "KEYWORD..."
 msgstr "PALABRACLAVE..."
 
-#: src/whatis.c:124
+#: src/whatis.c:119
 msgid "The --regex option is enabled by default."
 msgstr "La opción --regex está activada por defecto."
 
-#: src/whatis.c:128
+#: src/whatis.c:123
 msgid "print verbose warning messages"
 msgstr "escribe mensajes de advertencia detallados"
 
-#: src/whatis.c:129
+#: src/whatis.c:124
 msgid "interpret each keyword as a regex"
 msgstr "interpreta cada palabra clave como una expreg"
 
-#: src/whatis.c:131
+#: src/whatis.c:126
 msgid "search each keyword for exact match"
 msgstr "busca cada palabra clave por coincidente exacta"
 
-#: src/whatis.c:132
+#: src/whatis.c:127
 msgid "the keyword(s) contain wildcards"
 msgstr "la(s) palabra(s) clave contienen comodines"
 
-#: src/whatis.c:134
+#: src/whatis.c:129
 msgid "require all keywords to match"
 msgstr "requiere que coincidan todas las palabras clave"
 
-#: src/whatis.c:135
+#: src/whatis.c:130
 msgid "do not trim output to terminal width"
 msgstr "no corta la salida para la anchura del terminal"
 
-#: src/whatis.c:137
+#: src/whatis.c:132
 msgid "search only these sections (colon-separated)"
 msgstr "busca solo estas secciones (separados por dos puntos)"
 
-#: src/whatis.c:144
+#: src/whatis.c:139
 msgid "define the locale for this search"
 msgstr "define la localización para esta búsqueda"
 
-#: src/whatis.c:241
+#: src/whatis.c:236
 #, c-format
 msgid "%s what?\n"
 msgstr "%s ¿qué?\n"
 
-#: src/whatis.c:386 src/whatis.c:404
+#: src/whatis.c:381 src/whatis.c:399
 #, c-format
 msgid "warning: %s contains a pointer loop"
 msgstr "aviso: %s contiene un bucle de puntero"
 
-#: src/whatis.c:398 src/whatis.c:405
+#: src/whatis.c:393 src/whatis.c:400
 msgid "(unknown subject)"
 msgstr "(asunto desconocido)"
 
-#: src/whatis.c:834
+#: src/whatis.c:829
 #, c-format
 msgid "%s: nothing appropriate.\n"
 msgstr "%s: nada apropiado.\n"
 
-#: src/zsoelim.l:186
+#: src/zsoelim.l:185
 #, c-format
 msgid "%s:%d: .so requests nested too deeply or are recursive"
 msgstr ""
 "%s:%d: peticiones .so anidadas demasiado profundamente o son recursivas"
 
-#: src/zsoelim.l:201
+#: src/zsoelim.l:200
 #, c-format
 msgid "%s:%d: warning: failed .so request"
 msgstr "%s:%d: aviso: falló la petición .so"
 
-#: src/zsoelim.l:223
+#: src/zsoelim.l:222
 #, c-format
 msgid "%s:%d: warning: newline in .so request, ignoring"
 msgstr "%s:%d: aviso: línea nueva dentro de petición .so, se ignora"
 
-#: src/zsoelim.l:293
+#: src/zsoelim.l:292
 #, c-format
 msgid "%s:%d: warning: newline in .lf request, ignoring"
 msgstr "%s:%d: aviso: nueva línea en petición .lf, se ignora"
 
-#: src/zsoelim.l:333
+#: src/zsoelim.l:332
 #, c-format
 msgid "%s:%d: unterminated quote in roff request"
 msgstr "%s:%d: comilla no terminada en petición roff"
 
-#: src/zsoelim_main.c:73
+#: src/zsoelim_main.c:68
 msgid "compatibility switch (ignored)"
 msgstr "opción de compatibilidad (ignorada)"
 

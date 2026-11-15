@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: man-db 2.12.0-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2025-05-02 13:43+0100\n"
+"POT-Creation-Date: 2026-11-15 22:53+0100\n"
 "PO-Revision-Date: 2023-08-07 19:51+02:00\n"
 "Last-Translator: Petr Pisar <petr.pisar@atlas.cz>\n"
 "Language-Team: Czech <translation-team-cs@lists.sourceforge.net>\n"
@@ -20,27 +20,27 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
 
-#: lib/filenames.c:50 src/straycats.c:129 src/straycats.c:149
+#: lib/filenames.c:49 src/straycats.c:128 src/straycats.c:148
 #, c-format
 msgid "warning: %s: ignoring bogus filename"
 msgstr "varování: %s: ignoruje se falešný název souboru"
 
-#: lib/pathsearch.c:82 lib/pathsearch.c:132 src/manp.c:1165
+#: lib/pathsearch.c:81 lib/pathsearch.c:131 src/manp.c:1164
 #, c-format
 msgid "can't determine current directory"
 msgstr "nelze zjistit aktuální složku"
 
-#: lib/security.c:80
+#: lib/security.c:79
 #, c-format
 msgid "can't set effective uid"
 msgstr "nelze nastavit platné uid"
 
-#: lib/security.c:120
+#: lib/security.c:119
 #, c-format
 msgid "the setuid man user \"%s\" does not exist"
 msgstr "uživatel manuálových stránek „%s“ použitý v setuid neexistuje"
 
-#: lib/xregcomp.c:50
+#: lib/xregcomp.c:49
 #, c-format
 msgid "fatal: regex `%s': %s"
 msgstr "Fatální chyba: regulární výraz „%s“: %s"
@@ -78,7 +78,7 @@ msgstr[2] "pouze %d položek v obsahu"
 msgid "bad fetch on multi key %s"
 msgstr "nelze získat vícenásobný klíč %s"
 
-#: libdb/db_lookup.c:432 src/whatis.c:709
+#: libdb/db_lookup.c:432 src/whatis.c:704
 #, c-format
 msgid "Database %s corrupted; rebuild with mandb --create"
 msgstr "Databáze %s je poškozena; znovu ji sestavte pomocí „mandb --create“"
@@ -98,60 +98,60 @@ msgstr "varování: soubor %s je verze %s, ale očekávána je verze %s\n"
 msgid "fatal: unable to insert version identifier into %s"
 msgstr "fatální chyba: nelze vložit identifikátor verze do souboru %s"
 
-#: src/accessdb.c:62
+#: src/accessdb.c:57
 msgid "[MAN DATABASE]"
 msgstr "[MANUÁLOVÁ DATABÁZE]"
 
-#: src/accessdb.c:63
+#: src/accessdb.c:58
 #, c-format
 msgid "The man database defaults to %s%s."
 msgstr "Výchozí manuálová databáze je %s%s."
 
-#: src/accessdb.c:66 src/catman.c:105 src/globbing_test.c:61
-#: src/lexgrog_test.c:79 src/man.c:277 src/man-recode.c:116
-#: src/manconv_main.c:100 src/mandb.c:112 src/manpath.c:66 src/whatis.c:127
-#: src/zsoelim_main.c:72
+#: src/accessdb.c:61 src/catman.c:100 src/globbing_test.c:56
+#: src/lexgrog_test.c:74 src/man.c:272 src/man-recode.c:111
+#: src/manconv_main.c:95 src/mandb.c:107 src/manpath.c:61 src/whatis.c:122
+#: src/zsoelim_main.c:67
 msgid "emit debugging messages"
 msgstr "vysílat ladicí zprávy"
 
-#: src/accessdb.c:138
+#: src/accessdb.c:136
 #, c-format
 msgid "can't open %s for reading"
 msgstr "soubor %s nelze otevřít pro čtení"
 
-#: src/catman.c:102
+#: src/catman.c:97
 msgid "[SECTION...]"
 msgstr "[ODDÍL…]"
 
-#: src/catman.c:106 src/man.c:306 src/whatis.c:141
+#: src/catman.c:101 src/man.c:301 src/whatis.c:136
 msgid "PATH"
 msgstr "CESTA"
 
-#: src/catman.c:107 src/man.c:307 src/whatis.c:142
+#: src/catman.c:102 src/man.c:302 src/whatis.c:137
 msgid "set search path for manual pages to PATH"
 msgstr "nastavit cestu pro vyhledávání v manuálových stránkách na CESTA"
 
-#: src/catman.c:108 src/man.c:275 src/mandb.c:124 src/manpath.c:68
-#: src/whatis.c:145
+#: src/catman.c:103 src/man.c:270 src/mandb.c:119 src/manpath.c:63
+#: src/whatis.c:140
 msgid "FILE"
 msgstr "SOUBOR"
 
-#: src/catman.c:109 src/man.c:276 src/mandb.c:125 src/manpath.c:69
-#: src/whatis.c:146
+#: src/catman.c:104 src/man.c:271 src/mandb.c:120 src/manpath.c:64
+#: src/whatis.c:141
 msgid "use this user configuration file"
 msgstr "použít tento soubor s uživatelským nastavením"
 
-#: src/catman.c:200
+#: src/catman.c:195
 #, c-format
 msgid "man command failed with exit status %d"
 msgstr "příkaz man skončil s návratovým kódem %d"
 
-#: src/catman.c:276
+#: src/catman.c:271
 #, c-format
 msgid "NULL content for key: %s"
 msgstr "položka pod klíčem %s je prázdná"
 
-#: src/catman.c:297
+#: src/catman.c:292
 #, c-format
 msgid ""
 "\n"
@@ -160,27 +160,27 @@ msgstr ""
 "\n"
 "Aktualizují se katalogové soubory pro oddíl %s v manuálové hierarchii %s\n"
 
-#: src/catman.c:350
+#: src/catman.c:345
 #, c-format
 msgid "cannot write within %s"
 msgstr "nelze zapisovat do %s"
 
-#: src/catman.c:417
+#: src/catman.c:415
 #, c-format
 msgid "cannot read database %s"
 msgstr "databázi %s nelze číst"
 
-#: src/catman.c:433
+#: src/catman.c:431
 #, c-format
 msgid "unable to update %s"
 msgstr "nelze aktualizovat %s"
 
-#: src/check_mandirs.c:109
+#: src/check_mandirs.c:108
 #, c-format
 msgid "warning: %s/man%s/%s.%s*: competing extensions"
 msgstr "varování: %s/man%s/%s.%s*: neslučitelné přípony"
 
-#: src/check_mandirs.c:136
+#: src/check_mandirs.c:135
 #, c-format
 msgid "can't update index cache %s"
 msgstr "nelze aktualizovat rejstřík %s"
@@ -190,91 +190,91 @@ msgstr "nelze aktualizovat rejstřík %s"
 msgid "warning: %s: bad symlink or ROFF `.so' request"
 msgstr "varování: %s: chybný symbolický odkaz nebo požadavek „.so“ od ROFF"
 
-#: src/check_mandirs.c:296
+#: src/check_mandirs.c:297
 #, c-format
 msgid "warning: %s: ignoring empty file"
 msgstr "varování: %s: ignoruje se prázdný soubor"
 
-#: src/check_mandirs.c:300 src/straycats.c:267
+#: src/check_mandirs.c:301 src/straycats.c:266
 #, c-format
 msgid "warning: %s: whatis parse for %s(%s) failed"
 msgstr "varování: %s: selhalo zpracování programem whatis pro %s(%s)"
 
-#: src/check_mandirs.c:329 src/check_mandirs.c:505 src/mandb.c:952
-#: src/straycats.c:91 src/straycats.c:296 src/ult_src.c:99
+#: src/check_mandirs.c:331 src/check_mandirs.c:507 src/mandb.c:950
+#: src/straycats.c:90 src/straycats.c:295 src/ult_src.c:98
 #, c-format
 msgid "can't search directory %s"
 msgstr "nelze prohledat složku %s"
 
-#: src/check_mandirs.c:378 src/man.c:1762
+#: src/check_mandirs.c:380 src/man.c:1759
 #, c-format
 msgid "can't chown %s"
 msgstr "nelze změnit vlastnictví %s"
 
-#: src/check_mandirs.c:398 src/check_mandirs.c:423
+#: src/check_mandirs.c:400 src/check_mandirs.c:425
 #, c-format
 msgid "warning: cannot create catdir %s"
 msgstr "varování: nelze vytvořit složku %s pro katalogy"
 
-#: src/check_mandirs.c:461 src/man.c:1775 src/mandb.c:232
+#: src/check_mandirs.c:463 src/man.c:1772 src/mandb.c:227
 #, c-format
 msgid "can't chmod %s"
 msgstr "nelze změnit oprávnění k %s"
 
-#: src/check_mandirs.c:510
+#: src/check_mandirs.c:512
 #, c-format
 msgid "can't change to directory %s"
 msgstr "nelze se přepnout do složky %s"
 
-#: src/check_mandirs.c:558
+#: src/check_mandirs.c:560
 #, c-format
 msgid "can't create index cache %s"
 msgstr "nelze vytvořit rejstřík %s"
 
-#: src/check_mandirs.c:581
+#: src/check_mandirs.c:583
 #, c-format
 msgid "Updating index cache for path `%s/%s'. Wait..."
 msgstr "Aktualizuje se rejstřík pro cestu „%s/%s“. Čekejte…"
 
-#: src/check_mandirs.c:608 src/check_mandirs.c:665
+#: src/check_mandirs.c:610 src/check_mandirs.c:667
 msgid "done.\n"
 msgstr "dokončeno.\n"
 
-#: src/check_mandirs.c:936
+#: src/check_mandirs.c:938
 #, c-format
 msgid "Purging old database entries in %s...\n"
 msgstr "Mažou se staré databázové záznamy v %s…\n"
 
-#: src/descriptions_store.c:62
+#: src/descriptions_store.c:61
 #, c-format
 msgid "warning: failed to store entry for %s(%s)"
 msgstr "varování: selhalo uchování záznamu pro %s(%s)"
 
-#: src/globbing_test.c:58
+#: src/globbing_test.c:53
 msgid "PATH SECTION NAME"
 msgstr "CESTA ODDÍL NÁZEV"
 
-#: src/globbing_test.c:62 src/man.c:311
+#: src/globbing_test.c:57 src/man.c:306
 msgid "EXTENSION"
 msgstr "PŘÍPONA"
 
-#: src/globbing_test.c:63 src/man.c:312
+#: src/globbing_test.c:58 src/man.c:307
 msgid "limit search to extension type EXTENSION"
 msgstr "omezit hledání na přípony typu PŘÍPONA"
 
-#: src/globbing_test.c:65 src/man.c:314
+#: src/globbing_test.c:60 src/man.c:309
 msgid "look for pages case-insensitively (default)"
 msgstr "při hledání stránek nerozlišovat velikost písmen (výchozí)"
 
-#: src/globbing_test.c:66 src/man.c:315
+#: src/globbing_test.c:61 src/man.c:310
 msgid "look for pages case-sensitively"
 msgstr "při hledání stránek rozlišovat velikost písmen"
 
-#: src/globbing_test.c:67
+#: src/globbing_test.c:62
 msgid "interpret page name as a regex"
 msgstr "považovat název stránky za regulární výraz"
 
-#: src/globbing_test.c:68
+#: src/globbing_test.c:63
 msgid "the page name contains wildcards"
 msgstr "název stránky obsahuje divoké znaky"
 
@@ -286,196 +286,196 @@ msgstr[0] "varování: program whatis pro %s překročil %d bajt, bude zkrácen"
 msgstr[1] "varování: program whatis pro %s překročil %d bajty, bude zkrácen"
 msgstr[2] "varování: program whatis pro %s překročil %d bajtů, bude zkrácen"
 
-#: src/lexgrog.l:886 src/man.c:2363 src/man.c:2445 src/man.c:2541
-#: src/man-recode.c:180 src/man-recode.c:205 src/manconv_main.c:162
-#: src/straycats.c:209 src/ult_src.c:158 src/zsoelim.l:532
+#: src/lexgrog.l:886 src/man.c:2360 src/man.c:2442 src/man.c:2538
+#: src/man-recode.c:175 src/man-recode.c:200 src/manconv_main.c:161
+#: src/straycats.c:208 src/ult_src.c:157 src/zsoelim.l:531
 #, c-format
 msgid "can't open %s"
 msgstr "nelze otevřít soubor %s"
 
-#: src/lexgrog_test.c:75 src/zsoelim_main.c:69
+#: src/lexgrog_test.c:70 src/zsoelim_main.c:64
 msgid "FILE..."
 msgstr "SOUBOR…"
 
-#: src/lexgrog_test.c:76
+#: src/lexgrog_test.c:71
 msgid "The defaults are --man and --whatis."
 msgstr "Výchozí jsou --man a --whatis."
 
-#: src/lexgrog_test.c:80
+#: src/lexgrog_test.c:75
 msgid "parse as man page"
 msgstr "zpracovat jako manuálové stránky"
 
-#: src/lexgrog_test.c:81
+#: src/lexgrog_test.c:76
 msgid "parse as cat page"
 msgstr "zpracovat jako katalogové stránky"
 
-#: src/lexgrog_test.c:82
+#: src/lexgrog_test.c:77
 msgid "show whatis information"
 msgstr "zobrazit informace programu whatis"
 
-#: src/lexgrog_test.c:84
+#: src/lexgrog_test.c:79
 msgid "show guessed series of preprocessing filters"
 msgstr "zobrazit předpokládanou sérii předzpracujících filtrů"
 
-#: src/lexgrog_test.c:85 src/man.c:298 src/man.c:336
+#: src/lexgrog_test.c:80 src/man.c:293 src/man.c:331
 msgid "ENCODING"
 msgstr "KÓDOVÁNÍ"
 
-#: src/lexgrog_test.c:86 src/man.c:337
+#: src/lexgrog_test.c:81 src/man.c:332
 msgid "use selected output encoding"
 msgstr "použít vybrané výstupní kódování"
 
-#: src/lexgrog_test.c:129 src/man.c:573 src/man.c:581
+#: src/lexgrog_test.c:124 src/man.c:568 src/man.c:576
 #, c-format
 msgid "%s: incompatible options"
 msgstr "%s: nekompatibilní přepínače"
 
-#: src/man.c:173 src/man-recode.c:237
+#: src/man.c:172 src/man-recode.c:232
 #, c-format
 msgid "command exited with status %d: %s"
 msgstr "příkaz skončil s návratovým kódem %d: %s"
 
-#: src/man.c:257
+#: src/man.c:252
 msgid "[SECTION] PAGE..."
 msgstr "[ODDÍL] STRÁNKA…"
 
-#: src/man.c:279
+#: src/man.c:274
 msgid "reset all options to their default values"
 msgstr "nastavit všechny přepínače na jejich výchozí hodnoty"
 
-#: src/man.c:280
+#: src/man.c:275
 msgid "WARNINGS"
 msgstr "VAROVÁNÍ"
 
-#: src/man.c:282
+#: src/man.c:277
 msgid "enable warnings from groff"
 msgstr "povolit varování od programu groff"
 
-#: src/man.c:284
+#: src/man.c:279
 msgid "Main modes of operation:"
 msgstr "Hlavní režimy operací:"
 
-#: src/man.c:285
+#: src/man.c:280
 msgid "equivalent to whatis"
 msgstr "to stejné jako program whatis"
 
-#: src/man.c:286
+#: src/man.c:281
 msgid "equivalent to apropos"
 msgstr "to stejné jako program apropos"
 
-#: src/man.c:287
+#: src/man.c:282
 msgid "search for text in all pages"
 msgstr "hledat text ve všech stránkách"
 
-#: src/man.c:288
+#: src/man.c:283
 msgid "print physical location of man page(s)"
 msgstr "vypsat fyzické umístění manuálové stránky (či stránek)"
 
-#: src/man.c:292
+#: src/man.c:287
 msgid "print physical location of cat file(s)"
 msgstr "vypsat fyzické umístění katalogového souboru (či souborů)"
 
-#: src/man.c:295
+#: src/man.c:290
 msgid "interpret PAGE argument(s) as local filename(s)"
 msgstr ""
 "vykládat si argument(y) STRÁNKA jako název místního souboru (či souborů)"
 
-#: src/man.c:297
+#: src/man.c:292
 msgid "used by catman to reformat out of date cat pages"
 msgstr "použít program catman k přeformátování neaktuálních stránek"
 
-#: src/man.c:299
+#: src/man.c:294
 msgid "output source page encoded in ENCODING"
 msgstr "vypsat zdrojovou stránku kódovanou v KÓDOVÁNÍ"
 
-#: src/man.c:301
+#: src/man.c:296
 msgid "Finding manual pages:"
 msgstr "Hledání manuálových stránek:"
 
-#: src/man.c:302 src/whatis.c:143
+#: src/man.c:297 src/whatis.c:138
 msgid "LOCALE"
 msgstr "LOCALE"
 
-#: src/man.c:303
+#: src/man.c:298
 msgid "define the locale for this particular man search"
 msgstr ""
 "definovat národní prostředí LOCALE pro toto konkrétní hledání v manuálových "
 "stránkách"
 
-#: src/man.c:304 src/manpath.c:70 src/whatis.c:139
+#: src/man.c:299 src/manpath.c:65 src/whatis.c:134
 msgid "SYSTEM"
 msgstr "SYSTÉM"
 
-#: src/man.c:305 src/manpath.c:71 src/whatis.c:140
+#: src/man.c:300 src/manpath.c:66 src/whatis.c:135
 msgid "use manual pages from other systems"
 msgstr "použít manuálové stránky z jiných systémů"
 
-#: src/man.c:308 src/whatis.c:136
+#: src/man.c:303 src/whatis.c:131
 msgid "LIST"
 msgstr "SEZNAM"
 
-#: src/man.c:309
+#: src/man.c:304
 msgid "use colon separated section list"
 msgstr "použít dvojtečkami oddělovaný seznam oddílů"
 
-#: src/man.c:316
+#: src/man.c:311
 msgid "show all pages matching regex"
 msgstr "zobrazit všechny stránky odpovídající regulárnímu výrazu"
 
-#: src/man.c:318
+#: src/man.c:313
 msgid "show all pages matching wildcard"
 msgstr "zobrazit všechny stránky odpovídající divokým znakům"
 
-#: src/man.c:320
+#: src/man.c:315
 msgid "make --regex and --wildcard match page names only, not descriptions"
 msgstr ""
 "nechť se --regex a --wildcard porovnávají jen s názvem stránky, ne s popisem"
 
-#: src/man.c:323
+#: src/man.c:318
 msgid "find all matching manual pages"
 msgstr "najít všechny odpovídající manuálové stránky"
 
-#: src/man.c:324
+#: src/man.c:319
 msgid "force a cache consistency check"
 msgstr "vynutit kontrolu konzistence mezipaměti"
 
-#: src/man.c:326
+#: src/man.c:321
 msgid "don't try subpages, e.g. 'man foo bar' => 'man foo-bar'"
 msgstr "nezkoušet podstránky, např. „man hokus pokus“ => „man hokus-pokus“"
 
-#: src/man.c:329
+#: src/man.c:324
 msgid "Controlling formatted output:"
 msgstr "Řízení formátovaného výstupu:"
 
-#: src/man.c:330
+#: src/man.c:325
 msgid "PAGER"
 msgstr "ZOBRAZOVAČ"
 
-#: src/man.c:331
+#: src/man.c:326
 msgid "use program PAGER to display output"
 msgstr "použít program ZOBRAZOVAČ k zobrazení výstupu"
 
-#: src/man.c:332 src/man.c:344
+#: src/man.c:327 src/man.c:339
 msgid "STRING"
 msgstr "ŘETĚZEC"
 
-#: src/man.c:333
+#: src/man.c:328
 msgid "provide the `less' pager with a prompt"
 msgstr "poskytne zobrazovací program „less“ s příkazovým řádkem"
 
-#: src/man.c:335
+#: src/man.c:330
 msgid "display ASCII translation of certain latin1 chars"
 msgstr "některé znaky latin1 zobrazovat přepisem do ASCII"
 
-#: src/man.c:339
+#: src/man.c:334
 msgid "turn off hyphenation"
 msgstr "vypnout dělní slov"
 
-#: src/man.c:342
+#: src/man.c:337
 msgid "turn off justification"
 msgstr "vypnout zarovnávání"
 
-#: src/man.c:345
+#: src/man.c:340
 msgid ""
 "STRING indicates which preprocessors to run:\n"
 "e - [n]eqn, p - pic, t - tbl,\n"
@@ -485,34 +485,34 @@ msgstr ""
 "e - [n]eqn, p - pic, t - tbl,\n"
 "g - grap, r - refer, v - vgrind"
 
-#: src/man.c:349
+#: src/man.c:344
 #, c-format
 msgid "use %s to format pages"
 msgstr "používat program %s k formátování stránek"
 
-#: src/man.c:350
+#: src/man.c:345
 msgid "DEVICE"
 msgstr "ZAŘÍZENÍ"
 
-#: src/man.c:351
+#: src/man.c:346
 #, c-format
 msgid "use %s with selected device"
 msgstr "používat program %s s vybraným zařízením"
 
-#: src/man.c:352
+#: src/man.c:347
 msgid "BROWSER"
 msgstr "PROHLÍŽEČ"
 
-#: src/man.c:354
+#: src/man.c:349
 #, c-format
 msgid "use %s or BROWSER to display HTML output"
 msgstr "použít %s nebo PROHLÍŽEČ k zobrazení výstupu v HTML"
 
-#: src/man.c:355
+#: src/man.c:350
 msgid "RESOLUTION"
 msgstr "ROZLIŠENÍ"
 
-#: src/man.c:357
+#: src/man.c:352
 msgid ""
 "use groff and display through gxditview (X11):\n"
 "-X = -TX75, -X100 = -TX100, -X100-12 = -TX100-12"
@@ -520,86 +520,86 @@ msgstr ""
 "použít program groff a zobrazit přes gxditview (X11):\n"
 "-X = -TX75, -X100 = -TX100, -X100-12 = -TX100-12"
 
-#: src/man.c:360
+#: src/man.c:355
 msgid "use groff and force it to produce ditroff"
 msgstr "použít program groff a přimět ho vytvořit ditroff"
 
-#: src/man.c:631 src/man.c:772
+#: src/man.c:626 src/man.c:767
 #, c-format
 msgid "No manual entry for %s\n"
 msgstr "Manuálová stránka pro %s nebyla nalezena\n"
 
-#: src/man.c:634
+#: src/man.c:629
 #, c-format
 msgid "(Alternatively, what manual page do you want from section %s?)\n"
 msgstr "(Respektive, kterou manuálovou stránku z oddílu %s si přejete?)\n"
 
-#: src/man.c:638
+#: src/man.c:633
 msgid "What manual page do you want?\n"
 msgstr "Kterou manuálovou stránku si přejete?\n"
 
-#: src/man.c:639
+#: src/man.c:634
 msgid "For example, try 'man man'.\n"
 msgstr "Na příklad zkuste „man man“.\n"
 
-#: src/man.c:769
+#: src/man.c:764
 #, c-format
 msgid "No manual entry for %s in section %s\n"
 msgstr "Manuálová stránka pro %s nebyla v oddíle %s nalezena\n"
 
-#: src/man.c:778
+#: src/man.c:773
 #, c-format
 msgid "See '%s' for help when manual pages are not available.\n"
 msgstr "Pokud nejsou manuálové stránky dostupné, použijte pro nápovědu „%s“.\n"
 
-#: src/man.c:1397
+#: src/man.c:1394
 #, c-format
 msgid "ignoring unknown preprocessor `%c'"
 msgstr "ignoruje se neznámé předzpracování „%c“"
 
-#: src/man.c:1787 src/man-recode.c:246 src/mandb.c:223
+#: src/man.c:1784 src/man-recode.c:241 src/mandb.c:218
 #, c-format
 msgid "can't rename %s to %s"
 msgstr "%s nelze přejmenovat na %s"
 
-#: src/man.c:1804
+#: src/man.c:1801
 #, c-format
 msgid "can't set times on %s"
 msgstr "nelze nastavit čas na %s"
 
-#: src/man.c:1813 src/man.c:1850
+#: src/man.c:1810 src/man.c:1847
 #, c-format
 msgid "can't unlink %s"
 msgstr "nelze smazat %s"
 
-#: src/man.c:1879
+#: src/man.c:1876
 #, c-format
 msgid "can't create temporary cat for %s"
 msgstr "nelze vytvořit dočasný katalog pro %s"
 
-#: src/man.c:1994
+#: src/man.c:1991
 #, c-format
 msgid "can't create temporary directory"
 msgstr "nelze vytvořit dočasnou složku"
 
-#: src/man.c:2005 src/man-recode.c:212
+#: src/man.c:2002 src/man-recode.c:207
 #, c-format
 msgid "can't open temporary file %s"
 msgstr "nelze otevřít dočasný soubor %s"
 
-#: src/man.c:2035 src/man.c:2066
+#: src/man.c:2032 src/man.c:2063
 #, c-format
 msgid "can't remove directory %s"
 msgstr "nelze odstranit složku %s"
 
-#: src/man.c:2196
+#: src/man.c:2193
 #, c-format
 msgid "--Man-- next: %s [ view (return) | skip (Ctrl-D) | quit (Ctrl-C) ]\n"
 msgstr ""
 "--Man-- následující: %s [zobrazit (enter) | přeskočit (Ctrl-D) | ukončit "
 "(Ctrl-C)]\n"
 
-#: src/man.c:2488
+#: src/man.c:2485
 #, c-format
 msgid ""
 "\n"
@@ -608,156 +608,156 @@ msgstr ""
 "\n"
 "do %s nelze v režimu catman zapisovat"
 
-#: src/man.c:2567
+#: src/man.c:2564
 #, c-format
 msgid "Can't convert %s to cat name"
 msgstr "%s nelze převést na název katalogu"
 
-#: src/man.c:3338
+#: src/man.c:3337
 #, c-format
 msgid "%s: relying on whatis refs is deprecated\n"
 msgstr "%s: spoléhat se na to, co program whatis považuje za neschválené\n"
 
-#: src/man.c:3481 src/man.c:4341
+#: src/man.c:3480 src/man.c:4343
 #, c-format
 msgid "mandb command failed with exit status %d"
 msgstr "program mandb skončil s návratovým kódem %d"
 
-#: src/man.c:3680
+#: src/man.c:3679
 #, c-format
 msgid "internal error: candidate type %d out of range"
 msgstr "interní chyba: kandidující typ %d je mimo rozsah"
 
-#: src/man.c:4284
+#: src/man.c:4286
 msgid " Manual page "
 msgstr " Manuálová stránka "
 
-#: src/man-recode.c:108
+#: src/man-recode.c:103
 msgid "-t CODE {--suffix SUFFIX | --in-place} FILENAME..."
 msgstr "-t KÓD {--suffix PŘÍPONA | --in-place} SOUBOR…"
 
-#: src/man-recode.c:111 src/manconv_main.c:99
+#: src/man-recode.c:106 src/manconv_main.c:94
 msgid "CODE"
 msgstr "KÓD"
 
-#: src/man-recode.c:111 src/manconv_main.c:99
+#: src/man-recode.c:106 src/manconv_main.c:94
 msgid "encoding for output"
 msgstr "kódování pro výstup"
 
-#: src/man-recode.c:112
+#: src/man-recode.c:107
 msgid "SUFFIX"
 msgstr "PŘÍPONA"
 
-#: src/man-recode.c:113
+#: src/man-recode.c:108
 msgid "suffix to append to output file name"
 msgstr "připojit příponu k názvu výstupního souboru"
 
-#: src/man-recode.c:115
+#: src/man-recode.c:110
 msgid "overwrite input files in place"
 msgstr "přepisovat vstupní soubory bez kopie"
 
-#: src/man-recode.c:117 src/manconv_main.c:101 src/manpath.c:67
+#: src/man-recode.c:112 src/manconv_main.c:96 src/manpath.c:62
 msgid "produce fewer warnings"
 msgstr "produkovat méně varování"
 
-#: src/man-recode.c:151 src/manconv_main.c:134
+#: src/man-recode.c:146 src/manconv_main.c:129
 #, c-format
 msgid "must specify an output encoding"
 msgstr "je nutné zadat výstupní kódování"
 
-#: src/man-recode.c:155
+#: src/man-recode.c:150
 #, c-format
 msgid "must use either --suffix or --in-place"
 msgstr "je nutné použít buď --suffix, nebo --in-place"
 
-#: src/man-recode.c:159
+#: src/man-recode.c:154
 #, c-format
 msgid "--suffix and --in-place are mutually exclusive"
 msgstr "přepínače --suffix a --in-place se vzájemně vylučují"
 
-#: src/man-recode.c:252 src/mandb.c:216
+#: src/man-recode.c:247 src/mandb.c:211
 #, c-format
 msgid "can't remove %s"
 msgstr "nelze odstranit soubor %s"
 
-#: src/manconv.c:239
+#: src/manconv.c:238
 #, c-format
 msgid "can't write to standard output"
 msgstr "nelze zapisovat na standardní výstup"
 
-#: src/manconv.c:467
+#: src/manconv.c:466
 msgid "iconv: incomplete character at end of buffer"
 msgstr "iconv: neúplný znak na konci vyrovnávací paměti"
 
-#: src/manconv_main.c:94
+#: src/manconv_main.c:89
 msgid "[-f CODE[:...]] -t CODE [FILENAME]"
 msgstr "[-f KÓD[:…]] -t KÓD [SOUBOR]"
 
-#: src/manconv_main.c:97
+#: src/manconv_main.c:92
 msgid "CODE[:...]"
 msgstr "KÓD[:…]"
 
-#: src/manconv_main.c:98
+#: src/manconv_main.c:93
 msgid "possible encodings of original text"
 msgstr "možná kódování originálního textu"
 
-#: src/mandb.c:109
+#: src/mandb.c:104
 msgid "[MANPATH]"
 msgstr "[CESTA_K_MANUÁLOVÝM_STRÁNKÁM]"
 
-#: src/mandb.c:113
+#: src/mandb.c:108
 msgid "work quietly, except for 'bogus' warning"
 msgstr "pracovat tiše, s výjimkou „falešných“ varování"
 
-#: src/mandb.c:115
+#: src/mandb.c:110
 msgid "don't look for or add stray cats to the dbs"
 msgstr "nehledat a nepřidávat do databáze bezprizorní katalogy"
 
-#: src/mandb.c:117
+#: src/mandb.c:112
 msgid "don't purge obsolete entries from the dbs"
 msgstr "nemazat z databáze zastaralé záznamy"
 
-#: src/mandb.c:118
+#: src/mandb.c:113
 msgid "produce user databases only"
 msgstr "vytvořit pouze uživatelskou databázi"
 
-#: src/mandb.c:120
+#: src/mandb.c:115
 msgid "create dbs from scratch, rather than updating"
 msgstr "vytvořit databázi raději od píky, než ji aktualizovat"
 
-#: src/mandb.c:121
+#: src/mandb.c:116
 msgid "check manual pages for correctness"
 msgstr "zkontrolovat, zda jsou manuálové stránky v pořádku"
 
-#: src/mandb.c:122
+#: src/mandb.c:117
 msgid "FILENAME"
 msgstr "SOUBOR"
 
-#: src/mandb.c:123
+#: src/mandb.c:118
 msgid "update just the entry for this filename"
 msgstr "aktualizovat jen záznam pro tento soubor"
 
-#: src/mandb.c:280
+#: src/mandb.c:275
 #, c-format
 msgid "can't write to %s"
 msgstr "nelze zapisovat do souboru %s"
 
-#: src/mandb.c:285
+#: src/mandb.c:280
 #, c-format
 msgid "can't read from %s"
 msgstr "nelze číst ze souboru %s"
 
-#: src/mandb.c:614
+#: src/mandb.c:609
 #, c-format
 msgid "Processing manual pages under %s...\n"
 msgstr "Zpracovávají se manuálové stránky ve složce %s…\n"
 
-#: src/mandb.c:733 src/mandb.c:761
+#: src/mandb.c:728 src/mandb.c:756
 #, c-format
 msgid "Removing obsolete cat directory %s...\n"
 msgstr "Odstraňuje se zastaralá složka katalogů %s…\n"
 
-#: src/mandb.c:896
+#: src/mandb.c:894
 #, c-format
 msgid ""
 "Only the '%s' user can create or update system-wide databases; acting as if "
@@ -766,13 +766,13 @@ msgstr ""
 "Pouze uživatel „%s“ smí vytvářet a aktualizovat celosystémové databáze. "
 "Pokračuje se jako s přepínačem --user-db.\n"
 
-#: src/mandb.c:919
+#: src/mandb.c:917
 #, c-format
 msgid "warning: no MANDB_MAP directives in %s, using your manpath"
 msgstr ""
 "varování: v souboru %s není direktiva MANDB_MAP, použije se program manpath"
 
-#: src/mandb.c:988
+#: src/mandb.c:986
 #, c-format
 msgid "%d man subdirectory contained newer manual pages.\n"
 msgid_plural "%d man subdirectories contained newer manual pages.\n"
@@ -780,7 +780,7 @@ msgstr[0] "%d manuálová podsložka obsahovala nové manuálové stránky.\n"
 msgstr[1] "%d manuálové podsložky obsahovaly nové manuálové stránky.\n"
 msgstr[2] "%d manuálových podsložek obsahovalo nové manuálové stránky.\n"
 
-#: src/mandb.c:994
+#: src/mandb.c:992
 #, c-format
 msgid "%d manual page was added.\n"
 msgid_plural "%d manual pages were added.\n"
@@ -788,7 +788,7 @@ msgstr[0] "%d manuálová stránka byla přidána.\n"
 msgstr[1] "%d manuálové stránky byly přidány.\n"
 msgstr[2] "%d manuálových stránek bylo přidáno.\n"
 
-#: src/mandb.c:998
+#: src/mandb.c:996
 #, c-format
 msgid "%d stray cat was added.\n"
 msgid_plural "%d stray cats were added.\n"
@@ -796,7 +796,7 @@ msgstr[0] "Byl přidán %d bezprizorní katalog.\n"
 msgstr[1] "Byly přidány %d bezprizorní katalogy.\n"
 msgstr[2] "Bylo přidáno %d bezprizorních katalogů.\n"
 
-#: src/mandb.c:1003
+#: src/mandb.c:1001
 #, c-format
 msgid "%d old database entry was purged.\n"
 msgid_plural "%d old database entries were purged.\n"
@@ -804,102 +804,102 @@ msgstr[0] "Byl vymazán %d starý databázový záznam.\n"
 msgstr[1] "Byly vymazány %d staré databázové záznamy.\n"
 msgstr[2] "Bylo vymazáno %d starých databázových záznamů.\n"
 
-#: src/mandb.c:1022
+#: src/mandb.c:1020
 #, c-format
 msgid "No databases created."
 msgstr "Nebyla vytvořena žádná databáze."
 
-#: src/manp.c:325
+#: src/manp.c:322
 #, c-format
 msgid "can't make sense of the manpath configuration file %s"
 msgstr "ze souboru %s  s nastavením nelze zjistit cesty k manuálovým stránkám"
 
-#: src/manp.c:331
+#: src/manp.c:328
 #, c-format
 msgid "warning: %s"
 msgstr "varování: %s"
 
-#: src/manp.c:337
+#: src/manp.c:334
 #, c-format
 msgid "warning: %s isn't a directory"
 msgstr "varování: %s není složka"
 
-#: src/manp.c:666
+#: src/manp.c:663
 #, c-format
 msgid "warning: $PATH not set"
 msgstr "varování: proměnná $PATH není nastavena"
 
-#: src/manp.c:673
+#: src/manp.c:670
 #, c-format
 msgid "warning: empty $PATH"
 msgstr "varování: prázdná proměnná $PATH"
 
-#: src/manp.c:701
+#: src/manp.c:698
 #, c-format
 msgid "warning: $MANPATH set, prepending %s"
 msgstr "varování: proměnná $MANPATH nastavena, na začátek přidáno %s"
 
-#: src/manp.c:712
+#: src/manp.c:709
 #, c-format
 msgid "warning: $MANPATH set, appending %s"
 msgstr "varování: proměnná $MANPATH nastavena, na konec přidáno %s"
 
-#: src/manp.c:724
+#: src/manp.c:721
 #, c-format
 msgid "warning: $MANPATH set, inserting %s"
 msgstr "varování: proměnná $MANPATH nastavena, vloženo %s"
 
-#: src/manp.c:738
+#: src/manp.c:735
 #, c-format
 msgid "warning: $MANPATH set, ignoring %s"
 msgstr "varování: proměnná $MANPATH nastavena, ignorováno %s"
 
-#: src/manp.c:801
+#: src/manp.c:798
 #, c-format
 msgid "can't parse directory list `%s'"
 msgstr "seznam složek „%s“ nelze zpracovat"
 
-#: src/manp.c:857
+#: src/manp.c:854
 #, c-format
 msgid "can't open the manpath configuration file %s"
 msgstr "nelze otevřít soubor %s s nastavením cest k manuálovým stránkám"
 
-#: src/manp.c:893
+#: src/manp.c:890
 #, c-format
 msgid "warning: mandatory directory %s doesn't exist"
 msgstr "varování: povinná složka %s neexistuje"
 
-#: src/manp.c:1351
+#: src/manp.c:1350
 #, c-format
 msgid "warning: %s does not begin with %s"
 msgstr "varování: cesta %s nezačíná na %s"
 
-#: src/manpath.c:64
+#: src/manpath.c:59
 msgid "show relative catpaths"
 msgstr "zobrazovat relativní cesty ke katalogům"
 
-#: src/manpath.c:65
+#: src/manpath.c:60
 msgid "show the entire global manpath"
 msgstr "zobrazovat celé globální cesty k manuálovým stránkám"
 
-#: src/manpath.c:128
+#: src/manpath.c:126
 #, c-format
 msgid "warning: no global manpaths set in config file %s"
 msgstr ""
 "varování: v souboru %s s nastavením nejsou nastaveny žádné globální cesty k "
 "manuálovým stránkám"
 
-#: src/straycats.c:301
+#: src/straycats.c:300
 #, c-format
 msgid "Checking for stray cats under %s...\n"
 msgstr "Kontrolují se bezprizorní katalogy ve složce %s…\n"
 
-#: src/ult_src.c:74
+#: src/ult_src.c:73
 #, c-format
 msgid "warning: %s is a dangling symlink"
 msgstr "varování: %s je symbolický odkaz ukazující na neexistující soubor"
 
-#: src/ult_src.c:77 src/ult_src.c:272 src/ult_src.c:372
+#: src/ult_src.c:76 src/ult_src.c:271 src/ult_src.c:372
 #, c-format
 msgid "can't resolve %s"
 msgstr "cestu %s nelze zpracovat"
@@ -909,91 +909,91 @@ msgstr "cestu %s nelze zpracovat"
 msgid "%s is self referencing"
 msgstr "stránka %s se odkazuje sama na sebe"
 
-#: src/whatis.c:122
+#: src/whatis.c:117
 msgid "KEYWORD..."
 msgstr "KLÍČOVÉ_SLOVO…"
 
-#: src/whatis.c:124
+#: src/whatis.c:119
 msgid "The --regex option is enabled by default."
 msgstr "Přepínač --regex je standardně zapnutý."
 
-#: src/whatis.c:128
+#: src/whatis.c:123
 msgid "print verbose warning messages"
 msgstr "vypisovat podrobné varovné zprávy"
 
-#: src/whatis.c:129
+#: src/whatis.c:124
 msgid "interpret each keyword as a regex"
 msgstr "každé klíčové slovo považovat za regulární výraz"
 
-#: src/whatis.c:131
+#: src/whatis.c:126
 msgid "search each keyword for exact match"
 msgstr "každé klíčové slovo hledat na přesnou shodu"
 
-#: src/whatis.c:132
+#: src/whatis.c:127
 msgid "the keyword(s) contain wildcards"
 msgstr "klíčové slovo (či slova) obsahují divoké znaky"
 
-#: src/whatis.c:134
+#: src/whatis.c:129
 msgid "require all keywords to match"
 msgstr "požadovat shodu všech klíčových slov"
 
-#: src/whatis.c:135
+#: src/whatis.c:130
 msgid "do not trim output to terminal width"
 msgstr "neořezávat výstup na šířku terminálu"
 
-#: src/whatis.c:137
+#: src/whatis.c:132
 msgid "search only these sections (colon-separated)"
 msgstr "prohledávat jen tyto oddíly (oddělené dvojtečkou)"
 
-#: src/whatis.c:144
+#: src/whatis.c:139
 msgid "define the locale for this search"
 msgstr "definovat národní prostředí pro toto hledání"
 
-#: src/whatis.c:241
+#: src/whatis.c:236
 #, c-format
 msgid "%s what?\n"
 msgstr "Co má příkaz %s provést?\n"
 
-#: src/whatis.c:386 src/whatis.c:404
+#: src/whatis.c:381 src/whatis.c:399
 #, c-format
 msgid "warning: %s contains a pointer loop"
 msgstr "varování: %s obsahuje zacyklený ukazatel"
 
-#: src/whatis.c:398 src/whatis.c:405
+#: src/whatis.c:393 src/whatis.c:400
 msgid "(unknown subject)"
 msgstr "(neznámý předmět)"
 
-#: src/whatis.c:834
+#: src/whatis.c:829
 #, c-format
 msgid "%s: nothing appropriate.\n"
 msgstr "%s: nic neodpovídá.\n"
 
-#: src/zsoelim.l:186
+#: src/zsoelim.l:185
 #, c-format
 msgid "%s:%d: .so requests nested too deeply or are recursive"
 msgstr "%s:%d: požadavky .so se zanořily příliš hluboko nebo jsou rekurzivní"
 
-#: src/zsoelim.l:201
+#: src/zsoelim.l:200
 #, c-format
 msgid "%s:%d: warning: failed .so request"
 msgstr "%s:%d: varování: selhal požadavek .so"
 
-#: src/zsoelim.l:223
+#: src/zsoelim.l:222
 #, c-format
 msgid "%s:%d: warning: newline in .so request, ignoring"
 msgstr "%s:%d: varování: nový řádek v požadavku .so, ignorován"
 
-#: src/zsoelim.l:293
+#: src/zsoelim.l:292
 #, c-format
 msgid "%s:%d: warning: newline in .lf request, ignoring"
 msgstr "%s:%d: varování: nový řádek v požadavku .lf, ignorován"
 
-#: src/zsoelim.l:333
+#: src/zsoelim.l:332
 #, c-format
 msgid "%s:%d: unterminated quote in roff request"
 msgstr "%s:%d: nezakončené uvozovky v požadavku roff"
 
-#: src/zsoelim_main.c:73
+#: src/zsoelim_main.c:68
 msgid "compatibility switch (ignored)"
 msgstr "přepínač pro účely kompatibility (ignorován)"
 
