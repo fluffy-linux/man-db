@@ -196,7 +196,7 @@ decompress *decompress_open (const char *filename, int flags OPEN_FLAGS_UNUSED)
 #ifdef HAVE_LIBZ
 	size_t filename_len;
 #endif /* HAVE_LIBZ */
-	char *ext;
+	const char *ext;
 	struct compression *comp;
 
 	if (stat (filename, &st) < 0 || S_ISDIR (st.st_mode))

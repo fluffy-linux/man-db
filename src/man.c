@@ -1490,7 +1490,7 @@ static pipeline *make_browser (const char *pattern, const char *file)
 	pipecmd *cmd;
 	char *browser = xmalloc (1);
 	bool found_percent_s = false;
-	char *percent;
+	const char *percent;
 	char *esc_file;
 
 	*browser = '\0';
@@ -3956,7 +3956,7 @@ executable_out:
 static void split_page_name (const char *page_name, char **ret_name,
                              char **ret_section)
 {
-	char *dot, *lparen, *rparen;
+	const char *dot, *lparen, *rparen;
 
 	dot = strrchr (page_name, '.');
 	if (dot && is_section (dot + 1)) {
