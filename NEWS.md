@@ -14,6 +14,20 @@ Improvements:
 
  * Recognize Latvian translation of the `NAME` section.
 
+Program translation updates:
+
+ * **New**: Latvian (Rihards Priedītis)
+ * Spanish (Cristian Othón Martínez Vera)
+
+Manual page translation updates:
+
+ * **New**: Latvian (Rihards Priedītis)
+ * **New**: Traditional Chinese (Alang Hsu)
+ * Romanian (Remus-Gabriel Chelu)
+ * Serbian (Мирослав Николић)
+ * Simplified Chinese (Boyuan Yang)
+ * Swedish (Sebastian Rasmussen)
+
 man-db 2.13.1 (2 May 2025)
 ==========================
 
