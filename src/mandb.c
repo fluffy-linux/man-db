@@ -645,7 +645,7 @@ static int process_manpath (const char *manpath, bool global_manpath,
 	tried = XMALLOC (struct tried_catdirs_entry);
 	tried->manpath = xstrdup (manpath);
 	tried->seen = false;
-	gl_map_put (tried_catdirs, xstrdup (catpath), tried);
+	string_map_put (tried_catdirs, catpath, tried);
 
 	if (stat (manpath, &st) < 0 || !S_ISDIR (st.st_mode))
 		goto out;

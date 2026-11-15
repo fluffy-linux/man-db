@@ -143,7 +143,7 @@ struct mandata *filename_info (const char *file, bool warn_if_bogus)
 		return NULL;
 	}
 
-	info->name = xstrdup (basename);
+	info->name = basename; /* steal memory */
 
 	return info;
 }

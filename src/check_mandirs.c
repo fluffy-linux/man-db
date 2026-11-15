@@ -186,7 +186,7 @@ void test_manfile (MYDBM_FILE dbf, const char *file, const char *path)
 
 	/* check that our file actually contains some data */
 	if (buf.st_size == 0) {
-		/* man-db pre 2.3 place holder ? */
+		free (manpage_base);
 		free_mandata_struct (info);
 		return;
 	}
@@ -210,6 +210,7 @@ void test_manfile (MYDBM_FILE dbf, const char *file, const char *path)
 			                        manpage_base, exists->ext);
 			free (abs_filename);
 			free_mandata_struct (exists);
+			free (manpage_base);
 			free_mandata_struct (info);
 			return;
 		}
@@ -228,6 +229,7 @@ void test_manfile (MYDBM_FILE dbf, const char *file, const char *path)
 			       _ ("warning: %s: bad symlink or ROFF `.so' "
 			          "request"),
 			       file);
+		free (manpage_base);
 		free_mandata_struct (info);
 		return;
 	}
@@ -275,7 +277,7 @@ void test_manfile (MYDBM_FILE dbf, const char *file, const char *path)
 		new_whatis = XMALLOC (struct whatis);
 		new_whatis->whatis = lg.whatis ? xstrdup (lg.whatis) : NULL;
 		new_whatis->filters = lg.filters ? xstrdup (lg.filters) : NULL;
-		gl_map_put (whatis_map, xstrdup (ult->path), new_whatis);
+		string_map_put (whatis_map, ult->path, new_whatis);
 	}
 
 	debug ("\"%s\"\n", lg.whatis);
@@ -301,6 +303,7 @@ void test_manfile (MYDBM_FILE dbf, const char *file, const char *path)
 			       ult->path, manpage_base, info->ext);
 	}
 
+	free (manpage_base);
 	free_mandata_struct (info);
 	free (lg.whatis);
 }

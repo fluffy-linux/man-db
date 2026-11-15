@@ -351,6 +351,7 @@ const struct ult_value *ult_src (const char *name, const char *path,
 	key = ult_key_new (name, flags);
 	if (gl_map_search (ult_cache, key, (const void **) &existing)) {
 		ult_key_free (key);
+		free (base);
 		return existing;
 	}
 	value = ult_value_new ();
@@ -435,7 +436,8 @@ const struct ult_value *ult_src (const char *name, const char *path,
 	/* We have the ultimate source */
 	value->path = xstrdup (base);
 	gl_list_add_last (value->trace, xstrdup (base));
-	gl_map_put (ult_cache, key, value);
+	if (!gl_map_put (ult_cache, key, value))
+		ult_key_free (key); /* key already in map */
 	free (base);
 	return value;
 
@@ -444,7 +446,8 @@ err:
 	 * negative caching is fine.
 	 */
 	ult_value_free (value);
-	gl_map_put (ult_cache, key, NULL);
+	if (!gl_map_put (ult_cache, key, NULL))
+		ult_key_free (key); /* key already in map */
 	free (base);
 	return NULL;
 }

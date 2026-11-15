@@ -47,6 +47,8 @@ gl_map_t new_string_map (gl_map_implementation_t implementation,
                          gl_mapvalue_dispose_fn vdispose_fn);
 gl_set_t new_string_set (gl_set_implementation_t implementation);
 
+void string_map_put (gl_map_t map, const char *key, const void *value);
+
 /* Iterator macros. */
 
 #define GL_LIST_FOREACH(list, item)                                           \

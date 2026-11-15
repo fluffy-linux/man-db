@@ -902,9 +902,11 @@ int main (int argc, char *argv[])
 	}
 
 	/* sort out the internal manpath */
-	if (manp == NULL)
-		manp = locale_manpath (get_manpath (alt_systems));
-	else
+	if (manp == NULL) {
+		char *raw_manp = get_manpath (alt_systems);
+		manp = locale_manpath (raw_manp);
+		free (raw_manp);
+	} else
 		free (get_manpath (NULL));
 
 	manpathlist = create_pathlist (manp);

@@ -75,3 +75,10 @@ gl_set_t new_string_set (gl_set_implementation_t implementation)
 	return gl_set_create_empty (implementation, string_equals, string_hash,
 	                            plain_free);
 }
+
+void string_map_put (gl_map_t map, const char *key, const void *value)
+{
+	char *key_dup = xstrdup (key);
+	if (!gl_map_put (map, key_dup, value))
+		free (key_dup); /* key already in map */
+}

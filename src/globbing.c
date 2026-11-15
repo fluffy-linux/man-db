@@ -189,7 +189,7 @@ static struct dirent_names *update_directory_cache (const char *path)
 	qsort (cache->names, cache->names_len, sizeof *cache->names,
 	       &cache_compare);
 
-	gl_map_put (dirent_map, xstrdup (path), cache);
+	string_map_put (dirent_map, path, cache);
 	closedir (dir);
 
 	return cache;

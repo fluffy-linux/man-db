@@ -139,6 +139,7 @@ static struct argp argp = {options, parse_opt, args_doc};
 int main (int argc, char *argv[])
 {
 	decompress *decomp;
+	int status = OK;
 
 	set_program_name (argv[0]);
 	argp_program_version = "manconv " PACKAGE_VERSION;
@@ -192,14 +193,15 @@ int main (int argc, char *argv[])
 		/* manconv already wrote an error message to stderr.  Just
 		 * exit non-zero.
 		 */
-		exit (FATAL);
+		status = FATAL;
 
 	free (to_code);
 	gl_list_free (from_code);
 
 	decompress_wait (decomp);
+	decompress_free (decomp);
 
 	sandbox_free (sandbox);
 
-	return 0;
+	return status;
 }

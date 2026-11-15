@@ -100,8 +100,8 @@ void store_descriptions (MYDBM_FILE dbf, gl_list_t descs, struct mandata *info,
 	        (gl_listelement_dispose_fn) free_mandata_struct, true);
 
 	GL_LIST_FOREACH (trace, trace_name)
-		gl_map_put (trace_infos, xstrdup (trace_name),
-		            filename_info (trace_name, quiet < 2));
+		string_map_put (trace_infos, trace_name,
+		                filename_info (trace_name, quiet < 2));
 
 	GL_LIST_FOREACH (descs, desc) {
 		/* Either it's the real thing or merely a reference. Get the

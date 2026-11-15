@@ -86,7 +86,9 @@ static size_t datum_hash (const void *value)
 
 static void datum_free (const void *value)
 {
-	MYDBM_FREE_DPTR (*(datum *) value);
+	datum *d = (datum *) value;
+	MYDBM_FREE_DPTR (*d);
+	free (d);
 }
 
 static datum empty_datum = {NULL, 0};
@@ -116,6 +118,7 @@ datum man_xdbm_firstkey (MYDBM_FILE dbf,
 		*next = unsorted_nextkey (dbf, *key);
 		key = next;
 	}
+	datum_free (key);
 
 	if (!parent_keys) {
 		parent_keys = new_string_map (
@@ -124,7 +127,7 @@ datum man_xdbm_firstkey (MYDBM_FILE dbf,
 	}
 
 	/* Remember this structure for use by nextkey. */
-	gl_map_put (parent_keys, xstrdup (dbf->name), keys);
+	string_map_put (parent_keys, dbf->name, keys);
 
 	if (gl_list_size (keys))
 		return copy_datum (*(datum *) gl_list_get_at (keys, 0));

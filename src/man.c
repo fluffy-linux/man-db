@@ -984,7 +984,7 @@ static char *get_preprocessors_from_file (decompress *decomp, int prefixes)
 {
 	const size_t block = 4096;
 	int i;
-	char *line = NULL;
+	char *line = NULL, *pp_string = NULL;
 	size_t previous_len = 0;
 
 	if (!decomp)
@@ -1040,11 +1040,13 @@ static char *get_preprocessors_from_file (decompress *decomp, int prefixes)
 
 		newline = strchr (cookie, '\n');
 		if (newline)
-			return xstrndup (cookie, newline - cookie);
+			pp_string = xstrndup (cookie, newline - cookie);
 		else
-			return xstrdup (cookie);
+			pp_string = xstrdup (cookie);
 	}
-	return NULL;
+
+	free (line);
+	return pp_string;
 }
 
 /* Determine pre-processors, set save_cat and return string */
@@ -2998,8 +3000,10 @@ static int compare_candidates_qsort (const void *l, const void *r)
 
 static void free_candidate (struct candidate *candidate)
 {
-	if (candidate)
+	if (candidate) {
 		free (candidate->ult);
+		free_mandata_struct (candidate->source);
+	}
 	free (candidate);
 }
 
@@ -3540,13 +3544,13 @@ static int try_db (const char *manpath, const char *sec, const char *name,
 			else
 				matches = dblookup_all (dbf, name, section,
 				                        match_case);
-			gl_map_put (db_map, xstrdup (manpath), matches);
+			string_map_put (db_map, manpath, matches);
 #ifdef MAN_DB_CREATES
 		} else if (!global_manpath) {
 			/* create one */
 			debug ("Failed to open %s O_RDONLY\n", database);
 			if (run_mandb (true, manpath, NULL)) {
-				gl_map_put (db_map, xstrdup (manpath), NULL);
+				string_map_put (db_map, manpath, NULL);
 				found = TRY_DATABASE_OPEN_FAILED;
 				goto out;
 			}
@@ -3555,7 +3559,7 @@ static int try_db (const char *manpath, const char *sec, const char *name,
 #endif /* MAN_DB_CREATES */
 		} else {
 			debug ("Failed to open %s O_RDONLY\n", database);
-			gl_map_put (db_map, xstrdup (manpath), NULL);
+			string_map_put (db_map, manpath, NULL);
 			found = TRY_DATABASE_OPEN_FAILED;
 			goto out;
 		}

@@ -983,11 +983,13 @@ char *get_manpath_from_path (const char *path, bool mandatory)
 	GL_LIST_FOREACH (tmplist, item)
 		len += strlen (item) + 1;
 
-	if (!len)
+	if (!len) {
 		/* No path elements in configuration file or with
 		 * appropriate subdirectories.
 		 */
+		gl_list_free (tmplist);
 		return xstrdup ("");
+	}
 
 	manpathlist = xmalloc (len);
 	*manpathlist = '\0';
