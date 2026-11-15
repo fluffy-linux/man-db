@@ -10,6 +10,10 @@ Fixes:
    `ASAN_OPTIONS=detect_leaks=0`.
  * Fix most of the memory leaks detected by LeakSanitizer.
 
+Improvements:
+
+ * Recognize Latvian translation of the `NAME` section.
+
 man-db 2.13.1 (2 May 2025)
 ==========================
 
