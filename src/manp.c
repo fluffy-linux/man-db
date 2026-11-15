@@ -196,15 +196,13 @@ static void add_sections (char *sections, bool user)
 gl_list_t get_sections (void)
 {
 	const struct config_item *item;
-	int length_user = 0, length = 0;
+	int length_user = 0;
 	gl_list_t sections;
 	enum config_flag flag;
 
 	GL_LIST_FOREACH (config, item) {
 		if (item->flag == SECTION_USER)
 			length_user++;
-		else if (item->flag == SECTION)
-			length++;
 	}
 	sections = new_string_list (GL_ARRAY_LIST, true);
 	if (length_user)
