@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: man-db 2.8.0-pre2\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2026-11-15 22:53+0100\n"
+"POT-Creation-Date: 2026-11-16 22:53+0100\n"
 "PO-Revision-Date: 2018-07-11 17:43+0100\n"
 "Last-Translator: enolp <enolp@softastur.org>\n"
 "Language-Team: Asturian <ubuntu-l10n-ast@lists.ubuntu.com>\n"
@@ -19,7 +19,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: Lokalize 2.0\n"
 
-#: lib/filenames.c:49 src/straycats.c:128 src/straycats.c:148
+#: lib/filenames.c:50 src/straycats.c:128 src/straycats.c:148
 #, c-format
 msgid "warning: %s: ignoring bogus filename"
 msgstr "alvertencia: %s: inorando'l nome falsu de ficheru"
@@ -609,22 +609,22 @@ msgstr ""
 msgid "Can't convert %s to cat name"
 msgstr "Nun pue convertise %s a un nome de cat"
 
-#: src/man.c:3337
+#: src/man.c:3334
 #, c-format
 msgid "%s: relying on whatis refs is deprecated\n"
 msgstr "%s: basase en referencies whatis ta anticuao\n"
 
-#: src/man.c:3480 src/man.c:4343
+#: src/man.c:3477 src/man.c:4340
 #, c-format
 msgid "mandb command failed with exit status %d"
 msgstr "falló'l comandu mandb col estáu de salida %d"
 
-#: src/man.c:3679
+#: src/man.c:3676
 #, c-format
 msgid "internal error: candidate type %d out of range"
 msgstr "fallu internu: la triba de candidatu %d ta fuera de rangu"
 
-#: src/man.c:4286
+#: src/man.c:4283
 msgid " Manual page "
 msgstr "Páxina de manual"
 

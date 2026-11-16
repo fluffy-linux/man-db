@@ -10,7 +10,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: man-db 2.12.0-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2026-11-15 22:53+0100\n"
+"POT-Creation-Date: 2026-11-16 22:53+0100\n"
 "PO-Revision-Date: 2024-01-17 08:47+0100\n"
 "Last-Translator: Sebastian Rasmussen <sebras@gmail.com>\n"
 "Language-Team: Swedish <tp-sv@listor.tp-sv.se>\n"
@@ -22,7 +22,7 @@ msgstr ""
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "X-Generator: Poedit 3.4.2\n"
 
-#: lib/filenames.c:49 src/straycats.c:128 src/straycats.c:148
+#: lib/filenames.c:50 src/straycats.c:128 src/straycats.c:148
 #, c-format
 msgid "warning: %s: ignoring bogus filename"
 msgstr "varning: %s: ignorerar felaktigt filnamn"
@@ -612,22 +612,22 @@ msgstr ""
 msgid "Can't convert %s to cat name"
 msgstr "Kan inte konvertera %s till cat-namn"
 
-#: src/man.c:3337
+#: src/man.c:3334
 #, c-format
 msgid "%s: relying on whatis refs is deprecated\n"
 msgstr "%s: förlitande på whatis-referenser är föråldrat\n"
 
-#: src/man.c:3480 src/man.c:4343
+#: src/man.c:3477 src/man.c:4340
 #, c-format
 msgid "mandb command failed with exit status %d"
 msgstr "mandb-kommandot misslyckades med slutstatus %d"
 
-#: src/man.c:3679
+#: src/man.c:3676
 #, c-format
 msgid "internal error: candidate type %d out of range"
 msgstr "internt fel: kandidattypen %d utanför intervallet"
 
-#: src/man.c:4286
+#: src/man.c:4283
 msgid " Manual page "
 msgstr " Manualsida "
 

@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: man-db-2.11.0-pre1\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
-"POT-Creation-Date: 2026-11-15 22:53+0100\n"
+"POT-Creation-Date: 2026-11-16 22:53+0100\n"
 "PO-Revision-Date: 2022-10-05 12:00+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <gnome-turk@gnome.org>\n"
@@ -21,7 +21,7 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 "X-Generator: Lokalize 2.0\n"
 
-#: lib/filenames.c:49 src/straycats.c:128 src/straycats.c:148
+#: lib/filenames.c:50 src/straycats.c:128 src/straycats.c:148
 #, c-format
 msgid "warning: %s: ignoring bogus filename"
 msgstr "uyarı: %s: sahte dosya adı yok sayılıyor"
@@ -609,22 +609,22 @@ msgstr ""
 msgid "Can't convert %s to cat name"
 msgstr "%s cat adına dönüştürülemiyor"
 
-#: src/man.c:3337
+#: src/man.c:3334
 #, c-format
 msgid "%s: relying on whatis refs is deprecated\n"
 msgstr "%s: whatis refs'e dayanmak artık kullanılmıyor\n"
 
-#: src/man.c:3480 src/man.c:4343
+#: src/man.c:3477 src/man.c:4340
 #, c-format
 msgid "mandb command failed with exit status %d"
 msgstr "mandb komutu %d çıktı durumu ile başarısız oldu"
 
-#: src/man.c:3679
+#: src/man.c:3676
 #, c-format
 msgid "internal error: candidate type %d out of range"
 msgstr "iç hata: aday türü %d aralık dışında"
 
-#: src/man.c:4286
+#: src/man.c:4283
 msgid " Manual page "
 msgstr " Kılavuz sayfası "
 
