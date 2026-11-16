@@ -24,6 +24,7 @@
 #  include "config.h"
 #endif /* HAVE_CONFIG_H */
 
+#include <assert.h>
 #include <stdbool.h>
 #include <stdlib.h>
 #include <string.h>
@@ -146,6 +147,25 @@ struct mandata *filename_info (const char *file, bool warn_if_bogus)
 	info->name = basename; /* steal memory */
 
 	return info;
+}
+
+/* Make a copy of a mandata structure. */
+struct mandata *copy_mandata_struct (const struct mandata *pinfo)
+{
+	struct mandata *new;
+	assert (pinfo != NULL);
+
+	new = XZALLOC (struct mandata);
+	new->name = pinfo->name ? xstrdup (pinfo->name) : NULL;
+	new->ext = pinfo->ext ? xstrdup (pinfo->ext) : NULL;
+	new->sec = pinfo->sec ? xstrdup (pinfo->sec) : NULL;
+	new->id = pinfo->id;
+	new->pointer = pinfo->pointer ? xstrdup (pinfo->pointer) : NULL;
+	new->comp = pinfo->comp ? xstrdup (pinfo->comp) : NULL;
+	new->filter = pinfo->filter ? xstrdup (pinfo->filter) : NULL;
+	new->whatis = pinfo->whatis ? xstrdup (pinfo->whatis) : NULL;
+	new->mtime = pinfo->mtime;
+	return new;
 }
 
 /* Free a mandata structure and its elements. */

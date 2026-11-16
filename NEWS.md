@@ -1,3 +1,11 @@
+man-db 2.13.3
+=============
+
+Fixes:
+
+ * Fix crash in some cases when pages are located via the database.
+   Regression introduced in 2.13.2.
+
 man-db 2.13.2 (15 November 2026)
 ================================
 

@@ -3051,7 +3051,7 @@ static int add_candidate (struct candidate **head, char from_db, char cat,
 	candp->cat = cat;
 	candp->path = path;
 	candp->ult = ult ? xstrdup (ult) : NULL;
-	candp->source = source;
+	candp->source = copy_mandata_struct (source);
 	candp->add_index = add_index++;
 	candp->next = NULL;
 
@@ -3234,10 +3234,7 @@ static int try_section (const char *path, const char *sec, const char *name,
 		f = add_candidate (cand_head, CANDIDATE_FILESYSTEM, cat, name,
 		                   path, ult->path, info);
 		found += f;
-		/* Free info if it wasn't added to the candidates. */
-		if (f == 0)
-			free_mandata_struct (info);
-		/* Don't free info here. */
+		free_mandata_struct (info);
 	}
 
 	gl_list_free (names);
