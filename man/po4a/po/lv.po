@@ -5,18 +5,18 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
+"Project-Id-Version: man-db-manpages 2.13.2\n"
 "POT-Creation-Date: 2026-11-15 23:07+0100\n"
-"PO-Revision-Date: 2026-11-10 21:33+0200\n"
+"PO-Revision-Date: 2026-11-18 10:41+0200\n"
 "Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <translation-team-lv@googlegroups.com>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=3; plural=(n%10==0 || (n%100>=11 && n%100<=19) ? 0 : "
 "n%10==1 && n%100!=11 ? 1 : 2);\n"
+"X-Bugs: Report translation errors to the Language-Team address.\n"
 "X-Generator: Poedit 3.10\n"
 
 #. type: TH
@@ -2151,12 +2151,6 @@ msgstr "B<-T>[I<ierīce\\/>], B<--troff-device>[=I<ierīce\\/>]"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1002
-#, fuzzy
-#| msgid ""
-#| "This option is used to change B<groff> (or possibly B<troff's>)  output "
-#| "to be suitable for a device other than the default.  It implies B<-t>.  "
-#| "Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
-#| "B<utf8>, B<X75> and B<X100>."
 msgid ""
 "This option is used to change B<groff> (or possibly B<troff's>)  output to "
 "be suitable for a device other than the default.  It implies B<-t>, unless "
@@ -2165,8 +2159,9 @@ msgid ""
 "B<utf8>, B<X75> and B<X100>."
 msgstr ""
 "Šo opciju izmanto, lai mainītu B<groff> (vai, iespējams, B<troff>) izvadi, "
-"lai tā būtu piemērota ierīcei, kas nav noklusējuma ierīce.  Tā ietver B<-"
-"t>.  Piemēri (groff 1.23.0 versijā) ir B<dvi>, B<latin1>, B<pdf>, B<ps>, "
+"lai tā būtu piemērota ierīcei, kas nav noklusējuma ierīce.  Tā ietver B<-t>, "
+"ja vien ierīce nav B<nroff> ierīce, piemēram, B<ascii>, B<latin1> vai "
+"B<utf8.> Piemēri (groff 1.23.0 versijā) ir B<dvi>, B<latin1>, B<pdf>, B<ps>, "
 "B<utf8>, B<X75> un B<X100>."
 
 #. type: TP

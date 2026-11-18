@@ -5,6 +5,7 @@ Manual page translation updates:
 
  * German (Mario Blättermann)
  * Korean (Seong-ho Cho)
+ * Latvian (Rihards Priedītis)
  * Portuguese (Pedro Albuquerque)
  * Romanian (Remus-Gabriel Chelu)
  * Ukrainian (Yuri Chornoivan)
