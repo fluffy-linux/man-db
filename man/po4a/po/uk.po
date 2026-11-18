@@ -2,12 +2,12 @@
 # This file is distributed under the same license as the man-db package.
 #
 # Volodymyr Lisivka <vlisivka@gmail.com>, 2025.
-# Yuri Chornoivan <yurchor@ukr.net>, 2025.
+# Yuri Chornoivan <yurchor@ukr.net>, 2025, 2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages-2.13.1-pre1\n"
+"Project-Id-Version: man-db-manpages-2.13.2\n"
 "POT-Creation-Date: 2026-11-15 23:07+0100\n"
-"PO-Revision-Date: 2025-04-22 20:25+0300\n"
+"PO-Revision-Date: 2026-11-17 16:01+0200\n"
 "Last-Translator: Yuri Chornoivan <yurchor@ukr.net>\n"
 "Language-Team: Ukrainian <trans-uk@lists.fedoraproject.org>\n"
 "Language: uk\n"
@@ -17,7 +17,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Lokalize 23.04.3\n"
+"X-Generator: Lokalize 25.12.1\n"
 
 #. type: TH
 #: ../../man/man1/apropos.man1:12 ../../man/man1/lexgrog.man1:44
@@ -2175,12 +2175,6 @@ msgstr "B<-T>[I<пристрій\\/>], B<--troff-device>[=I<пристрій\\/>
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1002
-#, fuzzy
-#| msgid ""
-#| "This option is used to change B<groff> (or possibly B<troff's>)  output "
-#| "to be suitable for a device other than the default.  It implies B<-t>.  "
-#| "Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
-#| "B<utf8>, B<X75> and B<X100>."
 msgid ""
 "This option is used to change B<groff> (or possibly B<troff's>)  output to "
 "be suitable for a device other than the default.  It implies B<-t>, unless "
@@ -2190,8 +2184,10 @@ msgid ""
 msgstr ""
 "Ця опція використовується для зміни виводу B<groff> (або, можливо, B<troff>) "
 "так, щоб він був підходив для пристрою, відмінного від пристрою за "
-"замовчуванням. Вона передбачає B<-t>. Приклади включають B<dvi>, B<latin1>, "
-"B<pdf>, B<ps>, B<utf8>, B<X75> та B<X100>."
+"замовчуванням. Вона передбачає B<-t>, якщо пристрій є не є пристроєм "
+"B<nroff>, зокрема B<ascii>, B<latin1> або B<utf8.>. Приклади (на час groff "
+"1.23.0) включають B<dvi>, B<latin1>, B<pdf>, B<ps>, B<utf8>, B<X75> та "
+"B<X100>."
 
 #. type: TP
 #: ../../man/man1/man.man1:1002
