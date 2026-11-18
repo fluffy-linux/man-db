@@ -1,11 +1,11 @@
 # Romanian translation for man-db-manpages.
 # Mesajele în limba română pentru pachetul man-db-manpages.
 # Copyright © 2003 Colin Watson (msgids)
-# Copyright © 2022, 2023, 2024, 2025 Free Software Foundation, Inc
+# Copyright © 2022, 2023, 2024, 2025, 2026 Free Software Foundation, Inc
 # This file is distributed under the same license as the man-db package.
 #
 # Florentina Mușat <florentina.musat.28@gmail.com>, 2020.
-# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022 - 2025.
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022 - 2026.
 #
 # Cronologia traducerii fișierului „man-db-manpages”:
 # Traducerea inițială, făcută de FM, pentru versiunea man-db-manpages 2.9.0-pre1, iul-2020.
@@ -21,14 +21,15 @@
 # Actualizare a traducerii pentru versiunea 2.12.1-pre1, făcută de R-GC, mar-2024.
 # Actualizare a traducerii pentru versiunea 2.13.1-pre1, făcută de R-GC, apr-2025.
 # Mici corecții/modificări pentru versiunea 2.13.1-pre1, făcută de R-GC, dec-2025.
+# Mici corecții/modificări pentru versiunea 2.13.2, făcută de R-GC, noi-2026.
 # Actualizare a traducerii pentru versiunea Y, făcută de X, Z(luna-anul).
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages-2.13.1-pre1\n"
+"Project-Id-Version: man-db-manpages-2.13.2\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
 "POT-Creation-Date: 2026-11-15 23:07+0100\n"
-"PO-Revision-Date: 2025-12-21 10:36+0100\n"
+"PO-Revision-Date: 2026-11-18 11:03+0100\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
 "Language: ro\n"
@@ -38,7 +39,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.8\n"
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 # R-GC, scrie:
@@ -2366,12 +2367,6 @@ msgstr "B<-T>[I<dispozitiv\\/>], B<--troff-device>[=I<dispozitiv\\/>]"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1002
-#, fuzzy
-#| msgid ""
-#| "This option is used to change B<groff> (or possibly B<troff's>)  output "
-#| "to be suitable for a device other than the default.  It implies B<-t>.  "
-#| "Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
-#| "B<utf8>, B<X75> and B<X100>."
 msgid ""
 "This option is used to change B<groff> (or possibly B<troff's>)  output to "
 "be suitable for a device other than the default.  It implies B<-t>, unless "
@@ -2381,9 +2376,10 @@ msgid ""
 msgstr ""
 "Această opțiune este utilizată pentru a modifica ieșirea lui B<groff> (sau "
 "eventual a lui B<troff>)  ca să fie mai potrivită pentru un dispozitiv, "
-"altul decât cel implicit. Acest lucru implică B<-t>. Exemplele (începând cu "
-"groff 1.23.0) includ B<dvi>, B<latin1>, B<pdf>, B<ps>, B<utf8>, B<X75> și "
-"B<X100>."
+"altul decât cel implicit. Aceasta implică B<-t>, cu excepția cazului în care "
+"dispozitivul este un dispozitiv B<nroff>, cum ar fi B<ascii>, B<latin1> sau "
+"B<utf8>. Exemplele (începând cu groff 1.23.0) includ B<dvi>, B<latin1>, "
+"B<pdf>, B<ps>, B<utf8>, B<X75> și B<X100>."
 
 #. type: TP
 #: ../../man/man1/man.man1:1002
@@ -2736,8 +2732,8 @@ msgid ""
 "Dec 23 1992: Rik Faith (faith@cs.unc.edu) applied bug fixes supplied by "
 "Willem Kasdorp (wkasdo@nikhefk.nikef.nl)."
 msgstr ""
-"Dec 23 1992: Rik Faith (faith@cs.unc.edu) a aplicat corectarea defecțiunilor "
-"furnizată de Willem Kasdorp (wkasdo@nikhefk.nikef.nl)."
+"23 decembrie 1992: Rik Faith (faith@cs.unc.edu) a aplicat corectarea "
+"defecțiunilor furnizată de Willem Kasdorp (wkasdo@nikhefk.nikef.nl)."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1310
@@ -2746,9 +2742,8 @@ msgid ""
 "(G.Wilford@ee.surrey.ac.uk)  has been developing and maintaining this "
 "package with the help of a few dedicated people."
 msgstr ""
-"30th April 1994 \\(en 23rd February 2000: Wilf.\\& "
-"(G.Wilford@ee.surrey.ac.uk) a dezvoltat și întreținut acest pachet cu "
-"ajutorul câtorva oameni dedicați."
+"30 aprilie 1994 \\(en 23 February 2000: Wilf.\\& (G.Wilford@ee.surrey.ac.uk) "
+"a dezvoltat și întreținut acest pachet cu ajutorul câtorva oameni dedicați."
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1314
@@ -2757,7 +2752,7 @@ msgid ""
 "E<lt>fpolacco@debian.orgE<gt> maintained and enhanced this package for the "
 "Debian project, with the help of all the community."
 msgstr ""
-"30th October 1996 \\(en 30th March 2001: Fabrizio Polacco "
+"30 octombrie 1996 \\(en 30 martie 2001: Fabrizio Polacco "
 "E<lt>fpolacco@debian.orgE<gt> a menținut și îmbunătățit acest pachet pentru "
 "proiectul Debian, cu ajutorul întregii comunități."
 
@@ -2767,7 +2762,7 @@ msgid ""
 "31st March 2001 \\(en present day: Colin Watson "
 "E<lt>cjwatson@debian.orgE<gt> is now developing and maintaining man-db."
 msgstr ""
-"31st March 2001 \\(en până în ziua de azi: Colin Watson "
+"31 martie 2001 \\(en până în ziua de azi: Colin Watson "
 "E<lt>cjwatson@debian.orgE<gt> dezvoltă și întreține acum man-db."
 
 # ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~

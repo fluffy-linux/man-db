@@ -4,6 +4,7 @@ man-db 2.13.4
 Manual page translation updates:
 
  * Portuguese (Pedro Albuquerque)
+ * Romanian (Remus-Gabriel Chelu)
 
 man-db 2.13.3 (16 November 2026)
 ================================
