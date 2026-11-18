@@ -3,6 +3,7 @@ man-db 2.13.4
 
 Manual page translation updates:
 
+ * Korean (Seong-ho Cho)
  * Portuguese (Pedro Albuquerque)
  * Romanian (Remus-Gabriel Chelu)
  * Ukrainian (Yuri Chornoivan)

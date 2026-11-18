@@ -5,9 +5,9 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
+"Project-Id-Version: man-db-manpages 2.13.2\n"
 "POT-Creation-Date: 2026-11-15 23:07+0100\n"
-"PO-Revision-Date: 2025-04-23 14:51+0900\n"
+"PO-Revision-Date: 2026-11-18 01:00+0900\n"
 "Last-Translator: Seong-ho Cho <darkcircle.0426@gmail.com>\n"
 "Language-Team: Korean <translation-team-ko@googlegroups.com>\n"
 "Language: ko\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.6\n"
+"X-Generator: Poedit 3.7\n"
 
 #. type: TH
 #: ../../man/man1/apropos.man1:12 ../../man/man1/lexgrog.man1:44
@@ -2092,12 +2092,6 @@ msgstr "B<-T>[I<장치\\/>], B<--troff-device>[=I<장치\\/>]"
 
 #. type: Plain text
 #: ../../man/man1/man.man1:1002
-#, fuzzy
-#| msgid ""
-#| "This option is used to change B<groff> (or possibly B<troff's>)  output "
-#| "to be suitable for a device other than the default.  It implies B<-t>.  "
-#| "Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
-#| "B<utf8>, B<X75> and B<X100>."
 msgid ""
 "This option is used to change B<groff> (or possibly B<troff's>)  output to "
 "be suitable for a device other than the default.  It implies B<-t>, unless "
@@ -2105,10 +2099,11 @@ msgid ""
 "Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
 "B<utf8>, B<X75> and B<X100>."
 msgstr ""
-"이 옵션은 기본 장치가 아닌 지정 장치에 맞춰 B<groff>(또는 B<troff>) 출력을 적"
-"절한 출력으로 바꿉니다.  B<-t> 옵션의 동작을 암묵적으로 실행합니다.   "
-"B<dvi>, B<latin1>, B<pdf>, B<ps>, B<utf8>, B<X75>, B<X100>을 (groff 1.23.0에"
-"서 제공하는) 예로 들 수 있습니다."
+"이 옵션은 기본 장치가 아닌 지정 장치에 맞춰 B<groff>(또는 가능하다면 "
+"B<troff>) 출력을 적절한 출력으로 바꿉니다.  장치가 B<ascii>, B<latin1>, "
+"B<utf8> 와 같은 B<nroff> 이 아니면 B<-t> 옵션을 지정하지 않아도 해당 동작을 "
+"실행합니다.   B<dvi>, B<latin1>, B<pdf>, B<ps>, B<utf8>, B<X75>, B<X100>을 "
+"(groff 1.23.0에서 제공하는) 예로 들 수 있습니다."
 
 #. type: TP
 #: ../../man/man1/man.man1:1002
