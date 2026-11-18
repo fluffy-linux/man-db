@@ -1,11 +1,11 @@
 # Romanian translation for man-db.
 # Mesajele în limba română pentru pachetul man-db.
-# Copyright © 2003, 2020, 2022, 2023, 2025 Colin Watson (msgids)
+# Copyright © 2003, 2020, 2022, 2023, 2025, 2026 Colin Watson (msgids)
 # This file is distributed under the same license as the man-db package.
 #
 # Eugen Hoanca <eugenh@urban-grafx.ro>, 2003.
 # Florentina Mușat <florentina.musat.28@gmail.com>, 2020.
-# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022 - 2023, 2025.
+# Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>, 2022 - 2023, 2025, 2026.
 #
 # Cronologia traducerii fișierului „man-db”:
 # Traducerea inițială, făcută de EH, pentru versiunea man-db 2.4.2-pre1, oct-2003.
@@ -14,14 +14,15 @@
 # Actualizare a traducerii pentru versiunea 2.11.0-pre1, făcută de R-GC, oct-2022.
 # Actualizare a traducerii pentru versiunea 2.12.0-pre1, făcută de R-GC, aug-2023.
 # Actualizare a traducerii pentru versiunea 2.13.1-pre1, făcută de R-GC, apr-2025.
+# Mici corecții/modificări pentru versiunea 2.13.2, făcută de R-GC, noi-2026.
 # Actualizare a traducerii pentru versiunea Y, făcută de X, Z(luna-anul).
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db 2.13.1-pre1\n"
+"Project-Id-Version: man-db 2.13.2\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
 "POT-Creation-Date: 2026-11-16 22:53+0100\n"
-"PO-Revision-Date: 2025-04-22 17:43+0200\n"
+"PO-Revision-Date: 2026-11-18 10:05+0100\n"
 "Last-Translator: Remus-Gabriel Chelu <remusgabriel.chelu@disroot.org>\n"
 "Language-Team: Romanian <translation-team-ro@lists.sourceforge.net>\n"
 "Language: ro\n"
@@ -31,7 +32,7 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : (n==0 || (n%100 > 0 && n%100 < "
 "20)) ? 1 : 2);\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
-"X-Generator: Poedit 3.5\n"
+"X-Generator: Poedit 3.8\n"
 
 #: lib/filenames.c:50 src/straycats.c:128 src/straycats.c:148
 #, c-format
@@ -604,7 +605,7 @@ msgstr "Ce pagină de manual doriți?\n"
 
 #: src/man.c:634
 msgid "For example, try 'man man'.\n"
-msgstr "De exemplu, încercați«man man».\n"
+msgstr "De exemplu, încercați «man man».\n"
 
 #: src/man.c:764
 #, c-format
@@ -754,7 +755,7 @@ msgstr "nu se poate scrie la ieșirea standard"
 
 #: src/manconv.c:466
 msgid "iconv: incomplete character at end of buffer"
-msgstr "iconv: caracter incomplet la sfârșitul preîncărcării"
+msgstr "iconv: caracter incomplet la sfârșitul buffer-ului"
 
 #: src/manconv_main.c:89
 msgid "[-f CODE[:...]] -t CODE [FILENAME]"
@@ -868,9 +869,9 @@ msgstr[2] "%d de cat-uri rătăcite au fost adăugate.\n"
 #, c-format
 msgid "%d old database entry was purged.\n"
 msgid_plural "%d old database entries were purged.\n"
-msgstr[0] "o intrare de bază de date veche a fost înlăturată.\n"
-msgstr[1] "%d intrări de bază de date vechi au fost înlăturate.\n"
-msgstr[2] "%d de intrări de bază de date vechi au fost curățate.\n"
+msgstr[0] "o intrare veche din baza de date a fost înlăturată.\n"
+msgstr[1] "%d intrări vechi din baza de date au fost înlăturate.\n"
+msgstr[2] "%d de intrări vechi din baza de date au fost înlăturate.\n"
 
 #: src/mandb.c:1020
 #, c-format
@@ -967,7 +968,7 @@ msgstr "Se verifică cat-urile rătăcite sub %s...\n"
 #: src/ult_src.c:73
 #, c-format
 msgid "warning: %s is a dangling symlink"
-msgstr "avertisment: %s este o legătură simbolică ruptă(dangling)"
+msgstr "avertisment: %s este o legătură simbolică ruptă"
 
 #: src/ult_src.c:76 src/ult_src.c:271 src/ult_src.c:372
 #, c-format
@@ -1005,19 +1006,19 @@ msgstr "cuvântul(ele) cheie conține metacaractere(caractere joker)"
 
 #: src/whatis.c:129
 msgid "require all keywords to match"
-msgstr "solicită ca toate cuvintele cheie să se potrivească"
+msgstr "necesită ca toate cuvintele cheie să se potrivească"
 
 #: src/whatis.c:130
 msgid "do not trim output to terminal width"
-msgstr "nu potrivește afișarea textului la lățimea terminalului"
+msgstr "nu ajustează afișarea textului la lățimea terminalului"
 
 #: src/whatis.c:132
 msgid "search only these sections (colon-separated)"
-msgstr "caută numai aceste secțiuni (separate prin două puncte)"
+msgstr "caută numai aceste secțiuni (separate prin două puncte: „:”)"
 
 #: src/whatis.c:139
 msgid "define the locale for this search"
-msgstr "definește localizarea pentru această căutare"
+msgstr "definește limba pentru această căutare"
 
 #: src/whatis.c:236
 #, c-format
@@ -1046,7 +1047,7 @@ msgstr "%s:%d: cererile .so sunt la niveluri prea profunde sau sunt recursive"
 #: src/zsoelim.l:200
 #, c-format
 msgid "%s:%d: warning: failed .so request"
-msgstr "%s:%d: avertisment: a eșuat cererea .so"
+msgstr "%s:%d: avertisment: cererea .so a eșuat"
 
 #: src/zsoelim.l:222
 #, c-format
@@ -1065,7 +1066,7 @@ msgstr "%s:%d: citat neterminat în cererea «roff»"
 
 #: src/zsoelim_main.c:68
 msgid "compatibility switch (ignored)"
-msgstr "comutator de compatibilitate (ignorat)"
+msgstr "opțiune de compatibilitate (ignorată)"
 
 #~ msgid "warning: can't update index cache %s"
 #~ msgstr "avertisment: nu se poate actualiza memoria tampon a indexului %s"

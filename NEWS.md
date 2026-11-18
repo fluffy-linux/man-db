@@ -1,6 +1,10 @@
 man-db 2.13.4
 =============
 
+Program translation updates:
+
+ * Romanian (Remus-Gabriel Chelu)
+
 Manual page translation updates:
 
  * German (Mario Blättermann)
