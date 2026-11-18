@@ -9,13 +9,13 @@
 # Erik Pfannenstein <debianignatz@gmx.de>, 2010.
 # Martin Eberhard Schauer <Martin.E.Schauer@gmx.de>, 2010-2012.
 # Helge Kreutzmann <debian@helgefjell.de>, 2018.
-# Mario Blättermann <mario.blaettermann@gmail.com>, 2014, 2016, 2018-2025.
+# Mario Blättermann <mario.blaettermann@gmail.com>, 2014, 2016, 2018-2026.
 msgid ""
 msgstr ""
-"Project-Id-Version: man-db-manpages 2.13.1-pre1\n"
+"Project-Id-Version: man-db-manpages 2.13.2\n"
 "Report-Msgid-Bugs-To: Colin Watson <cjwatson@debian.org>\n"
 "POT-Creation-Date: 2026-11-15 23:07+0100\n"
-"PO-Revision-Date: 2025-04-24 21:04+0200\n"
+"PO-Revision-Date: 2026-11-17 19:24+0100\n"
 "Last-Translator: Mario Blättermann <mario.blaettermann@gmail.com>\n"
 "Language-Team: German <translation-team-de@lists.sourceforge.net>\n"
 "Language: de\n"
@@ -24,7 +24,7 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "X-Bugs: Report translation errors to the Language-Team address.\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: Lokalize 25.04.0\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 # #-#-#-#-#  apropos.1.po (man-db 2.5.7)  #-#-#-#-#
 # Alle Programme aus dem Paket man-db haben diese Beschreibung, die in der
@@ -2341,12 +2341,6 @@ msgstr "B<-T>[I<Gerät\\/>], B<--troff-device>[=I<Gerät\\/>]"
 # FIXME: groff 1.17
 #. type: Plain text
 #: ../../man/man1/man.man1:1002
-#, fuzzy
-#| msgid ""
-#| "This option is used to change B<groff> (or possibly B<troff's>)  output "
-#| "to be suitable for a device other than the default.  It implies B<-t>.  "
-#| "Examples (as of groff 1.23.0) include B<dvi>, B<latin1>, B<pdf>, B<ps>, "
-#| "B<utf8>, B<X75> and B<X100>."
 msgid ""
 "This option is used to change B<groff> (or possibly B<troff's>)  output to "
 "be suitable for a device other than the default.  It implies B<-t>, unless "
@@ -2356,9 +2350,10 @@ msgid ""
 msgstr ""
 "Diese Option wird dazu verwendet, um das Ausgabeformat von B<Groff> (oder "
 "möglicherweise B<Troff>) für andere als das Standardausgabegerät anzupassen. "
-"Diese Option impliziert B<-t>. Zu den verfügbaren Ausgabeformaten (von groff "
-"1.23.0) gehören B<dvi>, B<latin1>, B<pdf>, B<ps>, B<utf8>, B<X75> und "
-"B<X100>."
+"Diese Option impliziert B<-t>, es sei denn, das Gerät ist ein B<nroff>-Gerät "
+"wie B<ascii>, B<latin1> oder B<utf8>. Zu den verfügbaren Ausgabeformaten "
+"(von groff 1.23.0) gehören B<dvi>, B<latin1>, B<pdf>, B<ps>, B<utf8>, B<X75> "
+"und B<X100>."
 
 #. type: TP
 #: ../../man/man1/man.man1:1002
