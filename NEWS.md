@@ -3,6 +3,7 @@ man-db 2.13.4
 
 Program translation updates:
 
+ * **New**: Arabic (Zayed Al-Saidi)
  * Romanian (Remus-Gabriel Chelu)
 
 Manual page translation updates:
