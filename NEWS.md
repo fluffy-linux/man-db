@@ -8,6 +8,7 @@ Program translation updates:
 
 Manual page translation updates:
 
+ * **New**: Arabic (Zayed Al-Saidi)
  * German (Mario Blättermann)
  * Korean (Seong-ho Cho)
  * Latvian (Rihards Priedītis)

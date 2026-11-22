@@ -21,6 +21,7 @@
 SUBDIRS = $(MAN_SUBDIRS)
 DIST_SUBDIRS = \
 	po4a \
+	ar \
 	da \
 	de \
 	es \

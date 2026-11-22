@@ -19,6 +19,7 @@
 
 DOMAIN = man-db-manpages
 POFILES = \
+	po/ar.po \
 	po/da.po \
 	po/de.po \
 	po/es.po \
