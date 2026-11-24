@@ -30,6 +30,8 @@
 #include <stdlib.h>
 #include <string.h>
 
+#include <glob.h>
+
 #include <sys/stat.h>
 #include <sys/types.h>
 #include <unistd.h>
@@ -48,11 +50,9 @@
 
 static bool pathsearch (const char *name, const mode_t bits)
 {
-	char *cwd = NULL;
 	char *path = getenv ("PATH");
-	char *pathtok;
-	const char *element;
 	struct stat st;
+	glob_t gl;
 	bool ret = false;
 
 	if (!path)
@@ -68,39 +68,22 @@ static bool pathsearch (const char *name, const mode_t bits)
 		return false;
 	}
 
-	pathtok = path = xstrdup (path);
-
-	/* Unqualified name; iterate over $PATH looking for it. */
-	for (element = strsep (&pathtok, ":"); element;
-	     element = strsep (&pathtok, ":")) {
-		char *filename;
-
-		if (!*element) {
-			if (!cwd)
-				cwd = xgetcwd ();
-			if (!cwd)
-				fatal (errno, _ ("can't determine current "
-				                 "directory"));
-			element = cwd;
-		}
-
-		filename = xasprintf ("%s/%s", element, name);
-		assert (filename);
-		if (stat (filename, &st) == -1) {
+	memset (&gl, 0, sizeof (gl));
+	if (glob (path, GLOB_PATHS | GLOB_NOESCAPE, NULL, &gl) == 0) {
+		for (size_t i = 0; i < gl.gl_pathc; ++i) {
+			char *filename = xasprintf ("%s/%s", gl.gl_pathv[i], name);
+			assert (filename);
+			if (stat (filename, &st) == 0 &&
+			    S_ISREG (st.st_mode) && (st.st_mode & bits)) {
+				free (filename);
+				ret = true;
+				break;
+			}
 			free (filename);
-			continue;
-		}
-
-		free (filename);
-
-		if (S_ISREG (st.st_mode) && (st.st_mode & bits)) {
-			ret = true;
-			break;
 		}
 	}
+	globfree (&gl);
 
-	free (path);
-	free (cwd);
 	return ret;
 }
 
@@ -113,34 +96,36 @@ bool directory_on_path (const char *dir)
 {
 	char *cwd = NULL;
 	char *path = getenv ("PATH");
-	char *pathtok;
-	const char *element;
+	glob_t gl;
 	bool ret = false;
 
 	if (!path)
 		/* Eh? Oh well. */
 		return false;
 
-	pathtok = path = xstrdup (path);
-
-	for (element = strsep (&pathtok, ":"); element;
-	     element = strsep (&pathtok, ":")) {
-		if (!*element) {
-			if (!cwd)
-				cwd = xgetcwd ();
-			if (!cwd)
-				fatal (errno, _ ("can't determine current "
-				                 "directory"));
-			element = cwd;
-		}
-
-		if (STREQ (element, dir)) {
-			ret = true;
-			break;
+	memset (&gl, 0, sizeof (gl));
+	if (glob (path, GLOB_PATHS | GLOB_NOESCAPE | GLOB_NOCHECK, NULL, &gl) == 0) {
+		for (size_t i = 0; i < gl.gl_pathc; ++i) {
+			const char *element = gl.gl_pathv[i];
+			if (STREQ (element, dir)) {
+				ret = true;
+				break;
+			}
+			if (STREQ (element, ".")) {
+				if (!cwd)
+					cwd = xgetcwd ();
+				if (!cwd)
+					fatal (errno, _ ("can't determine current "
+					                 "directory"));
+				if (STREQ (cwd, dir)) {
+					ret = true;
+					break;
+				}
+			}
 		}
 	}
+	globfree (&gl);
 
-	free (path);
 	free (cwd);
 	return ret;
 }
