@@ -14,7 +14,7 @@ MANPATH="$tmpdir/usr/share/man"
 export MANPATH
 
 cat >"$tmpdir/fake-program" <<EOF
-#! /bin/sh
+#!/sw/bash/bin/bash
 exec cat
 EOF
 chmod +x "$tmpdir/fake-program"
