@@ -1,0 +1,40 @@
+#! /bin/sh
+
+# Test that man --html runs the browser command through the shell.
+
+: "${srcdir=.}"
+# shellcheck source-path=SCRIPTDIR
+. "$srcdir/testlib.sh"
+
+: "${MAN=man}"
+
+init
+fake_config /usr/share/man
+MANPATH="$tmpdir/usr/share/man"
+export MANPATH
+
+cat >"$tmpdir/fake-program" <<EOF
+#!/sw/bash/bin/bash
+exec cat
+EOF
+chmod +x "$tmpdir/fake-program"
+PATH="$abstmpdir:$PATH"
+export PATH
+
+cat >>"$tmpdir/manpath.config" <<EOF
+DEFINE tbl fake-program
+DEFINE troff fake-program
+EOF
+
+write_page test 1 "$tmpdir/usr/share/man/man1/test.1" \
+	UTF-8 '' '' 'test \- a page for a browser'
+
+cat >"$tmpdir/1.exp" <<'EOF'
+test \- a page for a browser
+EOF
+run $MAN -C "$tmpdir/manpath.config" -H'cat %s' test |\
+	grep 'browser' >"$tmpdir/1.out"
+expect_files_equal 'browser command run through the shell' \
+	"$tmpdir/1.exp" "$tmpdir/1.out"
+
+finish

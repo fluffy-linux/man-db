@@ -45,6 +45,7 @@
 #include <errno.h>
 #include <fcntl.h>
 #include <limits.h>
+#include <paths.h>
 #include <signal.h>
 #include <stdarg.h>
 #include <stdbool.h>
@@ -1535,7 +1536,7 @@ static pipeline *make_browser (const char *pattern, const char *file)
 		free (esc_file);
 	}
 
-	cmd = pipecmd_new_args ("/bin/sh", "-c", browser, nullptr);
+	cmd = pipecmd_new_args (_PATH_BSHELL, "-c", browser, nullptr);
 	pipecmd_pre_exec (cmd, drop_privs, NULL, NULL);
 	p = pipeline_new_commands (cmd, nullptr);
 	pipeline_ignore_signals (p, 1);

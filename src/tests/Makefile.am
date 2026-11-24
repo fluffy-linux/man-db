@@ -35,6 +35,7 @@ ALL_TESTS = \
 	man-deleted-directory \
 	man-exact-section-matches \
 	man-executable-page-on-path \
+	man-html-browser \
 	man-invalid-db-entry \
 	man-language-specific-requests \
 	man-mandatory-manpath \
