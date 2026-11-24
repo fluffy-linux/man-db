@@ -1,0 +1,82 @@
+#! /bin/sh
+
+# Test colon-separated, wildcard system configuration paths
+# (MAN_SYSTEM_CONFIG_PATH): vendor files from every matching package are
+# read first and the local file last, empty elements are ignored, a
+# wildcard MANDATORY_MANPATH found there resolves pages, and the local
+# file's MANDB_MAP and SECTION replace the vendor file's.
+
+: "${srcdir=.}"
+# shellcheck source-path=SCRIPTDIR
+. "$srcdir/testlib.sh"
+
+: "${MAN=man}"
+: "${MANPATH_PROG=manpath}"
+
+init
+# This test is about the system configuration path itself; testlib.sh
+# disables system configuration by default, so re-enable it here and point
+# it entirely at files inside $tmpdir.
+unset MAN_TEST_DISABLE_SYSTEM_CONFIG MANPATH
+HOME="$tmpdir"
+export HOME
+MAN_TEST_DISABLE_PATH=1
+export MAN_TEST_DISABLE_PATH
+
+mkdir -p "$tmpdir/sw/pkgA/etc" "$tmpdir/sw/pkgB/share/man" "$tmpdir/etc" \
+	"$tmpdir/man1" "$tmpdir/man2"
+printf 'MANDATORY_MANPATH\t%s/man1\n' "$tmpdir" \
+	>"$tmpdir/sw/pkgA/etc/man_db.conf"
+MAN_SYSTEM_CONFIG_PATH=":$tmpdir/sw/*/etc/man_db.conf:$tmpdir/etc/man_db.conf"
+export MAN_SYSTEM_CONFIG_PATH
+
+run $MANPATH_PROG \
+	>"$tmpdir/1.out" 2>/dev/null
+echo "$abstmpdir/man1" >"$tmpdir/1.exp"
+expect_files_equal 'vendor config found through a wildcard element' \
+	"$tmpdir/1.exp" "$tmpdir/1.out"
+
+printf 'MANDATORY_MANPATH\t%s/man2\n' "$tmpdir" \
+	>"$tmpdir/etc/man_db.conf"
+run $MANPATH_PROG \
+	>"$tmpdir/1.out" 2>/dev/null
+echo "$abstmpdir/man1:$abstmpdir/man2" >"$tmpdir/1.exp"
+expect_files_equal 'vendor config read before the local config' \
+	"$tmpdir/1.exp" "$tmpdir/1.out"
+
+write_page fluffyx 1 "$tmpdir/sw/pkgB/share/man/man1/fluffyx.1" \
+	UTF-8 '' '' 'fluffyx \- a page in a second package'
+printf 'MANDATORY_MANPATH\t%s/sw/*/share/man\n' "$tmpdir" \
+	>"$tmpdir/sw/pkgA/etc/man_db.conf"
+: >"$tmpdir/etc/man_db.conf"
+run $MAN -w fluffyx \
+	>"$tmpdir/1.out" 2>/dev/null
+echo "$abstmpdir/sw/pkgB/share/man/man1/fluffyx.1" >"$tmpdir/1.exp"
+expect_files_equal 'wildcard MANDATORY_MANPATH from a vendor config' \
+	"$tmpdir/1.exp" "$tmpdir/1.out"
+
+printf 'MANDATORY_MANPATH\t%s/man1\nMANDB_MAP\t%s/man1\t%s/catA\n' \
+	"$abstmpdir" "$abstmpdir" "$abstmpdir" >"$tmpdir/sw/pkgA/etc/man_db.conf"
+printf 'MANDB_MAP\t%s/man1\t%s/catB\n' "$abstmpdir" "$abstmpdir" \
+	>"$tmpdir/etc/man_db.conf"
+run $MANPATH_PROG -c \
+	>"$tmpdir/1.out" 2>/dev/null
+echo "$abstmpdir/catB" >"$tmpdir/1.exp"
+expect_files_equal 'local MANDB_MAP replaces a vendor one for the same tree' \
+	"$tmpdir/1.exp" "$tmpdir/1.out"
+
+mkdir -p "$tmpdir/man1/man1" "$tmpdir/man1/man2"
+write_page fluffyy 1 "$tmpdir/man1/man1/fluffyy.1" \
+	UTF-8 '' '' 'fluffyy \- a page in section 1'
+write_page fluffyy 2 "$tmpdir/man1/man2/fluffyy.2" \
+	UTF-8 '' '' 'fluffyy \- a page in section 2'
+printf 'MANDATORY_MANPATH\t%s/man1\nSECTIONS 1 2\n' "$abstmpdir" \
+	>"$tmpdir/sw/pkgA/etc/man_db.conf"
+printf 'SECTION 2 1\n' >"$tmpdir/etc/man_db.conf"
+run $MAN -w fluffyy \
+	>"$tmpdir/1.out" 2>/dev/null
+echo "$abstmpdir/man1/man2/fluffyy.2" >"$tmpdir/1.exp"
+expect_files_equal 'local SECTION replaces the sections a vendor config set' \
+	"$tmpdir/1.exp" "$tmpdir/1.out"
+
+finish

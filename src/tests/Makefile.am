@@ -58,6 +58,7 @@ ALL_TESTS = \
 	mandb-symlink-beats-whatis-ref \
 	mandb-symlink-target-timestamp \
 	mandb-whatis-broken-link-changes \
+	manpath-glob-config-path \
 	manpath-slash \
 	whatis-path-to-executable \
 	zsoelim-so-includes
