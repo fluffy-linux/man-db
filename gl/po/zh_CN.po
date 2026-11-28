@@ -1,0 +1,1 @@
+../../translationproject/PO-files/zh_CN/gnulib-4.0.0.2567.zh_CN.po

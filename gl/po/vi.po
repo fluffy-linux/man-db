@@ -1,0 +1,1 @@
+../../translationproject/PO-files/vi/gnulib-3.0.0.6062.a6b16.vi.po

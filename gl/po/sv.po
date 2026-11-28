@@ -1,0 +1,1 @@
+../../translationproject/PO-files/sv/gnulib-20241209.sv.po

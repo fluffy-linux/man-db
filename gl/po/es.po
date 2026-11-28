@@ -1,0 +1,1 @@
+../../translationproject/PO-files/es/gnulib-20241209.es.po

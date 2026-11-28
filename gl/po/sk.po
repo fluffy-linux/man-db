@@ -1,0 +1,1 @@
+../../translationproject/PO-files/sk/gnulib-1.0.sk.po

@@ -1,0 +1,1 @@
+../../translationproject/PO-files/bg/gnulib-20241209.bg.po

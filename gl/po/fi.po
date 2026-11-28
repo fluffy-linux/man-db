@@ -1,0 +1,1 @@
+../../translationproject/PO-files/fi/gnulib-4.0.0.2567.fi.po
