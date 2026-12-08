@@ -38,6 +38,7 @@ ALL_TESTS = \
 	man-language-specific-requests \
 	man-mandatory-manpath \
 	man-missing-locales \
+	man-no-newline \
 	man-override-dir \
 	man-recode-in-place \
 	man-recode-suffix \

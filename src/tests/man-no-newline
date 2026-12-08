@@ -1,0 +1,13 @@
+#! /bin/sh
+
+: "${srcdir=.}"
+# shellcheck source-path=SCRIPTDIR
+. "$srcdir/testlib.sh"
+
+init
+mkdir -p "$tmpdir/man/man1"
+printf '%s' 'needle' | gzip -c >"$tmpdir/man/man1/test.1.gz"
+
+run ${MAN:-man} -M "$abstmpdir/man" -K -w needle >/dev/null
+report 'full-text search finds an unterminated final line' "$?"
+finish
