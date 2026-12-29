@@ -357,7 +357,8 @@ const char *decompress_readline (decompress *d)
 	if (d->tag == DECOMPRESS_PIPELINE)
 		return pipeline_readline (d->u.p);
 	else {
-		const char *cur, *end;
+		const char *cur, *newline;
+		size_t remaining, line_len;
 		assert (d->tag == DECOMPRESS_INPROCESS);
 		/* This isn't on the hot path (only called for a few lines
 		 * at the start of the file), so we can afford to
@@ -367,16 +368,16 @@ const char *decompress_readline (decompress *d)
 			free (d->u.inprocess.line_cache);
 			d->u.inprocess.line_cache = NULL;
 		}
-		cur = d->u.inprocess.buf + d->u.inprocess.offset;
-		end = memchr (cur, '\n',
-		              d->u.inprocess.len - d->u.inprocess.offset);
-		if (end) {
-			d->u.inprocess.line_cache =
-			        xstrndup (cur, end - cur + 1);
-			d->u.inprocess.offset += end - cur + 1;
-			return d->u.inprocess.line_cache;
-		} else
+		remaining = d->u.inprocess.len - d->u.inprocess.offset;
+		if (remaining == 0)
 			return NULL;
+
+		cur = d->u.inprocess.buf + d->u.inprocess.offset;
+		newline = memchr (cur, '\n', remaining);
+		line_len = newline ? (size_t) (newline - cur) + 1 : remaining;
+		d->u.inprocess.line_cache = xstrndup (cur, line_len);
+		d->u.inprocess.offset += line_len;
+		return d->u.inprocess.line_cache;
 	}
 }
 
@@ -385,7 +386,8 @@ const char *decompress_peekline (decompress *d)
 	if (d->tag == DECOMPRESS_PIPELINE)
 		return pipeline_peekline (d->u.p);
 	else {
-		const char *cur, *end;
+		const char *cur, *newline;
+		size_t remaining, line_len;
 		assert (d->tag == DECOMPRESS_INPROCESS);
 		/* This isn't on the hot path (only called for a few lines
 		 * at the start of the file), so we can afford to
@@ -395,15 +397,15 @@ const char *decompress_peekline (decompress *d)
 			free (d->u.inprocess.line_cache);
 			d->u.inprocess.line_cache = NULL;
 		}
-		cur = d->u.inprocess.buf + d->u.inprocess.offset;
-		end = memchr (cur, '\n',
-		              d->u.inprocess.len - d->u.inprocess.offset);
-		if (end) {
-			d->u.inprocess.line_cache =
-			        xstrndup (cur, end - cur + 1);
-			return d->u.inprocess.line_cache;
-		} else
+		remaining = d->u.inprocess.len - d->u.inprocess.offset;
+		if (remaining == 0)
 			return NULL;
+
+		cur = d->u.inprocess.buf + d->u.inprocess.offset;
+		newline = memchr (cur, '\n', remaining);
+		line_len = newline ? (size_t) (newline - cur) + 1 : remaining;
+		d->u.inprocess.line_cache = xstrndup (cur, line_len);
+		return d->u.inprocess.line_cache;
 	}
 }
 
