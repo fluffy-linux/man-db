@@ -41,12 +41,10 @@ along with man-db.  If not, see <https://www.gnu.org/licenses/>.
 
 package Locale::Po4a::Manext;
 
-use 5.006;
+use v5.10.1;
 use strict;
 use warnings;
-
-use vars qw(@ISA);
-@ISA = qw(Locale::Po4a::Man);
+use parent qw(Locale::Po4a::Man);
 
 use version;
 
