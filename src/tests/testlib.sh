@@ -3,7 +3,7 @@
 failures=0
 
 # Save tests the trouble of exporting variables they set when executing 'run'.
-export LC_ALL
+export LANG LANGUAGE LC_ALL LC_CTYPE LC_MESSAGES
 
 # Isolate tests from whatever the system configuration may happen to be.
 MAN_TEST_DISABLE_SYSTEM_CONFIG=1
