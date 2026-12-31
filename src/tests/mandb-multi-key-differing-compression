@@ -1,0 +1,72 @@
+#! /bin/sh
+
+# Test storing multiple sections of the same page with identical mtimes and
+# differing compression extensions:
+#   https://gitlab.com/man-db/man-db/-/issues/33
+#   https://github.com/NixOS/nixpkgs/issues/287316
+
+: "${srcdir=.}"
+# shellcheck source-path=SCRIPTDIR
+. "$srcdir/testlib.sh"
+
+: "${MANDB=mandb}"
+: "${ACCESSDB=accessdb}"
+: "${WHATIS=whatis}"
+
+init
+fake_config /usr/share/man
+MANPATH="$tmpdir/usr/share/man"
+export MANPATH
+db_ext="$(db_ext)"
+
+write_page foo 1 "$tmpdir/usr/share/man/man1/foo.1.gz" \
+	UTF-8 gz '' 'foo \- foo in section 1'
+write_page foo 5 "$tmpdir/usr/share/man/man5/foo.5" \
+	UTF-8 '' '' 'foo \- foo in section 5'
+touch -r "$tmpdir/usr/share/man/man1/foo.1.gz" \
+	"$tmpdir/usr/share/man/man5/foo.5"
+
+ret=0
+run $MANDB -C "$tmpdir/manpath.config" -u -q "$tmpdir/usr/share/man" || ret=$?
+report 'mandb with differing compression extensions across sections' "$ret"
+
+cat >"$tmpdir/1.exp" <<EOF
+foo -> " foo 1 foo 5"
+foo~1 -> "- 1 1 MTIME A - - gz foo in section 1"
+foo~5 -> "- 5 5 MTIME A - - - foo in section 5"
+EOF
+accessdb_filter "$tmpdir/usr/share/man/index$db_ext" >"$tmpdir/1.out"
+expect_files_equal 'both multi keys stored' "$tmpdir/1.exp" "$tmpdir/1.out"
+
+cat >"$tmpdir/whatis.exp" <<EOF
+foo (1)              - foo in section 1
+foo (5)              - foo in section 5
+EOF
+ret=0
+run $WHATIS -C "$tmpdir/manpath.config" foo >"$tmpdir/whatis.out" || ret=$?
+report 'whatis lookup succeeds' "$ret"
+expect_files_equal 'whatis output' "$tmpdir/whatis.exp" "$tmpdir/whatis.out"
+
+# Also check when both plain and compressed pages coexist in each section
+# (GitLab issue #33).
+write_page foo 1 "$tmpdir/usr/share/man/man1/foo.1" \
+	UTF-8 '' '' 'foo \- foo in section 1'
+write_page foo 5 "$tmpdir/usr/share/man/man5/foo.5.gz" \
+	UTF-8 gz '' 'foo \- foo in section 5'
+touch -r "$tmpdir/usr/share/man/man1/foo.1.gz" \
+	"$tmpdir/usr/share/man/man1/foo.1" \
+	"$tmpdir/usr/share/man/man5/foo.5" \
+	"$tmpdir/usr/share/man/man5/foo.5.gz"
+
+rm -f "$tmpdir/usr/share/man/index"*
+ret=0
+run $MANDB -C "$tmpdir/manpath.config" -u -q "$tmpdir/usr/share/man" || ret=$?
+report 'mandb with competing extensions in multiple sections' "$ret"
+
+ret=0
+run $WHATIS -C "$tmpdir/manpath.config" foo >"$tmpdir/whatis2.out" || ret=$?
+report 'whatis lookup after competing extensions' "$ret"
+expect_files_equal 'whatis output after competing extensions' \
+	"$tmpdir/whatis.exp" "$tmpdir/whatis2.out"
+
+finish

@@ -52,6 +52,7 @@ ALL_TESTS = \
 	mandb-bogus-symlink \
 	mandb-cachedir-tag \
 	mandb-empty-page \
+	mandb-multi-key-differing-compression \
 	mandb-purge-updates-timestamp \
 	mandb-regular-file-symlink-changes \
 	mandb-symlink-beats-whatis-ref \

@@ -151,8 +151,6 @@ static int replace_if_necessary (MYDBM_FILE dbf, struct mandata *newdata,
 				gripe_replace_key (dbf, MYDBM_DPTR (newkey));
 			return 0;
 		case REPLACE_NO:
-			/* Insert if missing, but ignore failures. */
-			MYDBM_INSERT (dbf, newkey, newcont);
 			return 0;
 		default:
 			return 1;
@@ -396,10 +394,10 @@ int dbstore (MYDBM_FILE dbf, struct mandata *in, const char *base)
 
 		lastcont = make_content (old);
 
-		/* We always replace here; if the multi key already exists
-		 * in the database, then that indicates some kind of
-		 * database corruption, but our new multi key is almost
-		 * certainly better.
+		/* We always replace both keys here; if either multi key
+		 * already exists in the database, then that indicates some
+		 * kind of database corruption, but our new multi keys are
+		 * almost certainly better.
 		 */
 		if (MYDBM_REPLACE (dbf, lastkey, lastcont))
 			gripe_replace_key (dbf, MYDBM_DPTR (lastkey));
@@ -410,7 +408,8 @@ int dbstore (MYDBM_FILE dbf, struct mandata *in, const char *base)
 		newkey = make_multi_key (base, in->ext);
 		newcont = make_content (in);
 
-		ret = replace_if_necessary (dbf, in, old, newkey, newcont);
+		if (MYDBM_REPLACE (dbf, newkey, newcont))
+			gripe_replace_key (dbf, MYDBM_DPTR (newkey));
 
 		MYDBM_FREE_DPTR (newkey);
 		MYDBM_FREE_DPTR (newcont);
