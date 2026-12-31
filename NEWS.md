@@ -1,6 +1,13 @@
 man-db 2.13.4
 =============
 
+Improvements:
+
+ * Add explicit `Group=` to the `systemd` service. If you use the
+   `--enable-cache-owner` build option, please ensure the user has a group
+   of the same name.
+ * Add stricter hardening options to the `systemd` service.
+
 Program translation updates:
 
  * **New**: Arabic (Zayed Al-Saidi)
